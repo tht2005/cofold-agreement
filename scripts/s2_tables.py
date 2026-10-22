@@ -30,14 +30,14 @@ def main():
     L = []
     # Table 1: AUROC
     rows = [("ipTM", "iptm"), ("within-model consensus $C$", "C"), ("between-model agreement $A$", "A"),
-            ("ipTM$\\oplus C$", "iptm+C"), ("ipTM$\\oplus A$", "iptm+A")]
+            ("ipTM+$C$", "iptm+C"), ("ipTM+$A$", "iptm+A")]
     body = []
     for lab, k in rows:
         cells = [f(P["E2"]["auroc"][k])] + [f(P["E2"]["per_model"][m][k]) for m in MODELS]
         body.append(f"{lab} & " + " & ".join(cells) + r" \\")
     body.append(r"\midrule")
-    body.append(r"$\Delta_1$ = ipTM$\oplus A$ $-$ ipTM & " + f(P["E2"]["delta1_iptmA_minus_iptm"], signed=True) + r" & & & \\")
-    body.append(r"$\Delta_2$ = ipTM$\oplus A$ $-$ ipTM$\oplus C$ & " + f(P["E2"]["delta2_iptmA_minus_iptmC"], signed=True) + r" & & & \\")
+    body.append(r"$\Delta_1$ = ipTM+$A$ $-$ ipTM & " + f(P["E2"]["delta1_iptmA_minus_iptm"], signed=True) + r" & & & \\")
+    body.append(r"$\Delta_2$ = ipTM+$A$ $-$ ipTM+$C$ & " + f(P["E2"]["delta2_iptmA_minus_iptmC"], signed=True) + r" & & & \\")
     nf = P["E2"]["n_fail"]
     L.append(r"\newcommand{\STwoTableAUROC}{" + "\n".join(body) + "}")
     L.append(r"\newcommand{\STwoAUROCheader}{\textbf{Signal} & \textbf{Pooled} (" + str(P["E2"]["n_pairs"]) + f"; {nf} fail) & "

@@ -1,4 +1,4 @@
-"""Figure 1 of S2: (A) error dependence, (B) calibration of the three signals, (C) selection.
+"""Figure 1 of S2: (a) error dependence, (b) calibration of the three signals, (c) selection.
 
 Reads endpoints_<tag>.json and per_target_<tag>.csv from s2_endpoints.py.
 Usage: python -I s2_figure1.py <endpoints_dir> <out_prefix> [tag]
@@ -47,7 +47,7 @@ def panel_a(ax, res):
     ax.set_axisbelow(True)
     ax.set_ylim(-0.5, len(pairs) - 0.05)
     ax.legend(loc="upper right", frameon=False, fontsize=6.5, handletextpad=0.3, borderaxespad=0.1)
-    ax.set_title("A  Joint failures", loc="left", fontsize=8.5, color=INK, fontweight="bold")
+    ax.set_title("a  Joint failures", loc="left", fontsize=8.5, color=INK, fontweight="bold")
 
 
 def panel_b(ax, T):
@@ -79,7 +79,7 @@ def panel_b(ax, T):
     ax.set_ylabel("fraction correct (DockQ ≥ 0.23)")
     ax.grid(axis="y", color=GRID, lw=0.6)
     ax.set_axisbelow(True)
-    ax.set_title("B  Signal vs. correctness", loc="left", fontsize=8.5, color=INK, fontweight="bold")
+    ax.set_title("b  Signal vs. correctness", loc="left", fontsize=8.5, color=INK, fontweight="bold")
 
 
 def panel_c(ax, res):
@@ -101,7 +101,7 @@ def panel_c(ax, res):
     ax.set_xlabel("fraction correct, picked top-1")
     ax.grid(axis="x", color=GRID, lw=0.6)
     ax.set_axisbelow(True)
-    ax.set_title("C  Selection", loc="left", fontsize=8.5, color=INK, fontweight="bold")
+    ax.set_title("c  Selection", loc="left", fontsize=8.5, color=INK, fontweight="bold")
 
 
 def main():
