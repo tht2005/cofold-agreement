@@ -40,6 +40,7 @@ for st in "${stages[@]}"; do
       mkdir -p "$HERE/tmp"; FOLDBENCH_PPI_CSV=$FOLDBENCH_PPI_CSV bash "$S/s2_get_predictions.sh" "$HERE" boltz2 chai1 protenix_v1_base ;;
     targets)
       need FOLDBENCH_PPI_CSV FOLDBENCH_REF
+      mkdir -p "$WORK/rcsb_meta"
       $PY -I "$S/s2_fetch_rcsb_meta.py" "$FOLDBENCH_PPI_CSV" "$WORK/rcsb_meta"
       $PY -I "$S/s2_classify_targets.py" "$FOLDBENCH_PPI_CSV" "$WORK/rcsb_meta" "$W/foldbench_ppi_classified.csv"
       $PY -I "$S/s2_build_targets.py" "$W/foldbench_ppi_classified.csv" "$ZENODO_DIR/extracted" "$FOLDBENCH_REF" "$W/s2_targets.csv"
