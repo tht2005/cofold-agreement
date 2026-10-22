@@ -42,6 +42,19 @@ The `predictions` stage downloads about 30 GB from Zenodo, and DockQ scoring tak
 3 entries for a quick run; the per-row scores then match the shipped ones, the endpoints do not. After a rebuild
 the comparison skips the headline summary, which needs the full output of `reproduce_from_data.sh`.
 
+The two post-hoc checks of amendment A12 (how often failing top-1s agree, against chance and against the same model
+across seeds; biological support of the scored interfaces from the depositors' assembly and PDBe-PISA) need the
+`prep` and `score` outputs and network access:
+
+```bash
+W=scratch/data
+python3 -I scripts/s2_same_way.py $W/prep $W/scores $W/a12/same_way 32      # about 4 min on 32 cores
+python3 -I scripts/s2_label_support.py fetch   data/endpoints/per_target_primary.csv $W/pisa_rcsb
+python3 -I scripts/s2_label_support.py analyze data/endpoints/per_target_primary.csv $W/pisa_rcsb "$FOLDBENCH_REF" $W/a12/label_support
+```
+
+Both check the paper's counts first (15 of 93 agreeing joint failures; 29 interfaces where all three fail).
+
 ## Run the three models on a new complex (GPU)
 
 Our runs used Thal-Kak at commit 42adb05 with a patch to its MSA step (`thalkak_patch/`: longer ColabFold read
@@ -174,6 +187,7 @@ Figure 2). Thal-Kak reports a model that ran out of GPU memory as finished, whic
 | `eplus/` | familiar control (`*_familiar`) and reproduction check (`*_bridge`): targets, scores, endpoints; `arm_checks.*` compares familiar with low-homology, with the size-matched check |
 | `assembly_check/` | whole-assembly instead of interface agreement |
 | `extra_checks_2026-10-22/` | post-hoc checks: other models' confidence as a baseline, agreement threshold, two doubtful labels removed, flag-rate view |
+| `a12_checks_2026-10-23/` | post-hoc checks: agreement of failing top-1s between models, within a model across seeds, and with random docked poses (`same_way_*`); method, assembly provenance and PISA stability per interface, and the endpoints on supported interfaces (`label_support.*`) |
 | `g1_screen.csv` | self-template screen: chains copied almost exactly from their own crystal structure |
 
 ## Columns and labels
@@ -192,7 +206,7 @@ Figure 2). Thal-Kak reports a model that ran out of GPU memory as finished, whic
   of a hit in the ColabFold template snapshot (pdb100_230517).
 - Labels in the code and JSON: E1 joint failures, E2 correctness signals (AUROC), E3 structure selection, E4 novelty
   (descriptive); G1/G2 pre-analysis checks (templates; success rates against FoldBench's published numbers);
-  A4–A11 amendments of the analysis protocol, each fixed before the numbers it governs were computed.
+  A4–A12 amendments of the analysis protocol, each fixed before the numbers it governs were computed.
 - CIs are 95% percentile bootstrap intervals over PDB entries (10,000 draws; an entry's interfaces move together).
 
 ## License

@@ -1,0 +1,196 @@
+{
+ "classes": {
+  "all_fail": {
+   "n": 29,
+   "kind": {
+    "homo": 29,
+    "hetero": 0
+   },
+   "method": {
+    "X-RAY": 29,
+    "ELECTRON": 0,
+    "NMR": 0
+   },
+   "support": {
+    "supported": 10,
+    "partly": 19,
+    "unsupported": 0
+   },
+   "author_defined": 28,
+   "pisa_stable": 11,
+   "median_pisa_area": 771.415
+  },
+  "others": {
+   "n": 93,
+   "kind": {
+    "homo": 57,
+    "hetero": 36
+   },
+   "method": {
+    "X-RAY": 92,
+    "ELECTRON": 1,
+    "NMR": 0
+   },
+   "support": {
+    "supported": 62,
+    "partly": 31,
+    "unsupported": 0
+   },
+   "author_defined": 87,
+   "pisa_stable": 68,
+   "median_pisa_area": 956.635
+  }
+ },
+ "unmatched": [
+  "8and-assembly1_A_B",
+  "8ih8-assembly1_A_B",
+  "8j49-assembly1_B_C",
+  "8k7y-assembly1_A_B",
+  "8kbh-assembly1_A_B",
+  "8ows-assembly1_A_B",
+  "8q6q-assembly1_A_B",
+  "8q9n-assembly1_A_E",
+  "8rxa-assembly1_A_B",
+  "8tcs-assembly1_A_C",
+  "8whi-assembly1_A_C",
+  "8whi-assembly1_B_C",
+  "8wmt-assembly1_A_A-2",
+  "9bt4-assembly1_A_D",
+  "9bt4-assembly1_A_F",
+  "9bt4-assembly1_A_H",
+  "9cys-assembly1_A_B",
+  "9jf5-assembly1_A_B"
+ ],
+ "low_jaccard": [
+  [
+   "8j48-assembly1_A_B",
+   0.032
+  ],
+  [
+   "9bt4-assembly1_D_F",
+   0.128
+  ],
+  [
+   "9bt4-assembly1_D_H",
+   0.1
+  ],
+  [
+   "9bt4-assembly1_F_H",
+   0.0
+  ]
+ ],
+ "f1_drop_unsupported": {
+  "n_interfaces": 122,
+  "n_entries": 104,
+  "success": {
+   "B2": 0.6885245901639344,
+   "C1": 0.6967213114754098,
+   "P1": 0.6885245901639344
+  },
+  "joint_B2-C1": 0.2540983606557377,
+  "product_B2-C1": 0.09446385380274121,
+  "joint_B2-P1": 0.26229508196721313,
+  "product_B2-P1": 0.09701693093254503,
+  "joint_C1-P1": 0.2459016393442623,
+  "product_C1-P1": 0.09446385380274121,
+  "agree_on_wrong": {
+   "B2-C1": "2/31",
+   "B2-P1": "8/32",
+   "C1-P1": "5/30",
+   "summed": "15/93",
+   "triple_fail_all_pairs_agree": "2/29"
+  },
+  "n_triple_fail": 29,
+  "auroc": {
+   "iptm": {
+    "est": 0.8603134072545384,
+    "lo": 0.790999860340138,
+    "hi": 0.921067538198501
+   },
+   "C": {
+    "est": 0.865857497638952,
+    "lo": 0.7999689947061868,
+    "hi": 0.9235748002904866
+   },
+   "A": {
+    "est": 0.9513799013606632,
+    "lo": 0.9067781395904098,
+    "hi": 0.9848008931798261
+   }
+  },
+  "delta1": {
+   "est": 0.09169610689426011,
+   "lo": 0.05357322026911553,
+   "hi": 0.1310210009026351
+  },
+  "delta2": {
+   "est": 0.05383189338556793,
+   "lo": 0.021151759001735715,
+   "hi": 0.09166999524925823
+  },
+  "medoid": 0.7213114754098361,
+  "max_rank_iptm": 0.7295081967213115,
+  "medoid_minus_max_rank_iptm": {
+   "est": -0.008196721311475419,
+   "lo": -0.051727330779054906,
+   "hi": 0.03305785123966942
+  }
+ },
+ "f2_supported_only": {
+  "n_interfaces": 72,
+  "n_entries": 62,
+  "success": {
+   "B2": 0.8194444444444444,
+   "C1": 0.8055555555555556,
+   "P1": 0.8333333333333334
+  },
+  "joint_B2-C1": 0.1527777777777778,
+  "product_B2-C1": 0.03510802469135803,
+  "joint_B2-P1": 0.1388888888888889,
+  "product_B2-P1": 0.03009259259259259,
+  "joint_C1-P1": 0.1388888888888889,
+  "product_C1-P1": 0.032407407407407406,
+  "agree_on_wrong": {
+   "B2-C1": "0/11",
+   "B2-P1": "0/10",
+   "C1-P1": "1/10",
+   "summed": "1/31",
+   "triple_fail_all_pairs_agree": "0/10"
+  },
+  "n_triple_fail": 10,
+  "auroc": {
+   "iptm": {
+    "est": 0.9067796610169492,
+    "lo": 0.8268507145150931,
+    "hi": 0.9632359529833439
+   },
+   "C": {
+    "est": 0.9043893959148196,
+    "lo": 0.8301869586164178,
+    "hi": 0.9564911305104364
+   },
+   "A": {
+    "est": 0.9850789511806461,
+    "lo": 0.9665367548044917,
+    "hi": 0.9974996600045493
+   }
+  },
+  "delta1": {
+   "est": 0.06823120382442416,
+   "lo": 0.028619478583388265,
+   "hi": 0.12098805001582781
+  },
+  "delta2": {
+   "est": 0.03462262784296688,
+   "lo": 0.011098121603824488,
+   "hi": 0.06979031320486033
+  },
+  "medoid": 0.8611111111111112,
+  "max_rank_iptm": 0.8194444444444444,
+  "medoid_minus_max_rank_iptm": {
+   "est": 0.04166666666666674,
+   "lo": 0.0,
+   "hi": 0.09589041095890405
+  }
+ }
+}
