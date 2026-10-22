@@ -16,8 +16,8 @@ TRIES=${TRIES:-3}
 WAIT_S=${WAIT_S:-300}
 B=${S2_BASE:?set S2_BASE to the project directory}
 S=$B/scripts
-source "$B/tools/env_thalkak.sh"
-cd "$B/tools/thalkak"
+source "${THALKAK_ENV:-$B/tools/env_thalkak.sh}"
+cd "${THALKAK_DIR:-$B/tools/thalkak}"
 mkdir -p "$RUN/logs/msa"
 say() { echo "$(date -Is) $*" >> "$RUN/logs/msa_prebuild.log"; }
 for tag in "$@"; do

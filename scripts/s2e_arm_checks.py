@@ -13,6 +13,8 @@ Rules, fixed on 22 Oct before any matched or between-arm number was computed:
            repeated with the core arm cut to runs without ligands (E+ omitted ligands).
 Usage: python -I s2e_arm_checks.py <core_prep> <core_scores> <s2_targets.csv> <novelty_labels.csv>
                                    <fam_prep> <fam_scores> <familiar_targets.csv> <novelty_familiar.csv> <out_json>
+                                   [<entry_features.csv>]
+With entry_features.csv (from s2e_entry_features.py), size and ligands are read from it instead of the structure files.
 """
 import glob
 import importlib.util
@@ -40,10 +42,10 @@ def had_ligands(run_dir, entry):
         return any(l.startswith("HETATM") and l[17:20].strip() not in ("HOH", "WAT") for l in fh)
 
 
-def arm(prep, scores, targets, novelty):
+def arm(prep, scores, targets, novelty, feats=None):
     rows = list(ep.load(prep, scores, targets, novelty, 5).values())
     for r in rows:
-        r["size"] = size(prep, r["entry"])
+        r["size"] = int(feats[r["entry"]]["size"]) if feats else size(prep, r["entry"])
         for m in MODELS:
             r[f"y_{m}"] = int(r[f"q_{m}"] >= SUCCESS)
     return rows
@@ -103,10 +105,15 @@ def match(nov, fam):
 
 def main():
     cp, cs, ct, cn, fp, fs, ft, fn, out_json = sys.argv[1:10]
-    core, fam = arm(cp, cs, ct, cn), arm(fp, fs, ft, fn)
+    feats = {"core": None, "familiar": None}
+    if len(sys.argv) > 10:
+        for r in ep.csv.DictReader(open(sys.argv[10])):
+            feats[r["arm"]] = {**(feats[r["arm"]] or {}), r["entry"]: r}
+    core, fam = arm(cp, cs, ct, cn, feats["core"]), arm(fp, fs, ft, fn, feats["familiar"])
     runs = {r["pdb_id"]: r["run_B2"] for r in ep.csv.DictReader(open(ct))}
     for r in core:
-        r["ligands"] = had_ligands(runs[r["entry"]], r["entry"])
+        r["ligands"] = (feats["core"][r["entry"]]["ligands"] == "1" if feats["core"]
+                        else had_ligands(runs[r["entry"]], r["entry"]))
     n_lig = len({r["entry"] for r in core if r["ligands"]})
     res = {"rules": __doc__.split("Usage:")[0].strip(),
            "core_entries_with_ligands": f"{n_lig} of {len({r['entry'] for r in core})}"}

@@ -7,12 +7,12 @@ set -eu
 B=${S2_BASE:?set S2_BASE to the project directory}; cd $B
 export TMPDIR=$B/tmp
 O=$1; N=${2:-32}
-PY=$B/venv/bin/python
+PY=${PY:-$B/venv/bin/python}
 mkdir -p $O
 echo "$(date -Is) collect"
-$PY -I scripts/s2e_collect.py data/eplus/eplus_targets.csv data/s2_targets.csv data/novelty_labels.csv runs_eplus_v2 $O
+$PY -I scripts/s2e_collect.py data/eplus/eplus_targets.csv data/s2_targets.csv data/novelty_labels.csv ${RUN_DIR:-runs_eplus_v2} $O
 for arm in bridge familiar; do
-  ref=$O/ref; [ $arm = bridge ] && ref=downloads/foldbench_ref_cifs_2026-10-20/ground_truth_20250520
+  ref=$O/ref; [ $arm = bridge ] && ref=${FOLDBENCH_REF:-downloads/foldbench_ref_cifs_2026-10-20/ground_truth_20250520}
   echo "$(date -Is) prep $arm"
   S2_N_SEEDS=1 $PY -I scripts/s2_prep_structures.py $O/${arm}_targets.csv $ref $O/prep_$arm $N
   echo "$(date -Is) score $arm"

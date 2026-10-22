@@ -5,7 +5,7 @@
 set -eu
 B=${S2_BASE:?set S2_BASE to the project directory}; cd $B
 export TMPDIR=$B/tmp
-N=${1:-32}; PY=$B/venv/bin/python; F=data/eplus/final_2026-10-22
+N=${1:-32}; PY=${PY:-$B/venv/bin/python}; F=data/eplus/final_2026-10-22
 run() {  # name prep scores targets novelty
   local O=data/assembly_check/$1
   echo "$(date -Is) agreement $1"

@@ -14,10 +14,10 @@ declare -A MD5=(
   [protenix_v2]=c9999514208e43c530037da4dac7f20e
   [esmfold2]=19ad02b709309ef8c0a9b8a0878c2523
 )
-ids=$(tail -n +2 "$S/downloads/foldbench_github_2026-10-20/interface_protein_protein.csv" | cut -d, -f1 | sort -u)
+ids=$(tail -n +2 "${FOLDBENCH_PPI_CSV:-$S/downloads/foldbench_github_2026-10-20/interface_protein_protein.csv}" | cut -d, -f1 | sort -u)
 for m in "$@"; do
-  arc=$S/downloads/thalkak_zenodo_21947699/${m}_foldbench.tar.gz
-  out=$S/downloads/thalkak_zenodo_21947699/extracted
+  arc=${ZENODO_DIR:-$S/downloads/thalkak_zenodo_21947699}/${m}_foldbench.tar.gz
+  out=${ZENODO_DIR:-$S/downloads/thalkak_zenodo_21947699}/extracted
   mkdir -p "$out"
   [ -f "$arc.done" ] && { echo "$m already extracted"; continue; }
   bash "$S/scripts/s2_zenodo_fetch.sh" "$Z/${m}_foldbench.tar.gz?download=1" "$arc" "${MD5[$m]}" 16 256

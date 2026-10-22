@@ -35,8 +35,8 @@ POLL_S=${POLL_S:-300}
 YIELD_QUEUE=${YIELD_QUEUE:-}
 YIELD_MIB=${YIELD_MIB:-45000}
 B=${S2_BASE:?set S2_BASE to the project directory}
-source "$B/tools/env_thalkak.sh"
-cd "$B/tools/thalkak"
+source "${THALKAK_ENV:-$B/tools/env_thalkak.sh}"
+cd "${THALKAK_DIR:-$B/tools/thalkak}"
 mkdir -p "$RUN/logs" "$RUN/markers"
 our_gpus() {  # GPUs where one of our Thal-Kak runs is going
   for p in $(pgrep -f "thalkak full --input"); do

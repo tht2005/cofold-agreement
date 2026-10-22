@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+repro_out/
+scratch/
+tmp/
+downloads/

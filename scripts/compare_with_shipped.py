@@ -1,0 +1,120 @@
+"""Compare every file reproduce_from_data.sh wrote with the shipped file at the same path under data/, then print the
+paper's headline numbers from the recomputed files.
+
+JSON and CSV are compared value by value (numbers within a relative 1e-9, so only float noise passes); TXT line by line.
+CSV rows are compared after sorting (parallel scoring writes them in any order), and run_* columns (paths to the
+predictions on the machine that made the file) are ignored. All bootstraps use fixed seeds, so a match is expected
+to be exact.
+
+Usage: python -I compare_with_shipped.py <out_dir> [<data_dir>=data]
+Exit status 1 if any file differs or is missing.
+"""
+import csv
+import json
+import math
+import os
+import sys
+
+
+def same(a, b):
+    if isinstance(a, (int, float)) and isinstance(b, (int, float)) and not isinstance(a, bool):
+        if math.isnan(a) or math.isnan(b):
+            return math.isnan(a) and math.isnan(b)
+        return abs(a - b) <= 1e-9 * max(1.0, abs(a), abs(b))
+    return a == b
+
+
+def num(s):
+    try:
+        return float(s)
+    except ValueError:
+        return s
+
+
+def diff_json(a, b, path, out):
+    if isinstance(a, dict) and isinstance(b, dict):
+        for k in sorted(set(a) | set(b), key=str):
+            if k not in a or k not in b:
+                out.append(f"{path}.{k}: only in {'shipped' if k in b else 'recomputed'}")
+            else:
+                diff_json(a[k], b[k], f"{path}.{k}", out)
+    elif isinstance(a, list) and isinstance(b, list) and len(a) == len(b):
+        for i, (x, y) in enumerate(zip(a, b)):
+            diff_json(x, y, f"{path}[{i}]", out)
+    elif not same(a, b):
+        out.append(f"{path}: recomputed {a!r} vs shipped {b!r}")
+
+
+def read_csv(p):
+    rows = list(csv.reader(open(p)))
+    keep = [j for j, c in enumerate(rows[0]) if not c.startswith("run_")]
+    rows = [[r[j] for j in keep if j < len(r)] for r in rows]
+    return rows[:1] + sorted(rows[1:])
+
+
+def diff_csv(p, q, out):
+    a, b = read_csv(p), read_csv(q)
+    if a[:1] != b[:1]:
+        out.append("header differs")
+    if len(a) != len(b):
+        out.append(f"{len(a) - 1} rows recomputed vs {len(b) - 1} shipped")
+    for i, (r, s) in enumerate(zip(a[1:], b[1:]), 2):
+        for j, (x, y) in enumerate(zip(r, s)):
+            if not same(num(x), num(y)):
+                out.append(f"line {i}, column {a[0][j] if j < len(a[0]) else j}: {x!r} vs {y!r}")
+
+
+def main():
+    out_dir = sys.argv[1]
+    data_dir = sys.argv[2] if len(sys.argv) > 2 else "data"
+    rec = os.path.join(out_dir, "data")
+    n_ok, bad = 0, 0
+    for root, _, files in sorted(os.walk(rec)):
+        for f in sorted(files):
+            if not f.endswith((".json", ".csv", ".txt")):
+                continue
+            p = os.path.join(root, f)
+            rel = os.path.relpath(p, rec)
+            q = os.path.join(data_dir, rel)
+            out = []
+            if not os.path.exists(q):
+                out.append("no shipped file")
+            elif f.endswith(".json"):
+                diff_json(json.load(open(p)), json.load(open(q)), "", out)
+            elif f.endswith(".csv"):
+                diff_csv(p, q, out)
+            elif open(p).read().splitlines() != open(q).read().splitlines():
+                out.append("text differs")
+            if out:
+                bad += 1
+                print(f"DIFF  {rel}  ({len(out)} differences)")
+                for line in out[:5]:
+                    print("        " + line)
+            else:
+                n_ok += 1
+                print(f"same  {rel}")
+    print(f"\n{n_ok} files identical to the shipped ones, {bad} differ")
+
+    e = json.load(open(os.path.join(rec, "endpoints", "endpoints_primary.json")))
+    x = json.load(open(os.path.join(rec, "extra_checks_2026-10-22", "extra_checks.json")))
+    arm = json.load(open(os.path.join(rec, "eplus", "final_2026-10-22", "arm_checks.json")))
+    ci = lambda v: f"{v['est']:+.3f} [{v['lo']:.3f}, {v['hi']:.3f}]"
+    au = e["E2"]["auroc"]
+    agree = sum(e["E1"][p]["n_both_fail_agree"] for p in ("B2-C1", "B2-P1", "C1-P1"))
+    both = sum(e["E1"][p]["n_both_fail"] for p in ("B2-C1", "B2-P1", "C1-P1"))
+    nf = arm["A_unmatched"]["all"]["delta1"]["novel_minus_familiar"]
+    print("\nHeadline numbers (recomputed; paper values in brackets):")
+    print(f"  interfaces / entries          {e['n_interfaces']} / {e['n_entries']}   [122 / 104]")
+    print(f"  AUROC A, ipTM, C              {au['A']['est']:.3f}, {au['iptm']['est']:.3f}, {au['C']['est']:.3f}   [0.951, 0.860, 0.866]")
+    print(f"  delta1                        {ci(e['E2']['delta1_iptmA_minus_iptm'])}   [+0.092 [0.053, 0.131]]")
+    print(f"  delta2                        {ci(e['E2']['delta2_iptmA_minus_iptmC'])}   [+0.054 [0.021, 0.093]]")
+    print(f"  joint failures that agree     {agree} of {both}   [15 of 93]")
+    print(f"  medoid / max rank-ipTM / oracle success  {100 * e['E3']['medoid_max_A']['est']:.1f} / "
+          f"{100 * e['E3']['max_rank_iptm']['est']:.1f} / {100 * e['E3']['oracle']['est']:.1f} %   [72.1 / 73.0 / 76.2]")
+    print(f"  delta1 novel minus familiar   {nf[0]:+.3f} [{nf[1]:.3f}, {nf[2]:.3f}]   [+0.103 [0.047, 0.162]]")
+    print(f"  AUROC other models' ipTM      {x['a_core']['auroc']['O_mean_r']['est']:.3f}   [0.868]")
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()

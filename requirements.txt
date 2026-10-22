@@ -1,0 +1,9 @@
+# Versions the analysis was run and tested with (Python 3.12).
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.9.1
+pandas==3.0.6
+matplotlib==3.11.2
+gemmi==0.7.5
+biopython==1.88
+DockQ==2.1.3
