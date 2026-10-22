@@ -1,0 +1,45 @@
+diff --git a/MSA/msa_generation.py b/MSA/msa_generation.py
+index 196adcc..cd09882 100644
+--- a/MSA/msa_generation.py
++++ b/MSA/msa_generation.py
+@@ -387,27 +387,25 @@ def msa_generation(args):
+             match args.msa:
+                 case "colab":
+                     log.info("Running MSA generation using Colab...")
++                    # S2 patch (21 Oct 2026):
++                    # 1. colabfold_batch from scripts/s2e_msa_shim: read timeout 120 s instead of 6.02 s;
++                    # 2. a templates_<n> folder left by a cut-off download (no pdb70_cs219.ffindex link) is removed,
++                    #    otherwise ColabFold skips the download and every later try fails ("Could not find CIFs");
++                    # 3. no quiet rerun without templates: that is not the E+ setting, so the MSA step fails instead
++                    #    (the queue worker logs it as MSA-FAILED, not an attempt, and tries again later).
++                    for stale_t in glob.glob(os.path.join(msa_dir, "*_env", "templates_*")):
++                        if not os.path.lexists(os.path.join(stale_t, "pdb70_cs219.ffindex")):
++                            log.warning(f"removing incomplete template folder {stale_t}")
++                            shutil.rmtree(stale_t, ignore_errors=True)
+                     run_logged(
++                        f"PATH=$S2_BASE/scripts/s2e_msa_shim:$PATH "
+                         f"colabfold_batch --msa-only --templates "
+                         f"{parsed_fasta_path} {msa_dir}",
+                         log,
+                     )
+                     if not os.path.exists(main_a3m):
+-                        log.warning(
+-                            "colabfold produced no a3m (likely template/hhsearch "
+-                            "failure); retrying without templates."
+-                        )
+-                        for stale_t in [os.path.join(msa_dir, "pdb70.m8")] + glob.glob(
+-                            os.path.join(msa_dir, "templates_*")
+-                        ):
+-                            if os.path.isdir(stale_t):
+-                                shutil.rmtree(stale_t, ignore_errors=True)
+-                            elif os.path.exists(stale_t):
+-                                os.remove(stale_t)
+-                        run_logged(
+-                            f"colabfold_batch --msa-only "
+-                            f"{parsed_fasta_path} {msa_dir}",
+-                            log,
++                        raise RuntimeError(
++                            "colabfold produced no a3m; S2 patch: not retrying without templates"
+                         )
+                     output_msa = main_a3m
+                     output_yaml = split_colab_a3m_write_yaml(output_msa)

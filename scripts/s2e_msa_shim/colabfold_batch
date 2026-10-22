@@ -1,0 +1,32 @@
+#!/usr/bin/env -S python -I
+"""colabfold_batch with a longer read timeout on the ColabFold API (s2e_msa_build.py puts this directory first on PATH).
+
+ColabFold calls requests.get/post with timeout=6.02 s. On 21 Oct the server finished the search (~9 min) and then
+sent the result tar too slowly: every download read timed out, 5 times in a row, and the MSA step failed. Here a call
+with timeout=6.02 gets (6.02, S2_MSA_READ_TIMEOUT) instead (connect 6.02 s as before, read default 120 s). Nothing
+else changes: same server, same queries, same a3m and template files.
+"""
+import functools
+import os
+import sys
+
+import requests
+
+READ_S = float(os.environ.get("S2_MSA_READ_TIMEOUT", "120"))
+
+
+def _longer(f):
+    @functools.wraps(f)
+    def g(*a, **kw):
+        if kw.get("timeout") == 6.02:
+            kw["timeout"] = (6.02, READ_S)
+        return f(*a, **kw)
+    return g
+
+
+requests.get = _longer(requests.get)
+requests.post = _longer(requests.post)
+
+from colabfold.batch import main  # noqa: E402
+
+sys.exit(main())
