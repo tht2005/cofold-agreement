@@ -1,5 +1,5 @@
 """Compare every file reproduce_from_data.sh wrote with the shipped file at the same path under data/, then print the
-paper's headline numbers from the recomputed files.
+paper's headline numbers from the recomputed files (skipped when they are not all there, as after run_from_scratch.sh).
 
 JSON and CSV are compared value by value (numbers within a relative 1e-9, so only float noise passes); TXT line by line.
 CSV rows are compared after sorting (parallel scoring writes them in any order), and run_* columns (paths to the
@@ -95,9 +95,13 @@ def main():
                 print(f"same  {rel}")
     print(f"\n{n_ok} files identical to the shipped ones, {bad} differ")
 
-    e = json.load(open(os.path.join(rec, "endpoints", "endpoints_primary.json")))
-    x = json.load(open(os.path.join(rec, "extra_checks_2026-10-22", "extra_checks.json")))
-    arm = json.load(open(os.path.join(rec, "eplus", "final_2026-10-22", "arm_checks.json")))
+    heads = [os.path.join(rec, "endpoints", "endpoints_primary.json"),
+             os.path.join(rec, "extra_checks_2026-10-22", "extra_checks.json"),
+             os.path.join(rec, "eplus", "final_2026-10-22", "arm_checks.json")]
+    if not all(os.path.exists(p) for p in heads):  # run_from_scratch.sh writes the low-homology files only
+        print("Headline numbers skipped: they need the full output of reproduce_from_data.sh")
+        sys.exit(1 if bad else 0)
+    e, x, arm = (json.load(open(p)) for p in heads)
     ci = lambda v: f"{v['est']:+.3f} [{v['lo']:.3f}, {v['hi']:.3f}]"
     au = e["E2"]["auroc"]
     agree = sum(e["E1"][p]["n_both_fail_agree"] for p in ("B2-C1", "B2-P1", "C1-P1"))

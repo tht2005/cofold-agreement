@@ -7,6 +7,7 @@ reference has no interface counts as 0.
 Usage: python -I s2_endpoints.py <prep_dir> <scores_dir> <s2_targets.csv> <novelty_labels.csv> <out_dir>
           [--K 5|25] [--success 0.23] [--kind all|hetero|homo] [--tag name]
 Writes <out_dir>/endpoints_<tag>.json and the per-target table <out_dir>/per_target_<tag>.csv.
+On a set too small for the leave-one-entry-out models (e.g. a few new complexes), only the per-target table.
 """
 import argparse
 import csv
@@ -122,6 +123,12 @@ def main():
         w.writeheader()
         w.writerows(T)
     entries = sorted({r["entry"] for r in T})
+    # E2's leave-one-entry-out models need successes and failures among the other entries, for every entry left out
+    outcomes = [(r["entry"], r[f"y_{m}"]) for r in T for m in MODELS]
+    if any(len({o for e2, o in outcomes if e2 != e}) < 2 for e in entries):
+        print(f"[{a.tag}] n={len(T)} ({len(entries)} entries): wrote per_target_{a.tag}.csv only; the statistics need "
+              "successes and failures among the other entries whichever entry is left out")
+        return
     tgroups = {e: np.array([k for k, r in enumerate(T) if r["entry"] == e]) for e in entries}
     col = lambda name, idx: np.array([T[k][name] for k in idx], float)
     res = {"n_interfaces": len(T), "n_entries": len(entries), "K": a.K, "success": a.success, "kind": a.kind,
