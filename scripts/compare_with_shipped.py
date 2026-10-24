@@ -117,6 +117,15 @@ def main():
           f"{100 * e['E3']['max_rank_iptm']['est']:.1f} / {100 * e['E3']['oracle']['est']:.1f} %   [72.1 / 73.0 / 76.2]")
     print(f"  delta1 novel minus familiar   {nf[0]:+.3f} [{nf[1]:.3f}, {nf[2]:.3f}]   [+0.103 [0.047, 0.162]]")
     print(f"  AUROC other models' ipTM      {x['a_core']['auroc']['O_mean_r']['est']:.3f}   [0.868]")
+    g = os.path.join(rec, "a13_checks_2026-10-23")
+    if os.path.exists(os.path.join(g, "direct_contrasts.json")):
+        dc = json.load(open(os.path.join(g, "direct_contrasts.json")))
+        print(f"  AUROC A minus ipTM            {ci(dc['pooled_A_minus_iptm'])}   [+0.091 [0.036, 0.146]]")
+        print(f"  ... Boltz-2 only              {ci(dc['B2_A_minus_iptm'])}   [+0.166 [0.069, 0.261]]")
+    if os.path.exists(os.path.join(g, "ligand", "a13h_stats.json")):
+        lg = json.load(open(os.path.join(g, "ligand", "a13h_stats.json")))
+        print(f"  ligand reruns: delta1 pair    {ci(lg['ligand']['delta1_pair'])}   [+0.078 [0.040, 0.115]]")
+        print(f"  ... pooled with bridge        {ci(lg['pooled']['delta1_pair'])}   [+0.087 [0.051, 0.124]]")
     sys.exit(1 if bad else 0)
 
 

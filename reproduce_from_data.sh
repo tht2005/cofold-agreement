@@ -13,7 +13,9 @@ O=${1:-repro_out}
 JOBS=${JOBS:-$(nproc 2>/dev/null || echo 4)}; [ "$JOBS" -gt 8 ] && JOBS=8
 D=data; F=$D/eplus/final_2026-10-22; S=scripts
 R=$O/data; RF=$R/eplus/final_2026-10-22
-mkdir -p "$R/endpoints" "$RF/endpoints_familiar" "$RF/endpoints_bridge" "$R/extra_checks_2026-10-22" "$O/figures" "$O/logs"
+G=$D/a13_checks_2026-10-23; RG=$R/a13_checks_2026-10-23
+mkdir -p "$R/endpoints" "$RF/endpoints_familiar" "$RF/endpoints_bridge" "$R/extra_checks_2026-10-22" "$RG/ligand/endpoints_ligand" \
+  "$O/figures" "$O/logs"
 
 pids=(); names=()
 run() {  # run <name> <command...>: in the background, at most JOBS at a time; output to $O/logs/<name>.log
@@ -45,6 +47,9 @@ run familiar_hetero ep $L --K 5 --kind hetero --tag eplus_familiar_hetero
 run familiar_homo   ep $L --K 5 --kind homo --tag eplus_familiar_homo
 run bridge_endpoints ep $F/prep_bridge $F/scores_bridge $F/bridge_targets.csv $F/novelty_bridge.csv $RF/endpoints_bridge \
   --K 5 --tag eplus_bridge
+# A13(h): ligand-bearing entries rerun with their ligands (chain-pair ipTM available)
+run ligand_endpoints ep $G/ligand/prep_ligand $G/ligand/scores_ligand $G/ligand/ligand_targets.csv $G/ligand/novelty_ligand.csv \
+  $RG/ligand/endpoints_ligand --K 5 --tag ligand
 run bridge_check $PY -I $S/s2e_bridge.py $D/prep $D/scores $F/prep_bridge $F/scores_bridge $RF/bridge_final.csv
 # familiar vs low-homology, size-matched and ligand-free checks; its printout is a shipped file too
 run arm_checks sh -c "$PY -I $S/s2e_arm_checks.py $D/prep $D/scores $D/s2_targets.csv $D/novelty_labels.csv \
@@ -68,6 +73,12 @@ run extra_checks $PY -I $S/s2_extra_checks.py $R/endpoints/per_target_primary.cs
 run figure1 env MPLBACKEND=Agg $PY -I $S/s2_figure1.py $R/endpoints $O/figures/figure1
 run figure2 env MPLBACKEND=Agg $PY -I $S/s2e_figure2.py $RF/arm_checks.json $O/figures/figure2
 run tables  $PY -I $S/s2_tables.py $R/endpoints $O/figures/tables.tex
+# A13(g): A against ipTM and against C directly, pooled and per model
+run direct_contrasts $PY -I $S/s2_direct_contrasts.py $R/endpoints/per_target_primary.csv $RG/direct_contrasts.json
+# A13(h): chain-pair ipTM (+) A on the ligand reruns, and pooled with the ligand-free reruns (bridge)
+run ligand_stats $PY -I $S/s2l_stats.py $RG/ligand/endpoints_ligand/per_target_ligand.csv $G/ligand/pair_iptm_ligand.csv \
+  $G/ligand/prep_ligand/predictions.csv $RF/endpoints_bridge/per_target_eplus_bridge.csv $G/pair_iptm_bridge.csv \
+  $F/prep_bridge/predictions.csv $R/endpoints/per_target_primary.csv $RG/ligand/a13h_stats.json
 finish
 
 echo

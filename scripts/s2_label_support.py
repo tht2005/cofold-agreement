@@ -2,9 +2,13 @@
 
 For every core interface: the entry's experimental method (RCSB), whether assembly 1 is author-defined
 (pdbx_struct_assembly.details contains "author"), and PDBe-PISA 2.0 on assembly 1: the assembly's dissociation
-energy and the scored interface's area, solvation energy and p-value. The PISA interface is the one whose chains
-match the reference's chains (copy suffixes ignored) with the largest overlap of interface residues; reference
-interface residues have a heavy atom within 5 A of the other chain.
+energy and the scored interface's area, solvation energy and p-value. Interface names use label asym ids and PISA
+uses auth chain ids, so each label is mapped to its auth id (and entity) through FoldBench's reference file. The PISA
+interface is the one whose auth chains match the reference's (copy suffixes ignored) with the largest overlap of
+interface residues (rule "chain"); if none matches, the one whose two chains have the reference's entities, again by
+overlap and only if that overlap (Jaccard) is at least 0.5 (rule "entity", for symmetry copies PISA names differently).
+Otherwise the interface is unmatched (e.g. PISA lists no such interface). Reference interface residues have a heavy atom
+within 5 A of the other chain.
 
 Classes (X-ray): supported = author-defined and dG_diss > 0; partly = one of the two; unsupported = neither.
 Cryo-EM and NMR entries have no crystal lattice and count as supported.
@@ -31,6 +35,7 @@ from s2_extra_checks import MODELS, check_c, load  # noqa: E402
 
 SEED = 20261023
 CONTACT_A = 5.0
+MIN_ENTITY_JACCARD = 0.5  # an entity-only match must share most interface residues
 URLS = {"entry": "https://data.rcsb.org/rest/v1/core/entry/{P}",
         "assembly": "https://data.rcsb.org/rest/v1/core/assembly/{P}/1",
         "pisa_assembly": "https://www.ebi.ac.uk/pdbe/api/pisa/assembly/{p}/1",
@@ -66,12 +71,16 @@ def fetch(core_csv, dl):
 
 
 def ref_residues(ref_dir, entry, c1, c2):
-    """label_seq_ids of reference residues with a heavy atom within 5 A of the other chain."""
+    """label_seq_ids of reference residues with a heavy atom within 5 A of the other chain, and the reference's
+    polymer chains as {label asym id: (auth chain id, entity id)}."""
     st = gemmi.read_structure(os.path.join(ref_dir, f"{entry}.cif"))
     st.remove_hydrogens()
     atoms = {c1: [], c2: []}
+    chains = {}
     for ch in st[0]:
         for res in ch:
+            if res.entity_type == gemmi.EntityType.Polymer:
+                chains.setdefault(res.subchain, (ch.name, res.entity_id))
             if res.subchain in atoms:
                 for at in res:
                     atoms[res.subchain].append((res.label_seq, at.pos.tolist()))
@@ -82,29 +91,37 @@ def ref_residues(ref_dir, entry, c1, c2):
         tree = cKDTree(np.array([x for _, x in atoms[b]]))
         near = tree.query_ball_point(np.array([x for _, x in atoms[a]]), CONTACT_A)
         out.append({atoms[a][i][0] for i, nb in enumerate(near) if nb})
-    return out
+    return out[0], out[1], chains
 
 
 def base(chain):
     return chain.split("-")[0]
 
 
-def match_pisa(interfaces, c1, c2, r1, r2):
-    best = None
-    for itf in interfaces:
-        mols = itf["molecules"]
-        if len(mols) != 2 or {base(m["chain_id"]) for m in mols} != {base(c1), base(c2)}:
-            continue
-        sets = [{int(s) for s, b in zip(m["residue_label_seq_ids"], m["buried_surface_areas"]) if b and b > 0}
-                for m in mols]
-        names = [m["chain_id"] for m in mols]
-        for (p1, p2), (n1, n2) in (((sets[0], sets[1]), names), ((sets[1], sets[0]), names[::-1])):
-            if base(n1) != base(c1) or base(n2) != base(c2):
+def match_pisa(interfaces, c1, c2, r1, r2, chains):
+    """Best PISA interface for reference chains c1, c2 (label ids): by auth chain ids, else by entities."""
+    (a1, e1), (a2, e2) = chains[c1], chains[c2]
+    entity = {base(a): e for a, e in chains.values()}
+    rules = (("chain", lambda n: base(n), (base(a1), base(a2))),
+             ("entity", lambda n: entity.get(base(n)), (e1, e2)))
+    for rule, key, want in rules:
+        best = None
+        for itf in interfaces:
+            mols = itf["molecules"]
+            if len(mols) != 2:
                 continue
-            j = (len(r1 & p1) + len(r2 & p2)) / max(1, len(r1 | p1) + len(r2 | p2))
-            if best is None or j > best[0]:
-                best = (j, itf, {n1, n2} == {c1, c2})
-    return best
+            sets = [{int(s) for s, b in zip(m["residue_label_seq_ids"], m["buried_surface_areas"]) if b and b > 0}
+                    for m in mols]
+            names = [m["chain_id"] for m in mols]
+            for (p1, p2), (n1, n2) in (((sets[0], sets[1]), names), ((sets[1], sets[0]), names[::-1])):
+                if (key(n1), key(n2)) != want:
+                    continue
+                j = (len(r1 & p1) + len(r2 & p2)) / max(1, len(r1 | p1) + len(r2 | p2))
+                if best is None or j > best[0]:
+                    best = (j, itf, {n1, n2} == {a1, a2}, rule)
+        if best and (rule == "chain" or best[0] >= MIN_ENTITY_JACCARD):
+            return best
+    return None
 
 
 def classify(method, author, dg):
@@ -125,8 +142,8 @@ def analyze(core_csv, dl, ref_dir, out):
         details = J("assembly").get("pdbx_struct_assembly", {}).get("details", "")
         pa = next(iter(J("pisa_assembly").values()))["assembly"]
         pis = next(iter(J("pisa_interfaces").values()))["assembly"].get("interfaces", [])
-        r1, r2 = ref_residues(ref_dir, r["entry"], c1, c2)
-        m = match_pisa(pis, c1, c2, r1, r2)
+        r1, r2, chains = ref_residues(ref_dir, r["entry"], c1, c2)
+        m = match_pisa(pis, c1, c2, r1, r2, chains)
         dg = pa.get("dissociation_energy")
         dg = None if dg in ("", None) else float(dg)
         author = "author" in details.lower()
@@ -138,7 +155,9 @@ def analyze(core_csv, dl, ref_dir, out):
                      "pisa_area": m[1]["interface_area"] if m else "",
                      "pisa_dG_i": m[1]["solvation_energy"] if m else "",
                      "pisa_p_value": m[1]["p_value"] if m else "",
+                     "auth_1": chains[c1][0], "auth_2": chains[c2][0],
                      "match_jaccard": round(m[0], 3) if m else "", "match_labels_equal": int(m[2]) if m else "",
+                     "match_rule": m[3] if m else "",
                      "support": classify(method, author, dg)})
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "label_support.csv"), "w", newline="") as fh:
@@ -160,6 +179,7 @@ def analyze(core_csv, dl, ref_dir, out):
                       "median_pisa_area": float(np.median([x["pisa_area"] for x in g if x["pisa_area"] != ""]))}
     res = {"classes": table,
            "unmatched": [x["iface"] for x in rows if x["pisa_interface_id"] == ""],
+           "match_rule": {k: sum(x["match_rule"] == k for x in rows) for k in ("chain", "entity")},
            "low_jaccard": [(x["iface"], x["match_jaccard"]) for x in rows
                            if x["match_jaccard"] != "" and x["match_jaccard"] < 0.5]}
     res["f1_drop_unsupported"] = check_c([dict(r) for r in core if sup[r["iface"]] != "unsupported"],

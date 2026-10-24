@@ -18,7 +18,7 @@
    },
    "author_defined": 28,
    "pisa_stable": 11,
-   "median_pisa_area": 771.415
+   "median_pisa_area": 757.665
   },
   "others": {
    "n": 93,
@@ -38,47 +38,18 @@
    },
    "author_defined": 87,
    "pisa_stable": 68,
-   "median_pisa_area": 956.635
+   "median_pisa_area": 964.31
   }
  },
  "unmatched": [
-  "8and-assembly1_A_B",
-  "8ih8-assembly1_A_B",
-  "8j49-assembly1_B_C",
-  "8k7y-assembly1_A_B",
-  "8kbh-assembly1_A_B",
-  "8ows-assembly1_A_B",
-  "8q6q-assembly1_A_B",
-  "8q9n-assembly1_A_E",
   "8rxa-assembly1_A_B",
-  "8tcs-assembly1_A_C",
-  "8whi-assembly1_A_C",
-  "8whi-assembly1_B_C",
-  "8wmt-assembly1_A_A-2",
-  "9bt4-assembly1_A_D",
-  "9bt4-assembly1_A_F",
-  "9bt4-assembly1_A_H",
-  "9cys-assembly1_A_B",
-  "9jf5-assembly1_A_B"
+  "8wmt-assembly1_A_A-2"
  ],
- "low_jaccard": [
-  [
-   "8j48-assembly1_A_B",
-   0.032
-  ],
-  [
-   "9bt4-assembly1_D_F",
-   0.128
-  ],
-  [
-   "9bt4-assembly1_D_H",
-   0.1
-  ],
-  [
-   "9bt4-assembly1_F_H",
-   0.0
-  ]
- ],
+ "match_rule": {
+  "chain": 120,
+  "entity": 0
+ },
+ "low_jaccard": [],
  "f1_drop_unsupported": {
   "n_interfaces": 122,
   "n_entries": 104,

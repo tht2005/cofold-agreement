@@ -22,7 +22,7 @@ bash reproduce_from_data.sh    # writes repro_out/; JOBS=n parallel steps (defau
 
 The script recomputes every result in the paper from the DockQ scores and prepared-structure tables in `data/`,
 redraws both figures and the tables into `repro_out/figures/`, and compares each recomputed file with the shipped
-one. Bootstraps use fixed seeds, so it should end with `30 files identical to the shipped ones, 0 differ`, followed
+one. Bootstraps use fixed seeds, so it should end with `34 files identical to the shipped ones, 0 differ`, followed
 by the headline numbers next to the paper's values.
 
 ## Rebuild from the public predictions (CPU, several hours)
@@ -54,6 +54,9 @@ python3 -I scripts/s2_label_support.py analyze data/endpoints/per_target_primary
 ```
 
 Both check the paper's counts first (15 of 93 agreeing joint failures; 29 interfaces where all three fail).
+`s2_label_support.py` maps FoldBench's label chain ids to the auth chain ids PISA uses through the reference files,
+then matches PISA interfaces by chain, or by entity when PISA names a symmetry copy differently (120 of 122 match by
+chain; 8RXA and one 8WMT symmetry copy have no PISA interface).
 
 ## Run the three models on a new complex (GPU)
 
@@ -174,6 +177,30 @@ The inputs built this way are identical to the 130 the paper ran (sequences, set
 `data/eplus/final_2026-10-22/`, and `reproduce_from_data.sh` shows the later steps (familiar vs low-homology checks,
 Figure 2). Thal-Kak reports a model that ran out of GPU memory as finished, which is why the audit step is there.
 
+## Re-run the ligand-bearing entries with ligands (GPU; amendment A13(h))
+
+The release gives only complex-level ipTM. To score chain-pair ipTM of the predicted interface, we reran the 50
+low-homology entries whose release runs had ligands, with those ligands and the release's settings (seed 1, five
+samples). 45 ran; 5 were left out because a ligand is given only as SMILES. The setup and `FOLDBENCH_REF` are as
+above, and the released predictions must be in their default place, because the proteins and ligand codes are read
+from them.
+
+```bash
+RUN=$S2_BASE/runs_ligand
+python3 -I scripts/s2l_make_inputs.py data/s2_targets.csv $RUN tools/model_config.yaml   # inputs, queue, ligand_entries.csv
+# run $RUN/queue.txt with the loop of the previous section (or scripts/s2e_run_queue.sh), then audit
+RUN_DIR=$RUN PY=python3 bash scripts/s2l_score.sh ligand_out 32   # collect, prep, DockQ, endpoints, chain-pair ipTM
+python3 -I scripts/s2l_stats.py ligand_out/endpoints_ligand/per_target_ligand.csv ligand_out/pair_iptm_ligand.csv \
+  ligand_out/prep_ligand/predictions.csv data/eplus/final_2026-10-22/endpoints_bridge/per_target_eplus_bridge.csv \
+  data/a13_checks_2026-10-23/pair_iptm_bridge.csv data/eplus/final_2026-10-22/prep_bridge/predictions.csv \
+  data/endpoints/per_target_primary.csv ligand_out/a13h_stats.json
+```
+
+One entry (8QJK) has an RNA chain, so Thal-Kak needs its RNA MSA databases (`scripts/s2l_install_rna_db.sh`; read
+its header first: Rfam must be switched to `easy-linclust` in Thal-Kak's `install/lib/build.sh`, as Thal-Kak itself
+documents, or the install can exhaust memory). `reproduce_from_data.sh` recomputes the endpoints and statistics of
+this check, and the direct contrasts of A13(g) (`s2_direct_contrasts.py`), from the shipped tables.
+
 ## What is in `data/`
 
 | path | content |
@@ -188,6 +215,7 @@ Figure 2). Thal-Kak reports a model that ran out of GPU memory as finished, whic
 | `assembly_check/` | whole-assembly instead of interface agreement |
 | `extra_checks_2026-10-22/` | post-hoc checks: other models' confidence as a baseline, agreement threshold, two doubtful labels removed, flag-rate view |
 | `a12_checks_2026-10-23/` | post-hoc checks: agreement of failing top-1s between models, within a model across seeds, and with random docked poses (`same_way_*`); method, assembly provenance and PISA stability per interface, and the endpoints on supported interfaces (`label_support.*`) |
+| `a13_checks_2026-10-23/` | post-hoc checks: AUROC of A against ipTM and against C, pooled and per model (`direct_contrasts.json`); the ligand reruns (`ligand/`: targets, prepared-structure tables, DockQ scores, endpoints, chain-pair ipTM per sample, statistics in `a13h_stats.json`), the 50 entries and why 5 were left out (`ligand_entries.csv`), and chain-pair ipTM of the ligand-free reruns (`pair_iptm_bridge.csv`) |
 | `g1_screen.csv` | self-template screen: chains copied almost exactly from their own crystal structure |
 
 ## Columns and labels
@@ -206,7 +234,7 @@ Figure 2). Thal-Kak reports a model that ran out of GPU memory as finished, whic
   of a hit in the ColabFold template snapshot (pdb100_230517).
 - Labels in the code and JSON: E1 joint failures, E2 correctness signals (AUROC), E3 structure selection, E4 novelty
   (descriptive); G1/G2 pre-analysis checks (templates; success rates against FoldBench's published numbers);
-  A4–A12 amendments of the analysis protocol, each fixed before the numbers it governs were computed.
+  A4–A13 amendments of the analysis protocol, each fixed before the numbers it governs were computed.
 - CIs are 95% percentile bootstrap intervals over PDB entries (10,000 draws; an entry's interfaces move together).
 
 ## License
