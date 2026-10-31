@@ -130,6 +130,13 @@ def main():
     if os.path.exists(wp):  # post hoc, no rule written first
         w1 = json.load(open(wp))["w1"]
         print(f"  delta1 without Boltz-2        {ci(w1['pooled_without_B2']['delta1'])}   [+0.057 [0.023, 0.094]]")
+    sub = os.path.join(rec, "iptm_level_2026-10-22", "check_a_subsets.txt")
+    if os.path.exists(sub):  # post hoc, no rule written first
+        lines = open(sub).read().splitlines()
+        i = lines.index(next(s for s in lines if s.startswith("2 chains, no ligands:")))
+        get = lambda key: next(s.split(key, 1)[1].strip() for s in lines[i + 1:i + 7] if key in s)
+        print(f"  2 protein chains, no ligands  AUROC ipTM {get('AUROC iptm ')[:5]}, A {get('AUROC A ')[:5]}; "
+              f"delta1 {get('delta1 (ipTM+A - ipTM)')}   [0.920, 0.926; +0.039 [-0.009, 0.093]]")
     sys.exit(1 if bad else 0)
 
 

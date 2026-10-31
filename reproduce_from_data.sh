@@ -13,9 +13,9 @@ O=${1:-repro_out}
 JOBS=${JOBS:-$(nproc 2>/dev/null || echo 4)}; [ "$JOBS" -gt 8 ] && JOBS=8
 D=data; F=$D/eplus/final_2026-10-22; S=scripts
 R=$O/data; RF=$R/eplus/final_2026-10-22
-G=$D/a13_checks_2026-10-23; RG=$R/a13_checks_2026-10-23; RW=$R/weakpoints_2026-10-31
+G=$D/a13_checks_2026-10-23; RG=$R/a13_checks_2026-10-23; RW=$R/weakpoints_2026-10-31; RI=$R/iptm_level_2026-10-22
 mkdir -p "$R/endpoints" "$RF/endpoints_familiar" "$RF/endpoints_bridge" "$R/extra_checks_2026-10-22" "$RG/ligand/endpoints_ligand" \
-  "$RW" "$O/figures" "$O/logs"
+  "$RW" "$RI" "$O/figures" "$O/logs"
 
 pids=(); names=()
 run() {  # run <name> <command...>: in the background, at most JOBS at a time; output to $O/logs/<name>.log
@@ -85,6 +85,10 @@ run weakpoints sh -c "$PY -I $S/s2_weakpoints.py $R/endpoints/per_target_primary
   $RW/weakpoints.json $RG/ligand/endpoints_ligand/per_target_ligand.csv $G/ligand/pair_iptm_ligand.csv \
   $G/ligand/prep_ligand/predictions.csv $RF/endpoints_bridge/per_target_eplus_bridge.csv $G/pair_iptm_bridge.csv \
   $F/prep_bridge/predictions.csv > $RW/weakpoints.txt"
+# post hoc (22 Oct), no rule written first: AUROCs and delta1 by number of protein chains and ligands (with two protein
+# chains and no ligands, complex ipTM is the interface's own); its printout is the shipped file
+run iptm_subsets sh -c "$PY -I $S/s2_check_iptm_subsets.py $D/prep/predictions.csv $F/entry_features.csv \
+  $R/endpoints/per_target_primary.csv > $RI/check_a_subsets.txt"
 finish
 
 echo
