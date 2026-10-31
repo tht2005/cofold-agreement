@@ -1,0 +1,27 @@
+W1 per model: AUROC ipTM / A / ipTM+A | A - ipTM | delta1 (ipTM+A - ipTM) | share of ipTM misranking removed
+  B2 (fail 38): 0.791 / 0.957 / 0.932 | +0.166 [+0.069, +0.261] | +0.141 [+0.077, +0.206] | 67%
+     O (others' rank ipTM) 0.872; A - O +0.085 [+0.002, +0.177]; ipTM+A - ipTM+O +0.070 [+0.012, +0.136]
+     ipTM AUROC homo 0.779, hetero 0.488; confident failures {'median_success_iptm': 0.8895, 'n': 6, 'n_homo': 2, 'n_low_A': 4}
+  C1 (fail 37): 0.916 / 0.955 / 0.977 | +0.039 [-0.032, +0.113] | +0.061 [+0.028, +0.104] | 73%
+     O (others' rank ipTM) 0.883; A - O +0.072 [-0.019, +0.173]; ipTM+A - ipTM+O +0.053 [+0.015, +0.100]
+     ipTM AUROC homo 0.904, hetero 0.898; confident failures {'median_success_iptm': 0.828, 'n': 0, 'n_homo': 0, 'n_low_A': 0}
+  P1 (fail 38): 0.911 / 0.946 / 0.958 | +0.036 [-0.040, +0.119] | +0.047 [-0.002, +0.109] | 53%
+     O (others' rank ipTM) 0.844; A - O +0.102 [-0.019, +0.243]; ipTM+A - ipTM+O +0.069 [-0.009, +0.170]
+     ipTM AUROC homo 0.958, hetero 0.548; confident failures {'median_success_iptm': 0.88, 'n': 0, 'n_homo': 0, 'n_low_A': 0}
+W1 pooled without B2 (244 pairs, 75 fail): AUROC {"iptm": 0.906, "A": 0.949, "r": 0.913, "iptm+A": 0.964, "r+A": 0.967}; delta1 +0.057 [+0.023, +0.094]; with rank ipTM +0.055 [+0.023, +0.087]
+W1 pooled, rank ipTM: AUROC r 0.872, r+A 0.955; delta1_r +0.083 [+0.046, +0.121]
+W2 homo: n 86, fails {'B2': 34.0, 'C1': 33.0, 'P1': 33.0}, all three fail 29, shared fraction 0.91 CI +0.910 [+0.844, +0.962]
+     B2-C1: joint 31.0 (independent 13.05), same wrong 2.0
+     B2-P1: joint 30.0 (independent 13.05), same wrong 6.0
+     C1-P1: joint 30.0 (independent 12.66), same wrong 5.0
+W2 hetero: n 36, fails {'B2': 4.0, 'C1': 4.0, 'P1': 5.0}, all three fail 0, shared fraction 0.15 CI +0.154 [+0.000, +0.250]
+     B2-C1: joint 0.0 (independent 0.44), same wrong 0.0
+     B2-P1: joint 2.0 (independent 0.56), same wrong 2.0
+     C1-P1: joint 0.0 (independent 0.56), same wrong 0.0
+W2 hetero if homo-like sharing: {"B2-C1": {"expected": 3.64, "P(J<=obs)": 6.560999999999991e-05}, "B2-P1": {"expected": 3.64, "P(J<=obs)": 0.04296482999999997}, "C1-P1": {"expected": 3.64, "P(J<=obs)": 6.560999999999991e-05}}
+W2 homo supported: {"n": 50, "fails": {"B2": 13.0, "C1": 12.0, "P1": 11.0}, "shared_fraction": 0.8611111111111112, "all_three_fail": 10}
+W2 homo other: {"n": 36, "fails": {"B2": 21.0, "C1": 21.0, "P1": 22.0}, "shared_fraction": 0.9375, "all_three_fail": 19}
+support values: ['partly', 'supported']
+W1 reruns B2 (89 interfaces, 29 fail): AUROC complex ipTM 0.746, pair ipTM 0.784, A 0.963, pair+A 0.925 | pair - ipTM +0.038 [-0.003, +0.079] | A - pair +0.179 [+0.070, +0.287] | pair+A - pair +0.141 [+0.070, +0.212]
+W1 reruns C1 (89 interfaces, 26 fail): AUROC complex ipTM 0.908, pair ipTM 0.923, A 0.941, pair+A 0.962 | pair - ipTM +0.016 [-0.022, +0.058] | A - pair +0.018 [-0.062, +0.099] | pair+A - pair +0.039 [+0.010, +0.079]
+W1 reruns P1 (89 interfaces, 29 fail): AUROC complex ipTM 0.885, pair ipTM 0.925, A 0.935, pair+A 0.959 | pair - ipTM +0.041 [-0.004, +0.099] | A - pair +0.010 [-0.058, +0.068] | pair+A - pair +0.034 [-0.001, +0.068]

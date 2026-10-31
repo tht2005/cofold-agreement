@@ -126,6 +126,10 @@ def main():
         lg = json.load(open(os.path.join(g, "ligand", "a13h_stats.json")))
         print(f"  ligand reruns: delta1 pair    {ci(lg['ligand']['delta1_pair'])}   [+0.078 [0.040, 0.115]]")
         print(f"  ... pooled with bridge        {ci(lg['pooled']['delta1_pair'])}   [+0.087 [0.051, 0.124]]")
+    wp = os.path.join(rec, "weakpoints_2026-10-31", "weakpoints.json")
+    if os.path.exists(wp):  # post hoc, no rule written first
+        w1 = json.load(open(wp))["w1"]
+        print(f"  delta1 without Boltz-2        {ci(w1['pooled_without_B2']['delta1'])}   [+0.057 [0.023, 0.094]]")
     sys.exit(1 if bad else 0)
 
 

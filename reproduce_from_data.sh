@@ -13,9 +13,9 @@ O=${1:-repro_out}
 JOBS=${JOBS:-$(nproc 2>/dev/null || echo 4)}; [ "$JOBS" -gt 8 ] && JOBS=8
 D=data; F=$D/eplus/final_2026-10-22; S=scripts
 R=$O/data; RF=$R/eplus/final_2026-10-22
-G=$D/a13_checks_2026-10-23; RG=$R/a13_checks_2026-10-23
+G=$D/a13_checks_2026-10-23; RG=$R/a13_checks_2026-10-23; RW=$R/weakpoints_2026-10-31
 mkdir -p "$R/endpoints" "$RF/endpoints_familiar" "$RF/endpoints_bridge" "$R/extra_checks_2026-10-22" "$RG/ligand/endpoints_ligand" \
-  "$O/figures" "$O/logs"
+  "$RW" "$O/figures" "$O/logs"
 
 pids=(); names=()
 run() {  # run <name> <command...>: in the background, at most JOBS at a time; output to $O/logs/<name>.log
@@ -79,6 +79,12 @@ run direct_contrasts $PY -I $S/s2_direct_contrasts.py $R/endpoints/per_target_pr
 run ligand_stats $PY -I $S/s2l_stats.py $RG/ligand/endpoints_ligand/per_target_ligand.csv $G/ligand/pair_iptm_ligand.csv \
   $G/ligand/prep_ligand/predictions.csv $RF/endpoints_bridge/per_target_eplus_bridge.csv $G/pair_iptm_bridge.csv \
   $F/prep_bridge/predictions.csv $R/endpoints/per_target_primary.csv $RG/ligand/a13h_stats.json
+# post hoc (31 Oct), no rule written first: per-model gains, the gain without Boltz-2, shared failures by kind;
+# its printout is a shipped file too
+run weakpoints sh -c "$PY -I $S/s2_weakpoints.py $R/endpoints/per_target_primary.csv $D/a12_checks_2026-10-23/label_support.csv \
+  $RW/weakpoints.json $RG/ligand/endpoints_ligand/per_target_ligand.csv $G/ligand/pair_iptm_ligand.csv \
+  $G/ligand/prep_ligand/predictions.csv $RF/endpoints_bridge/per_target_eplus_bridge.csv $G/pair_iptm_bridge.csv \
+  $F/prep_bridge/predictions.csv > $RW/weakpoints.txt"
 finish
 
 echo

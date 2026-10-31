@@ -22,7 +22,7 @@ bash reproduce_from_data.sh    # writes repro_out/; JOBS=n parallel steps (defau
 
 The script recomputes every result in the paper from the DockQ scores and prepared-structure tables in `data/`,
 redraws both figures and the tables into `repro_out/figures/`, and compares each recomputed file with the shipped
-one. Bootstraps use fixed seeds, so it should end with `34 files identical to the shipped ones, 0 differ`, followed
+one. Bootstraps use fixed seeds, so it should end with `36 files identical to the shipped ones, 0 differ`, followed
 by the headline numbers next to the paper's values.
 
 ## Rebuild from the public predictions (CPU, several hours)
@@ -216,6 +216,7 @@ this check, and the direct contrasts of A13(g) (`s2_direct_contrasts.py`), from 
 | `extra_checks_2026-10-22/` | post-hoc checks: other models' confidence as a baseline, agreement threshold, two doubtful labels removed, flag-rate view |
 | `a12_checks_2026-10-23/` | post-hoc checks: agreement of failing top-1s between models, within a model across seeds, and with random docked poses (`same_way_*`); method, assembly provenance and PISA stability per interface, and the endpoints on supported interfaces (`label_support.*`) |
 | `a13_checks_2026-10-23/` | post-hoc checks: AUROC of A against ipTM and against C, pooled and per model (`direct_contrasts.json`); the ligand reruns (`ligand/`: targets, prepared-structure tables, DockQ scores, endpoints, chain-pair ipTM per sample, statistics in `a13h_stats.json`), the 50 entries and why 5 were left out (`ligand_entries.csv`), and chain-pair ipTM of the ligand-free reruns (`pair_iptm_bridge.csv`) |
+| `weakpoints_2026-10-31/` | post-hoc check computed with no rule written first: the gain from adding agreement to ipTM per model and without Boltz-2 (the paper quotes the latter), the same with chain-pair ipTM on the reruns, and how often a second model shares a failure on homomeric and heteromeric interfaces (`weakpoints.json`, printout `weakpoints.txt`) |
 | `g1_screen.csv` | self-template screen: chains copied almost exactly from their own crystal structure |
 
 ## Columns and labels
@@ -234,7 +235,8 @@ this check, and the direct contrasts of A13(g) (`s2_direct_contrasts.py`), from 
   of a hit in the ColabFold template snapshot (pdb100_230517).
 - Labels in the code and JSON: E1 joint failures, E2 correctness signals (AUROC), E3 structure selection, E4 novelty
   (descriptive); G1/G2 pre-analysis checks (templates; success rates against FoldBench's published numbers);
-  A4–A13 amendments of the analysis protocol, each fixed before the numbers it governs were computed.
+  A4–A13 amendments of the analysis protocol, each fixed before the numbers it governs were computed;
+  `weakpoints_2026-10-31/` is the one check computed with no rule written first.
 - CIs are 95% percentile bootstrap intervals over PDB entries (10,000 draws; an entry's interfaces move together).
 
 ## License
