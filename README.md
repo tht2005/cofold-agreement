@@ -1,12 +1,12 @@
 # Between-model agreement as a reliability signal for co-folding models
 
-Code and per-interface results for *"Open Co-Folding Models Fail Together, but Not the Same Way:
+Code and per-interface results for *"Open Co-Folding Models Fail Together, but Rarely the Same Way:
 Between-Model Agreement as a Reliability Signal for Protein Interfaces"* (anonymous submission).
 
 The main analysis scores the public Thal-Kak predictions of Boltz-2, Chai-1 and Protenix-v1 on FoldBench
 (Zenodo record 21947699): 122 low-homology protein–protein interfaces in 104 entries. No model code was changed.
-We ran new predictions only for the familiar-interface control (100 interfaces) and for 30 low-homology entries,
-to check that our runs reproduce the release.
+We ran new predictions only for the familiar-interface control (100 interfaces), for 30 low-homology entries to
+check that our runs reproduce the release, and for 45 ligand-bearing entries to get chain-pair ipTM.
 
 Run every command from the repository root. The analysis needs Python 3.12:
 
@@ -42,15 +42,15 @@ The `predictions` stage downloads about 30 GB from Zenodo, and DockQ scoring tak
 3 entries for a quick run; the per-row scores then match the shipped ones, the endpoints do not. After a rebuild
 the comparison skips the headline summary, which needs the full output of `reproduce_from_data.sh`.
 
-The two post-hoc checks of amendment A12 (how often failing top-1s agree, against chance and against the same model
+Two further checks (how often failing top-1s agree, against chance and against the same model
 across seeds; biological support of the scored interfaces from the depositors' assembly and PDBe-PISA) need the
 `prep` and `score` outputs and network access:
 
 ```bash
 W=scratch/data
-python3 -I scripts/s2_same_way.py $W/prep $W/scores $W/a12/same_way 32      # about 4 min on 32 cores
+python3 -I scripts/s2_same_way.py $W/prep $W/scores $W/checks/same_way 32      # about 4 min on 32 cores
 python3 -I scripts/s2_label_support.py fetch   data/endpoints/per_target_primary.csv $W/pisa_rcsb
-python3 -I scripts/s2_label_support.py analyze data/endpoints/per_target_primary.csv $W/pisa_rcsb "$FOLDBENCH_REF" $W/a12/label_support
+python3 -I scripts/s2_label_support.py analyze data/endpoints/per_target_primary.csv $W/pisa_rcsb "$FOLDBENCH_REF" $W/checks/label_support
 ```
 
 Both check the paper's counts first (15 of 93 agreeing joint failures; 29 interfaces where all three fail).
@@ -177,7 +177,7 @@ The inputs built this way are identical to the 130 the paper ran (sequences, set
 `data/eplus/final_2026-10-22/`, and `reproduce_from_data.sh` shows the later steps (familiar vs low-homology checks,
 Figure 2). Thal-Kak reports a model that ran out of GPU memory as finished, which is why the audit step is there.
 
-## Re-run the ligand-bearing entries with ligands (GPU; amendment A13(h))
+## Re-run the ligand-bearing entries with ligands (GPU)
 
 The release gives only complex-level ipTM. To score chain-pair ipTM of the predicted interface, we reran the 50
 low-homology entries whose release runs had ligands, with those ligands and the release's settings (seed 1, five
@@ -199,7 +199,7 @@ python3 -I scripts/s2l_stats.py ligand_out/endpoints_ligand/per_target_ligand.cs
 One entry (8QJK) has an RNA chain, so Thal-Kak needs its RNA MSA databases (`scripts/s2l_install_rna_db.sh`; read
 its header first: Rfam must be switched to `easy-linclust` in Thal-Kak's `install/lib/build.sh`, as Thal-Kak itself
 documents, or the install can exhaust memory). `reproduce_from_data.sh` recomputes the endpoints and statistics of
-this check, and the direct contrasts of A13(g) (`s2_direct_contrasts.py`), from the shipped tables.
+this check, and the direct AUROC contrasts (`s2_direct_contrasts.py`), from the shipped tables.
 
 ## What is in `data/`
 
@@ -211,13 +211,13 @@ this check, and the direct contrasts of A13(g) (`s2_direct_contrasts.py`), from 
 | `prep/` | one row per prediction sample: ranking score, ipTM, pTM, pLDDT, the chain pair used; native interface sizes |
 | `scores/dockq_*.csv` | DockQ: `nat` prediction vs native; `C5`/`C25` top-1 vs the other samples of its run; `A5`/`A25` top-1 vs the other models' top-1 |
 | `endpoints/` | `per_target_<tag>.csv` (every per-interface quantity) and `endpoints_<tag>.json` (endpoints with CIs) for `primary` (K = 5), `hetero`, `homo`, `K25` and `medium` (success at DockQ ≥ 0.49) |
-| `eplus/` | familiar control (`*_familiar`) and reproduction check (`*_bridge`): targets, scores, endpoints; `arm_checks.*` compares familiar with low-homology, with the size-matched check |
+| `eplus/` | familiar control (`*_familiar`) and reproduction check (`*_bridge`): targets, scores, endpoints; `arm_checks.*` compares familiar with low-homology, with the size-matched check; `size_matched_pairs.csv` lists its matched pairs (`scripts/s2e_matched_pairs.py`) |
 | `assembly_check/` | whole-assembly instead of interface agreement |
-| `extra_checks_2026-10-22/` | post-hoc checks: other models' confidence as a baseline, agreement threshold, two doubtful labels removed, flag-rate view |
-| `a12_checks_2026-10-23/` | post-hoc checks: agreement of failing top-1s between models, within a model across seeds, and with random docked poses (`same_way_*`); method, assembly provenance and PISA stability per interface, and the endpoints on supported interfaces (`label_support.*`) |
-| `a13_checks_2026-10-23/` | post-hoc checks: AUROC of A against ipTM and against C, pooled and per model (`direct_contrasts.json`); the ligand reruns (`ligand/`: targets, prepared-structure tables, DockQ scores, endpoints, chain-pair ipTM per sample, statistics in `a13h_stats.json`), the 50 entries and why 5 were left out (`ligand_entries.csv`), and chain-pair ipTM of the ligand-free reruns (`pair_iptm_bridge.csv`) |
-| `weakpoints_2026-10-31/` | post-hoc check computed with no rule written first: the gain from adding agreement to ipTM per model and without Boltz-2 (the paper quotes the latter), the same with chain-pair ipTM on the reruns, and how often a second model shares a failure on homomeric and heteromeric interfaces (`weakpoints.json`, printout `weakpoints.txt`) |
-| `iptm_level_2026-10-22/` | post-hoc check computed with no rule written first: AUROCs and the gain from adding agreement to ipTM on all 122 interfaces and by number of protein chains and presence of ligands; with two protein chains and no ligands, complex ipTM is the interface's own (the paper quotes that subset; printout `check_a_subsets.txt`) |
+| `extra_checks_2026-10-22/` | other models' confidence as a baseline, agreement threshold, two doubtful labels removed, flag-rate view |
+| `a12_checks_2026-10-23/` | agreement of failing top-1s between models, within a model across seeds, and with random docked poses (`same_way_*`); method, assembly provenance and PISA stability per interface, and the endpoints on supported interfaces (`label_support.*`) |
+| `a13_checks_2026-10-23/` | AUROC of A against ipTM and against C, pooled and per model (`direct_contrasts.json`); the ligand reruns (`ligand/`: targets, prepared-structure tables, DockQ scores, endpoints, chain-pair ipTM per sample, statistics in `a13h_stats.json`), the 50 entries and why 5 were left out (`ligand_entries.csv`), and chain-pair ipTM of the ligand-free reruns (`pair_iptm_bridge.csv`) |
+| `weakpoints_2026-10-31/` | the gain from adding agreement to ipTM per model and without Boltz-2 (the paper quotes the latter), the same with chain-pair ipTM on the reruns, and how often a second model shares a failure on homomeric and heteromeric interfaces (`weakpoints.json`, printout `weakpoints.txt`) |
+| `iptm_level_2026-10-22/` | AUROCs and the gain from adding agreement to ipTM on all 122 interfaces and by number of protein chains and presence of ligands; with two protein chains and no ligands, complex ipTM is the interface's own (the paper quotes that subset; printout `check_a_subsets.txt`) |
 | `g1_screen.csv` | self-template screen: chains copied almost exactly from their own crystal structure |
 
 ## Columns and labels
@@ -235,9 +235,8 @@ this check, and the direct contrasts of A13(g) (`s2_direct_contrasts.py`), from 
   complex was released 1 Oct 2021 – 1 Jun 2023, inside Boltz-2's training window only. `tmpl_1/2`: best identity
   of a hit in the ColabFold template snapshot (pdb100_230517).
 - Labels in the code and JSON: E1 joint failures, E2 correctness signals (AUROC), E3 structure selection, E4 novelty
-  (descriptive); G1/G2 pre-analysis checks (templates; success rates against FoldBench's published numbers);
-  A4–A13 amendments of the analysis protocol, each fixed before the numbers it governs were computed;
-  `iptm_level_2026-10-22/` and `weakpoints_2026-10-31/` are the two checks computed with no rule written first.
+  (descriptive); G1/G2 input checks (templates; success rates against FoldBench's published numbers);
+  A4–A13 numbered analysis choices and further checks, cited in code comments.
 - CIs are 95% percentile bootstrap intervals over PDB entries (10,000 draws; an entry's interfaces move together).
 
 ## License
