@@ -14,8 +14,9 @@ JOBS=${JOBS:-$(nproc 2>/dev/null || echo 4)}; [ "$JOBS" -gt 8 ] && JOBS=8
 D=data; F=$D/eplus/final_2026-10-22; S=scripts
 R=$O/data; RF=$R/eplus/final_2026-10-22
 G=$D/a13_checks_2026-10-23; RG=$R/a13_checks_2026-10-23; RW=$R/weakpoints_2026-10-31; RI=$R/iptm_level_2026-10-22
+RS=$R/flags_seeds_2026-11-09
 mkdir -p "$R/endpoints" "$RF/endpoints_familiar" "$RF/endpoints_bridge" "$R/extra_checks_2026-10-22" "$RG/ligand/endpoints_ligand" \
-  "$RW" "$RI" "$O/figures" "$O/logs"
+  "$RW" "$RI" "$RS" "$O/figures" "$O/logs"
 
 pids=(); names=()
 run() {  # run <name> <command...>: in the background, at most JOBS at a time; output to $O/logs/<name>.log
@@ -89,6 +90,10 @@ run weakpoints sh -c "$PY -I $S/s2_weakpoints.py $R/endpoints/per_target_primary
 # chains and no ligands, complex ipTM is the interface's own); its printout is the shipped file
 run iptm_subsets sh -c "$PY -I $S/s2_check_iptm_subsets.py $D/prep/predictions.csv $F/entry_features.csv \
   $R/endpoints/per_target_primary.csv > $RI/check_a_subsets.txt"
+# a flag count that needs no labels (top-1s agreeing with neither other model) against ipTM, r_m and C at the same
+# count; joint failure of two seeds of one model against two models; its printout is a shipped file too
+run flags_seeds sh -c "$PY -I $S/s2_flags_seeds.py $R/endpoints/per_target_primary.csv $D/prep/predictions.csv \
+  $D/scores/dockq_nat.csv $D/a12_checks_2026-10-23/same_way_pairs.csv $RS/flags_seeds.json > $RS/flags_seeds.txt"
 finish
 
 echo

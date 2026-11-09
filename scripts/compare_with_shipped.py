@@ -137,6 +137,18 @@ def main():
         get = lambda key: next(s.split(key, 1)[1].strip() for s in lines[i + 1:i + 7] if key in s)
         print(f"  2 protein chains, no ligands  AUROC ipTM {get('AUROC iptm ')[:5]}, A {get('AUROC A ')[:5]}; "
               f"delta1 {get('delta1 (ipTM+A - ipTM)')}   [0.920, 0.926; +0.039 [-0.009, 0.093]]")
+    fs = os.path.join(rec, "flags_seeds_2026-11-09", "flags_seeds.json")
+    if os.path.exists(fs):
+        fs = json.load(open(fs))
+        fl, sd = fs["flags"], fs["seeds"]
+        pts = lambda v: f"{100 * v['est']:+.1f} [{100 * v['lo']:.1f}, {100 * v['hi']:.1f}]"
+        print(f"  flags without labels: caught  {fl['rule_caught']} of {fl['n_fail']} with {fl['rule_flags']} flags, "
+              f"{fl['signals']['iptm']['caught']} by the lowest ipTM   [87 of 113 with 96; 69]")
+        print(f"  ... rule minus ipTM (points)  {pts(fl['signals']['iptm']['rule_minus_signal_recall'])}   "
+              f"[+15.9 [7.1, 25.6]]")
+        print(f"  joint failure, two seeds / two models  {100 * sd['within_joint']['est']:.0f} / "
+              f"{100 * sd['between_joint_seed1']['est']:.0f} %; difference {pts(sd['within_minus_between_seed1'])}   "
+              f"[30 / 25; +4.7 [1.9, 7.9]]")
     sys.exit(1 if bad else 0)
 
 
