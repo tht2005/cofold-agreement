@@ -1,0 +1,46 @@
+m = 42; detectable as written: 35; rejected by Holm at 0.05: 31
+detectable as written but not after Holm: R04, R09, R31, I08
+not detectable as written but rejected by Holm: none
+within a factor of 2 of the Holm threshold: R10, R30, I10, I11, R06, R22, I09, R04, R31; of these, with fewer than 99,000 draws (recheck with 100,000): R10, R30, I10, I11, R06, R22, I09, R04, R31
+ 1 I01 p=0.0000 threshold=0.00119 reject=1 detectable_as_written=1 [0.0694, 0.2612] n=10000 s2_direct_contrasts.py
+ 2 I04 p=0.0000 threshold=0.00122 reject=1 detectable_as_written=1 [0.0557, 0.1340] n=10000 s2_per_seed.py
+ 3 I05 p=0.0000 threshold=0.00125 reject=1 detectable_as_written=1 [0.0581, 0.1298] n=10000 s2_per_seed.py
+ 4 I06 p=0.0000 threshold=0.00128 reject=1 detectable_as_written=1 [0.0620, 0.1359] n=10000 s2_per_seed.py
+ 5 I07 p=0.0000 threshold=0.00132 reject=1 detectable_as_written=1 [0.0606, 0.1369] n=10000 s2_per_seed.py
+ 6 R01 p=0.0000 threshold=0.00135 reject=1 detectable_as_written=1 [0.0189, 0.0790] n=10000 s2_flags_seeds.py
+ 7 R02 p=0.0000 threshold=0.00139 reject=1 detectable_as_written=1 [0.0532, 0.1312] n=10000 s2_endpoints.py
+ 8 R03 p=0.0000 threshold=0.00143 reject=1 detectable_as_written=1 [0.0214, 0.0934] n=10000 s2_endpoints.py
+ 9 R07 p=0.0000 threshold=0.00147 reject=1 detectable_as_written=1 [0.0708, 0.2564] n=10000 s2_flags_seeds.py
+10 R08 p=0.0000 threshold=0.00152 reject=1 detectable_as_written=1 [0.0584, 0.2323] n=10000 s2_flags_seeds.py
+11 R12 p=0.0000 threshold=0.00156 reject=1 detectable_as_written=1 [0.0768, 0.2056] n=10000 s2_weakpoints.py
+12 R13 p=0.0000 threshold=0.00161 reject=1 detectable_as_written=1 [0.0281, 0.1038] n=10000 s2_weakpoints.py
+13 R16 p=0.0000 threshold=0.00167 reject=1 detectable_as_written=1 [0.0510, 0.1244] n=10000 s2l_stats.py
+14 R17 p=0.0000 threshold=0.00172 reject=1 detectable_as_written=1 [0.0398, 0.1153] n=10000 s2l_stats.py
+15 R19 p=0.0000 threshold=0.00179 reject=1 detectable_as_written=1 [0.0737, 0.1471] n=10000 s2_endpoints.py
+16 R20 p=0.0000 threshold=0.00185 reject=1 detectable_as_written=1 [0.0503, 0.1217] n=10000 s2_endpoints.py
+17 R21 p=0.0000 threshold=0.00192 reject=1 detectable_as_written=1 [0.0444, 0.1192] n=10000 s2_endpoints.py
+18 R23 p=0.0000 threshold=0.00200 reject=1 detectable_as_written=1 [0.0438, 0.1089] n=10000 s2_endpoints.py
+19 R24 p=0.0000 threshold=0.00208 reject=1 detectable_as_written=1 [0.0512, 0.1309] n=10000 s2_endpoints.py
+20 R27 p=0.0000 threshold=0.00217 reject=1 detectable_as_written=1 [0.0286, 0.1210] n=10000 s2_label_support.py
+21 R11 p=0.0002 threshold=0.00227 reject=1 detectable_as_written=1 [0.0226, 0.0938] n=10000 s2_weakpoints.py
+22 R15 p=0.0006 threshold=0.00238 reject=1 detectable_as_written=1 [0.0356, 0.1460] n=10000 s2_direct_contrasts.py
+23 R25 p=0.0006 threshold=0.00250 reject=1 detectable_as_written=1 [0.0636, 0.2500] n=10000 s2_flags_seeds.py
+24 R05 p=0.0012 threshold=0.00263 reject=1 detectable_as_written=1 [0.0612, 0.2385] n=10000 s2_extra_checks.py
+25 R10 p=0.0016 threshold=0.00278 reject=1 detectable_as_written=1 [0.0153, 0.1249] n=10000 s2_extra_checks.py
+26 R30 p=0.0018 threshold=0.00294 reject=1 detectable_as_written=1 [0.0288, 0.1421] n=10000 s2e_arm_checks.py
+27 I10 p=0.0020 threshold=0.00313 reject=1 detectable_as_written=1 [0.0440, 0.2247] n=10000 s2_per_seed.py
+28 I11 p=0.0020 threshold=0.00333 reject=1 detectable_as_written=1 [0.0556, 0.2381] n=10000 s2_per_seed.py
+29 R06 p=0.0026 threshold=0.00357 reject=1 detectable_as_written=1 [0.0526, 0.2182] n=10000 s2_extra_checks.py
+30 R22 p=0.0028 threshold=0.00385 reject=1 detectable_as_written=1 [0.0500, 0.3012] n=9999 s2_endpoints.py
+31 I09 p=0.0032 threshold=0.00417 reject=1 detectable_as_written=1 [0.0388, 0.1951] n=10000 s2_per_seed.py
+32 R04 p=0.0054 threshold=0.00455 reject=0 detectable_as_written=1 [0.0069, 0.0604] n=10000 s2_endpoints.py
+33 R09 p=0.0102 threshold=0.00500 reject=0 detectable_as_written=1 [0.0168, 0.1654] n=10000 s2_extra_checks.py
+34 R31 p=0.0104 threshold=0.00556 reject=0 detectable_as_written=1 [0.0178, 0.1534] n=10000 s2e_arm_checks.py
+35 I08 p=0.0250 threshold=0.00625 reject=0 detectable_as_written=1 [0.0168, 0.2056] n=10000 s2_per_seed.py
+36 R14 p=0.0754 threshold=0.00714 reject=0 detectable_as_written=0 [-0.0023, 0.1095] n=10000 s2_weakpoints.py
+37 R28 p=0.0940 threshold=0.00833 reject=0 detectable_as_written=0 [0.0000, 0.0959] n=10000 s2_label_support.py
+38 R18 p=0.1068 threshold=0.01000 reject=0 detectable_as_written=0 [-0.0091, 0.0935] n=10000 s2_check_iptm_subsets.py
+39 I02 p=0.2636 threshold=0.01250 reject=0 detectable_as_written=0 [-0.0323, 0.1128] n=10000 s2_direct_contrasts.py
+40 I03 p=0.4744 threshold=0.01667 reject=0 detectable_as_written=0 [-0.0396, 0.1191] n=10000 s2_direct_contrasts.py
+41 R29 p=0.7124 threshold=0.02500 reject=0 detectable_as_written=0 [-0.0347, 0.0467] n=10000 s2e_arm_checks.py
+42 R26 p=0.9282 threshold=0.05000 reject=0 detectable_as_written=0 [-0.0507, 0.0333] n=10000 s2_endpoints.py

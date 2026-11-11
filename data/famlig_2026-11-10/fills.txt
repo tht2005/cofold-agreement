@@ -1,0 +1,7 @@
+# The 4 entries the main run could not complete (Boltz-2 needs more than 80 GB of GPU memory with their ligands).
+# Each is taken whole from the run named here (a directory under $S2_BASE), made with the same software, weights,
+# inputs and settings on another GPU; platforms.csv gives each entry's run and GPU.
+9mhd-assembly1 runs_famlig_vast_2026-11-10
+8bik-assembly1 runs_famlig_vast_2026-11-10
+8u0f-assembly1 runs_famlig_h200_2026-11-10
+8vtj-assembly1 runs_famlig_h200_2026-11-10

@@ -115,7 +115,7 @@ def main():
     print(f"  joint failures that agree     {agree} of {both}   [15 of 93]")
     print(f"  medoid / max rank-ipTM / oracle success  {100 * e['E3']['medoid_max_A']['est']:.1f} / "
           f"{100 * e['E3']['max_rank_iptm']['est']:.1f} / {100 * e['E3']['oracle']['est']:.1f} %   [72.1 / 73.0 / 76.2]")
-    print(f"  delta1 novel minus familiar   {nf[0]:+.3f} [{nf[1]:.3f}, {nf[2]:.3f}]   [+0.103 [0.047, 0.162]]")
+    print(f"  delta1 novel minus familiar, ligand-free control (earlier)  {nf[0]:+.3f} [{nf[1]:.3f}, {nf[2]:.3f}]")
     print(f"  AUROC other models' ipTM      {x['a_core']['auroc']['O_mean_r']['est']:.3f}   [0.868]")
     g = os.path.join(rec, "a13_checks_2026-10-23")
     if os.path.exists(os.path.join(g, "direct_contrasts.json")):
@@ -149,6 +149,28 @@ def main():
         print(f"  joint failure, two seeds / two models  {100 * sd['within_joint']['est']:.0f} / "
               f"{100 * sd['between_joint_seed1']['est']:.0f} %; difference {pts(sd['within_minus_between_seed1'])}   "
               f"[30 / 25; +4.7 [1.9, 7.9]]")
+    fa = os.path.join(rec, "famlig_2026-11-10", "arm_checks.json")
+    if os.path.exists(fa):  # the familiar control with ligands, the paper's
+        fl_ = json.load(open(fa))
+        for label, key, paper in (("delta1 novel minus familiar    ", "A_unmatched", "+0.085 [0.029, 0.142]"),
+                                  ("... size-matched               ", "B_size_matched", "+0.086 [0.018, 0.153]")):
+            v = fl_[key]["all"]["delta1"]["novel_minus_familiar"]
+            print(f"  {label}{v[0]:+.3f} [{v[1]:.3f}, {v[2]:.3f}]   [{paper}]")
+    nw = os.path.join(rec, "nowindow_2026-11-10", "decision_nowindow.json")
+    if os.path.exists(nw):
+        print(f"  without the 5 W = 1 interfaces: see nowindow_2026-11-10/endpoints_nowindow.txt   [+0.091 [0.051, 0.131]; +14.2 [6.4, 25.0]]")
+    ps = os.path.join(rec, "per_seed_2026-11-10", "analysis", "per_seed.json")
+    if os.path.exists(ps):
+        per = json.load(open(ps))["per_seed"]
+        d1 = [per[s]["delta1"]["est"] for s in "2345"]
+        print(f"  delta1, seeds 2 to 5          {min(d1):+.3f} to {max(d1):+.3f}   [+0.093 to +0.100]")
+    hm = os.path.join(rec, "holm_2026-11-11", "holm.csv")
+    if os.path.exists(hm):
+        rows = list(csv.DictReader(open(hm)))
+        det = [r for r in rows if r["detectable_as_written"] == "1"]
+        lost = [r["id"] for r in det if r["holm_reject"] != "1"]
+        print(f"  Holm at 0.05 over {len(rows)} differences: {len(det) - len(lost)} of {len(det)} detectable stay so; "
+              f"not: {', '.join(sorted(lost))}   [42; 31 of 35; R04, R09, R31, I08]")
     sys.exit(1 if bad else 0)
 
 

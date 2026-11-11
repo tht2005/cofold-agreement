@@ -1,0 +1,21 @@
+(1) Flag count without labels: the rule flags 95 of 351 top-1s and catches 87 of 113 failures (77%); 91.6% of its flags are failures
+    the 95 lowest iptm: catch 71 (63%), 74.7% of flags are failures; rule minus iptm: +14.2 points [+6.4, +25.0]
+    the 95 lowest r: catch 72 (64%), 75.8% of flags are failures; rule minus r: +13.3 points [+5.4, +22.7]
+    the 95 lowest C: catch 71 (63%), 74.7% of flags are failures; rule minus C: +14.2 points [+5.9, +22.3]
+(2) Two seeds of one model (failing seed pairs {'B2': 369, 'C1': 356, 'P1': 378}; failing same-seed model pairs 473)
+    B2: failure rate by seed [0.325, 0.325, 0.325, 0.333, 0.333]; within-model joint 0.315 vs product 0.108 (x2.93); 96% of failures repeated by another seed
+    C1: failure rate by seed [0.316, 0.316, 0.325, 0.316, 0.316]; within-model joint 0.304 vs product 0.101 (x3.01); 96% of failures repeated by another seed
+    P1: failure rate by seed [0.325, 0.342, 0.342, 0.333, 0.325]; within-model joint 0.323 vs product 0.111 (x2.91); 97% of failures repeated by another seed
+    B2-C1 seed 1: joint 0.265 vs product 0.103 (x2.58); seeds 1-5 joint 0.270
+    B2-P1 seed 1: joint 0.274 vs product 0.105 (x2.59); seeds 1-5 joint 0.280
+    C1-P1 seed 1: joint 0.256 vs product 0.103 (x2.50); seeds 1-5 joint 0.258
+    within_joint: 0.314 [0.236, 0.396]
+    between_joint_seed1: 0.265 [0.188, 0.352]
+    between_joint_seeds_1to5: 0.270 [0.192, 0.356]
+    within_minus_between_seed1: 0.049 [0.020, 0.082]
+    within_minus_between_seeds_1to5: 0.045 [0.020, 0.074]
+    within_ratio: 2.949 [2.361, 3.910]
+    between_ratio_seed1: 2.556 [2.047, 3.373]
+    within_ratio_minus_between_ratio: 0.392 [0.126, 0.823]
+    homo (83 interfaces): within-model joint 0.393, between-model joint (seed 1) 0.365
+    hetero (34 interfaces): within-model joint 0.122, between-model joint (seed 1) 0.020

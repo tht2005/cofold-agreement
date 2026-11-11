@@ -1,0 +1,38 @@
+GATES {"seed1_C5_identical": true, "seed1_A5_identical": true, "seed1_per_target_identical": true, "seed1_endpoints_identical": true, "averaged_points_equal_release_points": true}
+
+seed  fail  AUROC iptm/r/A   delta1                  delta2                  flag31% A-iptm (pts)   rule96-iptm (pts)      rule96-r (pts)
+   1   113  0.860/0.872/0.951  +0.092 [+0.053, +0.131]  +0.054 [+0.021, +0.093]  +13.3 [+6.1, +23.9]    +15.9 [+7.1, +25.6]    +14.2 [+5.8, +23.2]
+   2   115  0.848/0.858/0.940  +0.095 [+0.056, +0.134]  +0.045 [+0.020, +0.070]  +12.2 [+2.8, +22.6]    +10.4 [+1.7, +20.6]    +7.8 [+0.9, +18.8]
+   3   116  0.856/0.867/0.955  +0.093 [+0.058, +0.130]  +0.044 [+0.020, +0.071]  +12.1 [+4.6, +20.5]    +11.2 [+3.9, +19.5]    +8.6 [+1.9, +17.2]
+   4   115  0.849/0.859/0.961  +0.100 [+0.062, +0.136]  +0.053 [+0.020, +0.094]  +15.7 [+6.7, +25.5]    +13.0 [+4.4, +22.5]    +9.6 [+2.8, +20.4]
+   5   114  0.850/0.862/0.960  +0.099 [+0.061, +0.137]  +0.042 [+0.019, +0.067]  +12.3 [+5.5, +22.5]    +14.9 [+5.6, +23.8]    +11.4 [+2.5, +20.0]
+
+seed 1: success {"B2": 0.689, "C1": 0.697, "P1": 0.689}; joint/product B2-C1 x2.69, B2-P1 x2.70, C1-P1 x2.60; all three fail 29; wrong top-1s agree 15/93; agree-any correct 244/270, agree-none correct 9/96
+        flag 113: recall A 0.850, ipTM 0.717, r 0.717; rule 96 flags catch 87 (ipTM 69, r 71); per-model delta1 {"B2": 0.141, "C1": 0.061, "P1": 0.047}; medoid 0.721, max r 0.730, medoid - max r -0.8 [-5.1, +3.3]
+seed 2: success {"B2": 0.689, "C1": 0.697, "P1": 0.672}; joint/product B2-C1 x2.60, B2-P1 x2.65, C1-P1 x2.56; all three fail 29; wrong top-1s agree 21/94; agree-any correct 239/274, agree-none correct 12/92
+        flag 115: recall A 0.809, ipTM 0.687, r 0.722; rule 92 flags catch 80 (ipTM 68, r 71); per-model delta1 {"B2": 0.149, "C1": 0.064, "P1": 0.051}; medoid 0.721, max r 0.713, medoid - max r +0.8 [-3.6, +5.1]
+seed 3: success {"B2": 0.689, "C1": 0.689, "P1": 0.672}; joint/product B2-C1 x2.62, B2-P1 x2.73, C1-P1 x2.41; all three fail 29; wrong top-1s agree 15/95; agree-any correct 236/267, agree-none correct 14/99
+        flag 116: recall A 0.819, ipTM 0.698, r 0.724; rule 99 flags catch 85 (ipTM 72, r 75); per-model delta1 {"B2": 0.16, "C1": 0.049, "P1": 0.054}; medoid 0.697, max r 0.721, medoid - max r -2.5 [-6.2, +0.0]
+seed 4: success {"B2": 0.68, "C1": 0.697, "P1": 0.68}; joint/product B2-C1 x2.79, B2-P1 x2.65, C1-P1 x2.54; all three fail 30; wrong top-1s agree 14/96; agree-any correct 237/263, agree-none correct 14/103
+        flag 115: recall A 0.852, ipTM 0.696, r 0.713; rule 103 flags catch 89 (ipTM 74, r 78); per-model delta1 {"B2": 0.176, "C1": 0.055, "P1": 0.053}; medoid 0.705, max r 0.705, medoid - max r +0.0 [-3.9, +3.6]
+seed 5: success {"B2": 0.68, "C1": 0.697, "P1": 0.689}; joint/product B2-C1 x2.79, B2-P1 x2.63, C1-P1 x2.60; all three fail 29; wrong top-1s agree 12/95; agree-any correct 238/262, agree-none correct 14/104
+        flag 114: recall A 0.833, ipTM 0.711, r 0.719; rule 104 flags catch 90 (ipTM 73, r 77); per-model delta1 {"B2": 0.174, "C1": 0.056, "P1": 0.043}; medoid 0.705, max r 0.713, medoid - max r -0.8 [-4.6, +2.5]
+
+Seed-averaged (mean over seeds 1-5 inside each entry draw):
+  delta1_iptmA_minus_iptm: +0.096 [+0.060, +0.133]; per-seed points +0.092, +0.095, +0.093, +0.100, +0.099
+  delta2_iptmA_minus_iptmC: +0.047 [+0.023, +0.076]; per-seed points +0.054, +0.045, +0.044, +0.053, +0.042
+  A_minus_iptm_auroc: +0.101 [+0.055, +0.150]; per-seed points +0.091, +0.091, +0.099, +0.113, +0.110
+  flag_f0_recall_A_minus_iptm: +0.131 [+0.067, +0.216]; per-seed points +0.133, +0.122, +0.121, +0.157, +0.123
+  flag_rule_minus_iptm: +0.131 [+0.058, +0.210]; per-seed points +0.159, +0.104, +0.112, +0.130, +0.149
+  flag_rule_minus_r: +0.103 [+0.040, +0.187]; per-seed points +0.142, +0.078, +0.086, +0.096, +0.114
+
+Grades against seed 1 (seeds 2, 3, 4, 5):
+  delta1: consistent, consistent, consistent, consistent
+  delta2: consistent, consistent, consistent, consistent
+  flag_f0_A_minus_iptm: consistent, consistent, consistent, consistent
+  flag_rule_minus_iptm: consistent, consistent, consistent, consistent
+  flag_rule_minus_r: consistent, consistent, consistent, consistent
+  joint_minus_product_B2-C1: consistent, consistent, consistent, consistent
+  joint_minus_product_B2-P1: consistent, consistent, consistent, consistent
+  joint_minus_product_C1-P1: consistent, consistent, consistent, consistent
+  medoid_minus_max_rank_iptm (null): consistent, consistent, consistent, consistent

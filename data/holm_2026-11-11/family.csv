@@ -1,0 +1,43 @@
+id,description,script,est,lo,hi,scale,detectable_as_written
+R01,"Shared: two seeds of one model minus two models, joint failure",s2_flags_seeds.py,4.7,1.9,7.9,100,1
+R02,Signal: Δ₁ gain over ipTM,s2_endpoints.py,0.092,0.053,0.131,1,1
+R03,Signal: Δ₂ gain over consensus,s2_endpoints.py,0.054,0.021,0.093,1,1
+R04,"Signal: Δ₂, 25-sample variant",s2_endpoints.py,0.032,0.007,0.06,1,1
+R05,Flags at 31%: agreement minus ipTM,s2_extra_checks.py,13.3,6.1,23.9,100,1
+R06,Flags at 31%: agreement minus rank ipTM,s2_extra_checks.py,13.3,5.3,21.8,100,1
+R07,Label-free rule minus 96 lowest ipTM,s2_flags_seeds.py,15.9,7.1,25.6,100,1
+R08,Label-free rule minus 96 lowest rank ipTM,s2_flags_seeds.py,14.2,5.8,23.2,100,1
+R09,"Agreement minus same-information baseline, AUROC",s2_extra_checks.py,0.083,0.017,0.165,1,1
+R10,ipTM+A minus ipTM+baseline,s2_extra_checks.py,0.064,0.015,0.125,1,1
+R11,Gain over ipTM without Boltz-2,s2_weakpoints.py,0.057,0.023,0.094,1,1
+R12,"Gain over ipTM, Boltz-2",s2_weakpoints.py,0.141,0.077,0.206,1,1
+R13,"Gain over ipTM, Chai-1",s2_weakpoints.py,0.061,0.028,0.104,1,1
+R14,"Gain over ipTM, Protenix-v1",s2_weakpoints.py,0.047,-0.002,0.109,1,0
+R15,"Agreement alone minus ipTM alone, pooled",s2_direct_contrasts.py,0.091,0.036,0.146,1,1
+R16,"Gain over chain-pair ipTM, 89 interfaces",s2l_stats.py,0.087,0.051,0.124,1,1
+R17,"Gain over chain-pair ipTM, 52 with ligands",s2l_stats.py,0.078,0.04,0.115,1,1
+R18,"Gain over ipTM, two-chain subset",s2_check_iptm_subsets.py,0.039,-0.009,0.093,1,0
+R19,Variant: top-1 among 25 samples,s2_endpoints.py,0.111,0.074,0.147,1,1
+R20,Variant: DockQ 0.49,s2_endpoints.py,0.085,0.05,0.122,1,1
+R21,Variant: homomers,s2_endpoints.py,0.079,0.044,0.119,1,1
+R22,Variant: heteromers,s2_endpoints.py,0.209,0.05,0.301,1,1
+R23,Variant: whole assemblies (120),s2_endpoints.py,0.077,0.044,0.109,1,1
+R24,Gain over ipTM without the 5 interfaces with W = 1,s2_endpoints.py,0.091,0.051,0.131,1,1
+R25,"Label-free rule minus as many lowest ipTM, without the 5 interfaces with W = 1",s2_flags_seeds.py,14.2,6.4,25.0,100,1
+R26,"Medoid minus highest r_m, success",s2_endpoints.py,-0.8,-5.1,3.3,100,0
+R27,"Gain over ipTM, 72 with label support",s2_label_support.py,0.068,0.029,0.121,1,1
+R28,"Medoid minus highest r_m, success, 72 with label support",s2_label_support.py,4.2,0.0,9.6,100,0
+R29,Familiar control (with ligands): gain over ipTM,s2e_arm_checks.py,0.007,-0.035,0.047,1,0
+R30,"Gain over ipTM, main set minus familiar control",s2e_arm_checks.py,0.085,0.029,0.142,1,1
+R31,"Gain over ipTM, main set minus familiar control, 73 size-matched pairs",s2e_arm_checks.py,0.086,0.018,0.153,1,1
+I01,"Agreement alone minus ipTM alone, Boltz-2",s2_direct_contrasts.py,0.166040100251,0.069372725272,0.261201533565,exact,1
+I02,"Agreement alone minus ipTM alone, Chai-1",s2_direct_contrasts.py,0.0387917329094,-0.032259361441,0.112820553111,exact,0
+I03,"Agreement alone minus ipTM alone, Protenix-v1",s2_direct_contrasts.py,0.0355576441103,-0.039592416435,0.119097436356,exact,0
+I04,"Gain over ipTM, seed 2",s2_per_seed.py,0.0947687510826,0.055707098488,0.134000839988,exact,1
+I05,"Gain over ipTM, seed 3",s2_per_seed.py,0.0933793103448,0.058105981752,0.129806837354,exact,1
+I06,"Gain over ipTM, seed 4",s2_per_seed.py,0.0997401697558,0.061999190294,0.135886938373,exact,1
+I07,"Gain over ipTM, seed 5",s2_per_seed.py,0.0990323029797,0.060555205415,0.136916977033,exact,1
+I08,"Label-free rule minus as many lowest ipTM, seed 2",s2_per_seed.py,0.104347826087,0.016806722689,0.205614348543,exact,1
+I09,"Label-free rule minus as many lowest ipTM, seed 3",s2_per_seed.py,0.112068965517,0.038834951456,0.19512195122,exact,1
+I10,"Label-free rule minus as many lowest ipTM, seed 4",s2_per_seed.py,0.130434782609,0.043953634085,0.224719101124,exact,1
+I11,"Label-free rule minus as many lowest ipTM, seed 5",s2_per_seed.py,0.149122807018,0.055555555556,0.238106159895,exact,1

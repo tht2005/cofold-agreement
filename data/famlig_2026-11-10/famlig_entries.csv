@@ -1,0 +1,101 @@
+pdb_id,kind,protein_residues,ligands,ligand_heavy_atoms,branched,tokens,need_mib,a3m_sha256,note
+8p78-assembly1,hetero,765,1QKx1,58,0,823,,1ba64b77073ef48d897a80f2a2398381433deaa3f981696404cb825498084cbd,
+8fw8-assembly1,homo,426,CXSx1;STRx1,37,0,463,,bfaa105c2ca41c4ce5fe12ab43c01c446d52664e4acfa9b89629a63429bbd091,
+8ow5-assembly1,homo,474,CTPx2;CAx2;VEOx1,74,0,548,,79e496c111e7f1af8d528155509b7ccf3917992fe842b75162fd76a118e748e5,
+7iai-assembly1,hetero,214,A1B83x1,21,0,235,,e34093ede2d2de842eb8953274a18aa26057dc1ceb824ed0b1d2a3306e07489d,A1B83 as SMILES
+9uge-assembly1,homo,342,,0,0,342,,,no ligands: keeps its familiar run
+9eun-assembly1,hetero,444,SAMx1;MGPx1;ZNx2,62,0,506,,8e6eccb17fc8dbd389d696b8f7058281b89a15c977054aaed31237a860ed41b7,
+8yja-assembly1,homo,416,NAx1;IHPx1,37,0,453,,37e988b7b2a1615ae944252c69afca7c60da53f1be6b35c7ea3cd0e908e6f41c,
+8qx7-assembly1,homo,296,MLAx2,14,0,310,,139a5d6c06f3890c094a358c2262f1333fe44f22c58701f49bf5a8f366da8527,
+9jeu-assembly1,homo,236,FEx2,2,0,238,,80db8d77ec88b217ff36e600e1e9a812aeac99adeec1014beadb3865cdc0e9d0,
+9ava-assembly1,homo,462,Kx2;A1AG1x2,76,0,538,,7b24df9b5001fe41b836e550092bd4a7ecc64a079a3d0293c27e76e5db3c2f7a,
+8k6b-assembly1,homo,612,,0,0,612,,,no ligands: keeps its familiar run
+8ohr-assembly1,hetero,459,VP5x1;NAGx1;CLx1,27,0,486,,6b2d2253766098dad0ffefaaeaa7021fe539fb19b8346a9cc3fe3be55b368056,
+9gio-assembly1,hetero,363,3JFx1;A1IMDx1,58,0,421,,13c1dda1dfe962dd8d8345a77c16d3e22c420be158d733768798ee53e7e75061,A1IMD as SMILES
+9c8a-assembly1,homo,792,FDAx2;FADx2;CBGx2,220,0,1012,45000,d706ed2c9c81f8d0e149bd4a573b57e01188473642fec9ab2d57db0dd19adacf,
+9bfg-assembly1,homo,1110,2GHx2,46,0,1156,45000,4bcab2d1706be2a93be07bb2df9836b1c10791b27467c10117ea3e069862f498,
+8vfk-assembly1,homo,324,FLCx2;NAx1,27,0,351,,3cef1059506b65b298a61a000f0f76ea11770303258e0de893e9c15117f7fd2a,
+8v5c-assembly1,homo,398,DXCx2,56,0,454,,dd4e094d88a64d1fa3ee686bbbbb1b1d6113a67b030134932e4066664cea5ee6,
+9d9m-assembly1,homo,630,CLx2,2,0,632,,e1700fed1aaaa6de9603b92a4dbce41725c3ddbe7931baa56458fb6ee31bcd17,
+8z50-assembly1,hetero,419,,0,0,419,,,no ligands: keeps its familiar run
+9hsu-assembly1,homo,358,XHDx2,12,0,370,,1818b46ff9e96d8212980a0830d9ff2a517d0a3f09b9b29c53c99f5dfb93002d,
+9o8n-assembly1,homo,834,CAx9;CLx9,18,0,852,,e9546a3d492e87da292869fc339aac7219609bc7f2e5ca06a1493af1eebc2c07,
+9fkc-assembly1,homo,1116,CIZx2;1PEx1,34,0,1150,45000,50d083b0a8d21b81960d262c670f484ab361eb88c69182bfff6513d2a2b4cc72,
+8y55-assembly1,homo,982,A1D52x2,52,0,1034,45000,df6dfdb53db88565e4f5386d5cf25b36cf61065eab7b0a4805be20d7834ffcd5,A1D52 as SMILES
+8qm8-assembly1,homo,430,W4Kx2,50,0,480,,93e62eae5cd3852d17251554705a9d6944aa5b9799f388850a37a3ab275fadb7,
+8j8w-assembly1,homo,834,COx2;U5Dx2,60,0,894,,10de6bc29b230b8c017fd2cfa76c8dc061d86545c6139b0532af8ad4c8ba4da7,
+9cxv-assembly1,homo,582,MGx1;ADPx2;A1A0Ox2,89,0,671,,74af59a949b88faa236728f693361bf228b8eda5fe1ce75da351bca37986885c,
+8kib-assembly1,homo,828,NAPx2;OAAx4;IPAx4,148,0,976,,13c1cb5e8172fbd05a5cd77d4bf201cdc7bf94386a6898887c653ac5412b00b8,
+8cn2-assembly1,homo,824,V60x2,24,0,848,,00e1fbe242cf3b95029459ff22aed7a3f116af59dd19997f9907cb08f9e0d49e,
+8wc0-assembly1,homo,970,NAx4,4,0,974,,40114867cf7bfa0cd56f4f5a8a6b7419b20e9812b6b9f80f75bcab86a0e2503f,
+9dt6-assembly1,homo,436,,0,0,436,,,no ligands: keeps its familiar run
+8vbw-assembly1,homo,1190,1RGx2,66,0,1256,45000,66eee95f62c29df911bbb548f0c51de1591877502adc23dd7b6ef1980b965e41,
+9cxr-assembly1,homo,610,NAx4,4,0,614,,b2b270e331b572064f2df26b4baf9d8bd36fd09b0cd1b2775a243f0a973f68f3,
+8ixm-assembly1,homo,630,NAPx2;NHEx1;COIx2,127,0,757,,da98de164f67825fbb20428fde5069651b716250f058f883245a98841f3f3835,
+9d5y-assembly1,homo,864,,0,0,864,,,no ligands: keeps its familiar run
+8ikt-assembly1,hetero,463,ZNx6;3CNx1,10,0,473,,ab0b343daf673468eb24d8d6340cc7113126d90a507498c9963063f21365958f,
+8fv3-assembly1,homo,656,MGx2;ANPx2,64,0,720,,2baab22d4648cdbe6110a4e0e12688669e325f5eb1bbe2a6da63d90aaf47f27a,
+9ggo-assembly1,homo,116,CUx4,4,0,120,,70246d05f072efecdabff93cc9172c2e529ee4a324bcfa24af4c34a760413bdb,
+8vyt-assembly1,homo,486,A1AHVx2,66,0,552,,13f5c3cc73fde6425cd2e04e7e83c916356cbb66579ceb612d0710e19d2b0c3d,
+8j6x-assembly1,homo,620,U2Hx1,23,0,643,,a0c056f9c4ef09798a00360922c2c3e10f2e9b5d1ef08446f55ca2e2ead9839f,
+9f95-assembly1,homo,596,A1IAUx2,36,0,632,,4e25206e17f191a7fdf908cff5db36bf1921d503a9bb1cd3ae4b747eb30946e7,
+9czw-assembly1,homo,618,A1A1Cx2,60,0,678,,a23a975798cf83b68e40d5aaa5bb7ae7fab93d893737b294c18c5cc6dd4e00d1,
+9bjv-assembly1,homo,348,,0,0,348,,,no ligands: keeps its familiar run
+8re8-assembly1,hetero,483,Q1Zx1;MNx1;CLx1,13,0,496,,333cfb3f96492259e0190b031ec2f10be81c2f6f55eb47c04ea2daab5765522b,
+8rho-assembly1,homo,244,FESx2;P6Gx1,27,0,271,,29bb72a39c337b5aeffde80eaefef274cffc0f5d49e80047a64c37d29d74c286,
+8ptu-assembly1,homo,1092,,0,0,1092,,,no ligands: keeps its familiar run
+9naa-assembly1,homo,1192,EL5x4,172,0,1364,45000,c7d76e2800e8caf11b8d3a22e3522a547d8fbbd7da8bdf11105e630c105fdd89,
+8xu1-assembly1,homo,870,OAAx2,18,0,888,,d5bc1df2c1c80c24c0e3bf680c64259a64010e9465aacbb43cabb72f092ca8f0,
+9jva-assembly1,homo,780,PLPx2,32,0,812,,b5d216cf265fbe95ad01a90eaddd45facd4eeeebd460baaf926cedc5fc8b1bc5,
+8wuy-assembly1,homo,496,XBFx1,21,0,517,,97448c14c5e8a72741803abeaabeb22a36caa551c073abac6202c6d2b28dfd2a,
+9f8j-assembly1,homo,370,A1IAGx2,104,0,474,,0c0248ee24b84250a9b707b10801a8d067a437bc3da51aac69cf1bed25ccea0f,A1IAG as SMILES
+8rnm-assembly1,homo,480,NAGx4;HEMx2;TESx2;MGx2,186,0,666,,2e25380aaf2a52d3b70a072e8f5ed3b183296b13bee1c1bf9e49ea555b71ae54,
+8rsz-assembly1,hetero,662,CSx1;CLx1,2,0,664,,054a11ae97b61d183d526ab5c96676886f677ebb70684c22c67bc627268df0aa,
+9ckx-assembly1,homo,444,,0,0,444,,,no ligands: keeps its familiar run
+8rdc-assembly1,homo,270,YNOx2,64,0,334,,667b0f17c08f98db421bff6871297ed714dfb356e6c9f792003b29415ebf7a59,
+9esg-assembly1,homo,836,HEMx2;A1H60x2,134,0,970,,f52108b5af4d453d6f6932e4eeaea86febda99d3ae230a0a4b80b74020c52546,A1H60 as SMILES
+8wdq-assembly1,homo,546,IPDx2;PEOx1;DTUx1;CLx2;CAx5,49,0,595,,80af4532f7c16007ef8218c200d2926730ffa398444e2fdf7037f374671b51ef,
+9ep8-assembly1,homo,804,A1H6Lx2,54,0,858,,b847df40f6a3539f606bf4a9265636da42394b0adde98591bec9f34571a40ca9,
+8zc8-assembly1,homo,566,SAHx2;MQAx1,77,0,643,,14cd4e09f81e46899a10a5507749ba535f8a28a91f67c8e6a330b38336a8a269,
+9h4d-assembly1,homo,246,A1ISHx1,37,0,283,,7a5ef0514133baeb6bb1f24350132a453baccba1abdaf8da033322870407ad8e,
+9esx-assembly1,hetero,570,A1H6Yx3,33,0,603,,1c3e5db5f282a9719015655f7d8c30eec2814f499ef5d831182a1467eb8ca46f,
+8hgz-assembly1,hetero,100,IPHx3;ZNx2;CLx2;MYRx2,55,0,155,,96dfd77c5201f00467016158658f221b8270dd55c8fdbdec85a507472403c653,
+8we1-assembly1,hetero,1028,NAGx9;ZNx1;FUCx1,137,1,1165,45000,af7d240598e8d3a82afb4d764573e23b4731e734a373d9bf6567926cf69e763d,
+8z03-assembly1,hetero,716,COAx1;2OPx1;MGx1,55,0,771,,ef54dd8cb77a1dd97ef030a135afa0627a2963b7166bb8a0abaf3ab8cf9230a7,
+9fdk-assembly1,hetero,1188,FESx2;CLx3;SF4x2;FMNx2;NAx7;MPOx1,109,0,1297,45000,7a22277d09c8ac6a456c887899fd068d541929fd1a86548a7745eb3ddc67401b,
+8tm2-assembly1,hetero,452,NAGx8,112,1,564,,1acae2d46cc6950a5d4617c06c2e8abb4a55fd35ec9a4938207e3638e3d7e6d2,
+8t75-assembly1,hetero,315,GNPx1;MGx1;ZNx2,35,0,350,,7c01839329404d191df889a1a9b090b030b66874adea0af23164f1522a427694,
+8vtj-assembly1,hetero,841,BCLx4;BPHx2;U10x1;CLx1;LDAx3;FEx1;SPOx1;CDLx1,548,0,1389,45000,86c982d4bf6833d041d88e13625c63b7ef390301536d04787cf373b45f6e1097,BCL as SMILES
+9dom-assembly1,hetero,141,A1A8Nx1;ZNx2,35,0,176,,c8bfa4158581cb669166c1e709a3d4fa00c031bd5270ae1999a9992862e06b7c,A1A8N as SMILES
+8f2z-assembly1,hetero,1015,XB3x1,69,0,1084,45000,7b85df78c3680358d4203ae4d120e92a8e93624a349b79f95979d3a1443142e1,
+8pf5-assembly1,hetero,989,FADx2;YJKx2,196,0,1185,45000,0fd103f5779867710d0998e0b9389ece0063eb501580a50f33e7fe31e727daac,YJK as SMILES
+8rti-assembly1,hetero,493,KRx2;SF4x3,26,0,519,,0c36e133ec8a56fab0082adab287405e3f59a880d0533cde592defb70ee22c44,
+8sjb-assembly1,hetero,374,CAx8;2PEx2;ZNx1,65,0,439,,995e2b8c0ef39bd1a99b07bc4099d5179b3e2179da3efa6903b352b53e658434,
+9mhd-assembly1,hetero,1116,AV0x3;AGSx2;MGx2,271,0,1387,45000,46015e7170368801516390a508114ee499e915e6fc31dc948f5dd82ae191a0e4,
+8ywu-assembly1,hetero,294,A1LZ9x1,40,0,334,,9f41b9289d8bbf9b81d2e6e3f09557936f6c15a415efd1247927f7a25a690288,A1LZ9 as SMILES
+8j5b-assembly1,hetero,617,,0,0,617,,,no ligands: keeps its familiar run
+9bpv-assembly1,hetero,597,NAGx2,28,0,625,,dc048fb328338f91c8949da845d992fa42568c4d6aa00254f23ee744d1298cdf,
+9ezt-assembly1,hetero,1101,FADx4;NADx2,300,0,1401,45000,bab6b1a2ce548915fed0ba39eacd480ce52a94e2a8bdb109193d0653b441f9dc,
+8veu-assembly1,hetero,995,MTAx1;A1AATx1,46,0,1041,45000,63ad3c5a22cf178e491d6710a7195ef66d499c056b8add0c56b53721dc5595f1,
+9h8c-assembly1,hetero,727,A1IS8x1,27,0,754,,b91ea4e48ba3ea4cc5c363e21e53e98e482ba17864da0b7c2a219f091beb4d87,
+8ro5-assembly1,hetero,444,,0,0,444,,,no ligands: keeps its familiar run
+8r0j-assembly1,hetero,491,XFZx1,18,0,509,,777c4cbd5ec2b02ae7c8ce424d07790b0735e9947b6597c82bf65a9400c6af30,
+8vof-assembly1,hetero,745,A1ADEx1;GDPx1,62,0,807,,859f998802a4f321bb83715211d32a7c1e6960d6a35c7bd7a1e83d6ad78f8d1e,
+8tws-assembly1,hetero,353,AWUx1,35,0,388,,691d2025cc71852ebbd4f49d95740fa8baea27c977dd99cbc61bccec39ef0b31,
+8x7e-assembly1,hetero,280,YALx1,35,0,315,,fe94757b94f280b8db49049a5ffba1c3b19d626675c1b0ffb28bd8c0879fe443,
+9g4w-assembly1,hetero,492,A1IIMx1;CAx3,39,0,531,,d6783c55e830d6f7fe8e4ffda13ece2d4fa25ae0117e0cd9ff3b501c6e2439f6,
+8rog-assembly1,hetero,447,MGx1;AGSx1,32,0,479,,c3b975811200050e2ab53c42f27618800709d8e4cbe53143557c8bbb1ccb4819,
+8u0f-assembly1,hetero,1020,CYCx12;PUBx3,645,0,1665,70000,9c4bb8183cbb17e1855f8ebecacf0f84e0915e318fa2e51ddc22c006f4f1b2c3,
+9f99-assembly1,hetero,634,A1IA5x1;MGx2,20,0,654,,cc78cebd875f64a90f9252084a9402e5200f26bb33f8cc6f5eb4aa48f0d82b88,
+8z27-assembly1,hetero,1118,NAGx11;BMAx2;FUCx1,186,1,1304,45000,8c533f9b23e5f418b940fcd6a37007c643194aa0603faf1be36ee43c24aee203,
+8s4v-assembly1,hetero,219,A1H43x1;ZNx1,29,0,248,,829e5e76bd2b0ae7480dd9e44a76c3ebe2945655eb8f1fbc527f137ecb77583f,A1H43 as SMILES
+8bik-assembly1,hetero,1160,STUx1;QTNx1;AMPx2,118,0,1278,70000,49c7098f43874ddeae18fa961af1fe39e1dbf6b89d43f0ad2a4747197623e76a,
+8vu9-assembly1,hetero,984,WB3x1;MGx1,42,0,1026,45000,bbd81aabbedf4fb1c281ed1ac38d9efed2c713d2864f8c898084f2cba84a4029,WB3 as SMILES
+8pod-assembly1,hetero,439,7IOx1;Fx1,32,0,471,,df4c5daf43bddcdb6a505895b66dc951be436c224a74d41a82b688e22f26be5a,
+8jle-assembly1,hetero,534,NAGx4;FUCx1,66,1,600,,dbf24d9c80cba722aba0341676e4e0ba5f8d5698f5fc21877d9d984b72ed4517,
+8fmo-assembly1,hetero,407,CAx3,3,0,410,,ff8a9ae02d49afe8c777e16031d9b9bebdf929bb443179d3f0d0c095d4bfc612,
+8sf8-assembly1,hetero,373,ZWGx1,24,0,397,,bfb6103770b82884b01c0bc1a587bda8bd787f3cb60e838eee28f5cad0a81dbe,
+8poy-assembly1,hetero,931,NFVx1;MGx1;SF4x1;F3Sx1;35Lx1;SF3x1;CLx1,42,0,973,,204986eaa0cd89a7bf310842158924a645b25cfecbee67960ac41984797efffa,NFV as SMILES
+8cb2-assembly1,hetero,856,CAx1,1,0,857,,517adec41a1a91d9abd252c4b3aa47ee0f4c6426cb8d23bda4bfa773ea2e4c4f,
+8pwz-assembly1,hetero,656,,0,0,656,,,no ligands: keeps its familiar run
+8uvw-assembly1,hetero,586,ADPx2;BEFx2,62,0,648,,1d3a9caf38df9f07317c4cbfcef92fb98cdef484fcbc784a2889627a68498e50,

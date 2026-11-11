@@ -15,8 +15,9 @@ D=data; F=$D/eplus/final_2026-10-22; S=scripts
 R=$O/data; RF=$R/eplus/final_2026-10-22
 G=$D/a13_checks_2026-10-23; RG=$R/a13_checks_2026-10-23; RW=$R/weakpoints_2026-10-31; RI=$R/iptm_level_2026-10-22
 RS=$R/flags_seeds_2026-11-09
+FL=$D/famlig_2026-11-10; RFL=$R/famlig_2026-11-10; PS=$D/per_seed_2026-11-10; RPS=$R/per_seed_2026-11-10
 mkdir -p "$R/endpoints" "$RF/endpoints_familiar" "$RF/endpoints_bridge" "$R/extra_checks_2026-10-22" "$RG/ligand/endpoints_ligand" \
-  "$RW" "$RI" "$RS" "$O/figures" "$O/logs"
+  "$RW" "$RI" "$RS" "$RFL/endpoints_familiar" "$RFL/main_run_only" "$RFL/paired89" "$RPS" "$O/figures" "$O/logs"
 
 pids=(); names=()
 run() {  # run <name> <command...>: in the background, at most JOBS at a time; output to $O/logs/<name>.log
@@ -65,6 +66,31 @@ for a in core familiar; do
   run ${a}_iface    ep $P $SC $A/targets_kept.csv $N $RA/endpoints --K 5 --tag ${a}_iface
   run ${a}_assembly ep $P "$O/tmp/assembly_scores_$a" $A/targets_kept.csv $N $RA/endpoints --K 5 --tag ${a}_assembly
 done
+# familiar control rerun with each entry's ligands (89 of its 100 entries; the other 11 keep their runs): endpoints,
+# familiar vs low-homology checks and size-matched pairs; main_run_only/ leaves out the 4 entries run on other GPUs
+# (platforms.csv); paired89/ compares the 89 entries with and without ligands
+L="$FL/prep_familiar $FL/scores_familiar $FL/familiar_targets.csv $FL/novelty_familiar.csv $RFL/endpoints_familiar"
+run famlig        ep $L --K 5 --tag famlig
+run famlig_hetero ep $L --K 5 --kind hetero --tag famlig_hetero
+run famlig_homo   ep $L --K 5 --kind homo --tag famlig_homo
+for v in "" main_run_only/; do
+  run famlig_arm_${v%/} sh -c "$PY -I $S/s2e_arm_checks.py $D/prep $D/scores $D/s2_targets.csv $D/novelty_labels.csv \
+    $FL/prep_familiar $FL/scores_familiar $FL/${v}familiar_targets.csv $FL/novelty_familiar.csv $RFL/${v}arm_checks.json \
+    $FL/entry_features.csv > $RFL/${v}arm_checks.txt"
+  run famlig_pairs_${v%/} $PY -I $S/s2e_matched_pairs.py $D/prep $D/scores $D/s2_targets.csv $D/novelty_labels.csv \
+    $FL/prep_familiar $FL/scores_familiar $FL/${v}familiar_targets.csv $FL/novelty_familiar.csv $FL/entry_features.csv \
+    $RFL/${v}size_matched_pairs.csv
+done
+run paired89_lig  ep $FL/prep_familiar $FL/scores_familiar $FL/paired89/targets_lig.csv $FL/novelty_familiar.csv \
+  $RFL/paired89/endpoints_lig --K 5 --tag p89_lig
+run paired89_free ep $F/prep_familiar $F/scores_familiar $FL/paired89/targets_free.csv $F/novelty_familiar.csv \
+  $RFL/paired89/endpoints_free --K 5 --tag p89_free
+# the main analysis without the 5 interfaces whose homologous complex was released inside Boltz-2's training window
+# only (novelty_labels.csv, W = 1)
+run nowindow bash $S/s2_nowindow.sh . $R/nowindow_2026-11-10 "$PY"
+# the main analysis on each of seeds 1 to 5, from the shipped per-seed DockQ files of the top-1s
+run per_seed $PY -I $S/s2_per_seed.py analyse $D/prep $D/scores $PS/scores $D/s2_targets.csv $D/novelty_labels.csv \
+  $D/endpoints $RPS/analysis
 finish
 rm -r "$O/tmp"
 
@@ -94,6 +120,9 @@ run iptm_subsets sh -c "$PY -I $S/s2_check_iptm_subsets.py $D/prep/predictions.c
 # count; joint failure of two seeds of one model against two models; its printout is a shipped file too
 run flags_seeds sh -c "$PY -I $S/s2_flags_seeds.py $R/endpoints/per_target_primary.csv $D/prep/predictions.csv \
   $D/scores/dockq_nat.csv $D/a12_checks_2026-10-23/same_way_pairs.csv $RS/flags_seeds.json > $RS/flags_seeds.txt"
+# Holm's adjustment over the 42 differences of Results, from the shipped draw counts (the README's "Multiple
+# comparisons" section recomputes the counts themselves)
+run holm $PY -I $S/s2_holm_match.py --from-counts $D/holm_2026-11-11/holm.csv $R/holm_2026-11-11
 finish
 
 echo

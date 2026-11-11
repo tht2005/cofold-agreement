@@ -5,8 +5,9 @@ Between-Model Agreement as a Reliability Signal for Protein Interfaces"* (anonym
 
 The main analysis scores the public Thal-Kak predictions of Boltz-2, Chai-1 and Protenix-v1 on FoldBench
 (Zenodo record 21947699): 122 low-homology protein–protein interfaces in 104 entries. No model code was changed.
-We ran new predictions only for the familiar-interface control (100 interfaces), for 30 low-homology entries to
-check that our runs reproduce the release, and for 45 ligand-bearing entries to get chain-pair ipTM.
+We ran new predictions only for the familiar-interface control (100 interfaces, then its 89 ligand-bearing entries
+again with their ligands), for 30 low-homology entries to check that our runs reproduce the release, and for 45
+ligand-bearing entries to get chain-pair ipTM.
 
 Run every command from the repository root. The analysis needs Python 3.12:
 
@@ -14,7 +15,7 @@ Run every command from the repository root. The analysis needs Python 3.12:
 pip install -r requirements.txt
 ```
 
-## Check the paper's numbers (CPU, about 5 minutes)
+## Check the paper's numbers (CPU, about 15 minutes with 8 parallel steps)
 
 ```bash
 bash reproduce_from_data.sh    # writes repro_out/; JOBS=n parallel steps (default: number of cores, at most 8)
@@ -22,7 +23,7 @@ bash reproduce_from_data.sh    # writes repro_out/; JOBS=n parallel steps (defau
 
 The script recomputes every result in the paper from the DockQ scores and prepared-structure tables in `data/`,
 redraws both figures and the tables into `repro_out/figures/`, and compares each recomputed file with the shipped
-one. Bootstraps use fixed seeds, so it should end with `39 files identical to the shipped ones, 0 differ`, followed
+one. Bootstraps use fixed seeds, so it should end with `83 files identical to the shipped ones, 0 differ`, followed
 by the headline numbers next to the paper's values.
 
 ## Rebuild from the public predictions (CPU, several hours)
@@ -201,6 +202,65 @@ its header first: Rfam must be switched to `easy-linclust` in Thal-Kak's `instal
 documents, or the install can exhaust memory). `reproduce_from_data.sh` recomputes the endpoints and statistics of
 this check, and the direct AUROC contrasts (`s2_direct_contrasts.py`), from the shipped tables.
 
+## Re-run the familiar control with its ligands (GPU)
+
+The familiar control was first run without ligands (`data/eplus/`). The paper's familiar numbers come from a rerun of
+its 89 entries that have ligands, with those ligands. Each rerun reuses the familiar run's own MSAs and templates, so
+the ligands are the only change; the other 11 entries keep their runs. Ligands are every non-polymer and branched
+entity of assembly 1, without waters and AlphaFold3's 16 crystallization aids; on the 104 low-homology entries this
+rule gives the release's own split (50 entries with ligands). A code missing from Boltz-2's ligand library is given as
+SMILES to all three models. The setup is as above, and `eplus_out/` and `$S2_BASE/runs_eplus` come from the previous
+section.
+
+```bash
+RUN=$S2_BASE/runs_famlig
+python3 -I scripts/s2fl_make_inputs.py eplus_out/familiar_targets.csv $S2_BASE $S2_BASE/runs_eplus $RUN \
+  $S2_BASE/cache/boltz/mols $S2_BASE/cache/protenix/common/components.cif   # inputs, two queues, famlig_entries.csv
+# run $RUN/queue.txt and $RUN/retry0big/queue.txt (the larger entries) as in the previous section, then audit
+FILLS=data/famlig_2026-11-10/fills.txt EPLUS_OUT=eplus_out MAIN_PREP=scratch/data/prep \
+  bash scripts/s2fl_score_fill.sh $RUN famlig_out 32
+```
+
+Four entries needed more GPU memory than our main server's 80 GB cards could give Boltz-2: 9MHD and 8BIK ran on an
+A100 80 GB card with nothing else on it, and 8U0F and 8VTJ on an H200 NVL (141 GB), because their Boltz-2 run does not
+fit in 80 GB with the ligands. Those runs used the same software, weights, inputs and settings, and an entry is never
+mixed across machines: `s2fl_score_fill.sh` takes an entry from the main run when all three models finished there,
+else whole from the run listed in `fills.txt` (`data/famlig_2026-11-10/platforms.csv` gives every entry's run and GPU).
+On three low-homology entries rerun on each rented GPU, all three models' top-1s stayed close to the main server's.
+`MAIN_ONLY=1` leaves the four entries out instead; `data/famlig_2026-11-10/main_run_only/` holds that result.
+
+## Multiple comparisons
+
+The paper's intervals are not adjusted. The paper reports Holm's adjustment at family-wise 0.05 over the 42
+differences that its Results section reports or summarises. `data/holm_2026-11-11/family.csv` lists them, each with the script
+that computes it and whether the text calls it detectable. Each p-value is two-sided and comes from the bootstrap draws
+behind the interval: `scripts/s2_holm_recorder.py` runs an analysis script unchanged and records, for every 95%
+interval it computes, how many draws fall at or below 0 and at or above 0, so p = min(1, 2 min(n≤0, n≥0) / n).
+Recording changes no output (`reproduce_from_data.sh` under the recorder still ends with every file identical).
+A p-value within a factor of 2 of its Holm threshold is recomputed with 100,000 draws instead of 10,000, which applies
+to 9 differences. A draw whose statistic is undefined (NaN, for example a resample with no failure) is left out of
+the interval (`np.nanpercentile`) and of the counts, so R22 keeps 99,973 of 100,000 draws (and 9,999 of 10,000).
+
+| file in `data/holm_2026-11-11/` | content |
+|---|---|
+| `family.csv` | the 42 differences: interval as printed (`scale` 1: three decimals; 100: points; `exact`: summarised in the text, not printed, so the script's own bounds), source script, detectable as written |
+| `first_pass/holm.csv`, `.txt` | counts, p-values and Holm's verdicts from 10,000 draws, as the commands below recompute them |
+| `recheck_100k.csv` | the 9 differences recomputed with 100,000 draws: the record that gives each (script, calling line, call number), its counts and both p-values |
+| `holm.csv`, `.txt` | the final adjustment: the 100,000-draw counts and bounds for those 9, so their bounds differ slightly from the paper's 10,000-draw ones; 31 of the 35 differences called detectable stay so, and R04, R09, R31 and I08 do not |
+
+```bash
+mkdir -p rec && HOLM_REC=$PWD/rec PY="python3 -I $PWD/scripts/s2_holm_recorder.py" bash reproduce_from_data.sh rec_out
+# R27 and R28 come from the label-support check, which needs the PISA files (see the rebuild section)
+HOLM_REC=$PWD/rec python3 -I scripts/s2_holm_recorder.py scripts/s2_label_support.py analyze \
+  data/endpoints/per_target_primary.csv $W/pisa_rcsb "$FOLDBENCH_REF" rec_out/label_support
+python3 -I scripts/s2_holm_match.py data/holm_2026-11-11/family.csv rec holm_out   # equals first_pass/
+```
+
+In a copy of the repository with `N_BOOT = 100_000` in `scripts/s2_endpoints.py` and `scripts/s2_extra_checks.py`
+(the other scripts import it), the same recording gives, at the call sites in `recheck_100k.csv`, the counts shipped
+there. `reproduce_from_data.sh` itself recomputes the p-values and the adjustment from the shipped counts
+(`holm.csv`).
+
 ## What is in `data/`
 
 | path | content |
@@ -211,7 +271,7 @@ this check, and the direct AUROC contrasts (`s2_direct_contrasts.py`), from the 
 | `prep/` | one row per prediction sample: ranking score, ipTM, pTM, pLDDT, the chain pair used; native interface sizes |
 | `scores/dockq_*.csv` | DockQ: `nat` prediction vs native; `C5`/`C25` top-1 vs the other samples of its run; `A5`/`A25` top-1 vs the other models' top-1 |
 | `endpoints/` | `per_target_<tag>.csv` (every per-interface quantity) and `endpoints_<tag>.json` (endpoints with CIs) for `primary` (K = 5), `hetero`, `homo`, `K25` and `medium` (success at DockQ ≥ 0.49) |
-| `eplus/` | familiar control (`*_familiar`) and reproduction check (`*_bridge`): targets, scores, endpoints; `arm_checks.*` compares familiar with low-homology, with the size-matched check; `size_matched_pairs.csv` lists its matched pairs (`scripts/s2e_matched_pairs.py`) |
+| `eplus/` | familiar control without ligands (`*_familiar`, the first version; the paper uses `famlig_2026-11-10/`) and reproduction check (`*_bridge`): targets, scores, endpoints; `arm_checks.*` compares familiar with low-homology, with the size-matched check; `size_matched_pairs.csv` lists its matched pairs (`scripts/s2e_matched_pairs.py`) |
 | `assembly_check/` | whole-assembly instead of interface agreement |
 | `extra_checks_2026-10-22/` | other models' confidence as a baseline, agreement threshold, two doubtful labels removed, flag-rate view |
 | `a12_checks_2026-10-23/` | agreement of failing top-1s between models, within a model across seeds, and with random docked poses (`same_way_*`); method, assembly provenance and PISA stability per interface, and the endpoints on supported interfaces (`label_support.*`) |
@@ -219,6 +279,10 @@ this check, and the direct AUROC contrasts (`s2_direct_contrasts.py`), from the 
 | `weakpoints_2026-10-31/` | the gain from adding agreement to ipTM per model and without Boltz-2 (the paper quotes the latter), the same with chain-pair ipTM on the reruns, and how often a second model shares a failure on homomeric and heteromeric interfaces (`weakpoints.json`, printout `weakpoints.txt`) |
 | `iptm_level_2026-10-22/` | AUROCs and the gain from adding agreement to ipTM on all 122 interfaces and by number of protein chains and presence of ligands; with two protein chains and no ligands, complex ipTM is the interface's own (the paper quotes that subset; printout `check_a_subsets.txt`) |
 | `flags_seeds_2026-11-09/` | flagging without labels: the top-1s that agree with neither other model (96 of 366) against the same number with the lowest ipTM, rank-transformed ipTM and consensus; how often the top-1s of two seeds of one model both fail, against two models, with the split by homomeric and heteromeric interfaces (`flags_seeds.json`, printout `flags_seeds.txt`; the paper quotes both) |
+| `famlig_2026-11-10/` | the familiar control with each entry's ligands, as the paper reports it: the ligands per entry (`famlig_entries.csv`), targets, prepared-structure tables, DockQ scores, endpoints, `arm_checks.*` and `size_matched_pairs.csv`; each entry's run and GPU (`platforms.csv`, `runs.csv`, `fills.txt`); the same checks without the 4 entries run on other GPUs (`main_run_only/`); the 89 ligand-bearing entries with and without their ligands (`paired89/`) |
+| `per_seed_2026-11-10/` | the main analysis repeated on each of seeds 1 to 5: DockQ among each seed's top-1s and samples (`scores/dockq_{C5,A5}_s<seed>.csv`), per-seed endpoints and the summary (`analysis/per_seed.json`, printout `per_seed.txt`) |
+| `nowindow_2026-11-10/` | the main analysis without the 5 interfaces with `W` = 1 (117 interfaces): endpoints, label-free flags (`endpoints_nowindow.txt`, `flags_seeds_nowindow.*`) |
+| `holm_2026-11-11/` | Holm's adjustment over the 42 differences of Results: the list and sources (`family.csv`), the 10,000-draw pass (`first_pass/`), the 9 differences recomputed with 100,000 draws (`recheck_100k.csv`) and the final counts, p-values and verdicts (`holm.csv`, printout `holm.txt`); see "Multiple comparisons" |
 | `g1_screen.csv` | self-template screen: chains copied almost exactly from their own crystal structure |
 
 ## Columns and labels
