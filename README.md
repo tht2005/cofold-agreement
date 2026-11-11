@@ -15,7 +15,7 @@ Run every command from the repository root. The analysis needs Python 3.12:
 pip install -r requirements.txt
 ```
 
-## Check the paper's numbers (CPU, about 15 minutes with 8 parallel steps)
+## Check the paper's numbers (CPU, about 16 minutes with 8 parallel steps)
 
 ```bash
 bash reproduce_from_data.sh    # writes repro_out/; JOBS=n parallel steps (default: number of cores, at most 8)
@@ -23,7 +23,7 @@ bash reproduce_from_data.sh    # writes repro_out/; JOBS=n parallel steps (defau
 
 The script recomputes every result in the paper from the DockQ scores and prepared-structure tables in `data/`,
 redraws both figures and the tables into `repro_out/figures/`, and compares each recomputed file with the shipped
-one. Bootstraps use fixed seeds, so it should end with `83 files identical to the shipped ones, 0 differ`, followed
+one. Bootstraps use fixed seeds, so it should end with `86 files identical to the shipped ones, 0 differ`, followed
 by the headline numbers next to the paper's values.
 
 ## Rebuild from the public predictions (CPU, several hours)
@@ -58,6 +58,20 @@ Both check the paper's counts first (15 of 93 agreeing joint failures; 29 interf
 `s2_label_support.py` maps FoldBench's label chain ids to the auth chain ids PISA uses through the reference files,
 then matches PISA interfaces by chain, or by entity when PISA names a symmetry copy differently (120 of 122 match by
 chain; 8RXA and one 8WMT symmetry copy have no PISA interface).
+
+Two more checks need the `prep` outputs: DockQ between every sample of one model and every sample of another on the
+same interface, seeds 1 to 5 (457,500 runs), and, for each joint failure, agreement when any chain copy of the other
+model's whole top-1 assembly may match:
+
+```bash
+python3 -I scripts/s2_allpairs.py score $W/prep $W/checks/allpairs 64        # about 15 min on 64 cores
+python3 -I scripts/s2_copyinv.py score $W/prep $W/scores data/per_seed_2026-11-10/scores data/s2_targets.csv $W/checks/copyinv 32
+```
+
+The release ships both tables (`data/allpairs_2026-11-11/dockq_A25x25.csv.gz`, `data/copyinv_2026-11-11/copyinv.csv`),
+and `reproduce_from_data.sh` recomputes the paper's two numbers from them: over the 93 seed-1 joint failures, 14% of
+all pairs of the two models' wrong samples (seeds 1 to 5) agree (7,623 of 56,311; over every interface, 8,324 of
+60,886), and 16 of the 93 (17%) agree when any chain copy may match.
 
 ## Run the three models on a new complex (GPU)
 
@@ -283,6 +297,8 @@ there. `reproduce_from_data.sh` itself recomputes the p-values and the adjustmen
 | `per_seed_2026-11-10/` | the main analysis repeated on each of seeds 1 to 5: DockQ among each seed's top-1s and samples (`scores/dockq_{C5,A5}_s<seed>.csv`), per-seed endpoints and the summary (`analysis/per_seed.json`, printout `per_seed.txt`) |
 | `nowindow_2026-11-10/` | the main analysis without the 5 interfaces with `W` = 1 (117 interfaces): endpoints, label-free flags (`endpoints_nowindow.txt`, `flags_seeds_nowindow.*`) |
 | `holm_2026-11-11/` | Holm's adjustment over the 42 differences of Results: the list and sources (`family.csv`), the 10,000-draw pass (`first_pass/`), the 9 differences recomputed with 100,000 draws (`recheck_100k.csv`) and the final counts, p-values and verdicts (`holm.csv`, printout `holm.txt`); see "Multiple comparisons" |
+| `allpairs_2026-11-11/` | DockQ between every sample of one model and every sample of another, seeds 1 to 5 (`dockq_A25x25.csv.gz`, the layout of `scores/`); the share of all between-model pairs of wrong samples that agree, the top-1 rate against the sample-pair rate over each seed's joint failures, and agreement averaged over all sample pairs against ipTM (`allpairs.json`, printout `allpairs.txt`) |
+| `copyinv_2026-11-11/` | each seed's joint failures with the top-1 agreement and the agreement when any chain copy may match (`copyinv.csv`), and the counts per seed (`copyinv.txt`) |
 | `g1_screen.csv` | self-template screen: chains copied almost exactly from their own crystal structure |
 
 ## Columns and labels

@@ -1,0 +1,6 @@
+seed 1: 93 joint failures; top-1s agree 15; agree with any chain copy 16 (17.2%); with more than one candidate pair 10; changed: 8wmt-assembly1_A_A-2 B2-C1
+seed 2: 94 joint failures; top-1s agree 21; agree with any chain copy 23 (24.5%); with more than one candidate pair 10; changed: 8wmt-assembly1_A_A-2 B2-P1, 8wmt-assembly1_A_A-2 C1-P1
+seed 3: 95 joint failures; top-1s agree 15; agree with any chain copy 15 (15.8%); with more than one candidate pair 12; changed: none
+seed 4: 96 joint failures; top-1s agree 14; agree with any chain copy 16 (16.7%); with more than one candidate pair 12; changed: 8k8f-assembly1_A_A-3 B2-P1, 8q1w-assembly1_A_B B2-P1
+seed 5: 95 joint failures; top-1s agree 12; agree with any chain copy 13 (13.7%); with more than one candidate pair 10; changed: 8wmt-assembly1_A_A-2 B2-C1
+seeds 1 to 5: 473 joint failures; top-1s agree 77; agree with any chain copy 83

@@ -123,6 +123,12 @@ run flags_seeds sh -c "$PY -I $S/s2_flags_seeds.py $R/endpoints/per_target_prima
 # Holm's adjustment over the 42 differences of Results, from the shipped draw counts (the README's "Multiple
 # comparisons" section recomputes the counts themselves)
 run holm $PY -I $S/s2_holm_match.py --from-counts $D/holm_2026-11-11/holm.csv $R/holm_2026-11-11
+# agreement over all sample pairs between models, seeds 1 to 5, from the shipped table: the share of all
+# between-model pairs of wrong samples that agree, and agreement with no confidence score picking the samples
+run allpairs $PY -I $S/s2_allpairs.py analyse $D/prep $D/scores $D/allpairs_2026-11-11/dockq_A25x25.csv.gz \
+  $D/endpoints $R/allpairs_2026-11-11
+# joint failures whose top-1s agree when any chain copy may match, from the shipped copy-invariant table
+run copyinv $PY -I $S/s2_copyinv.py count $D/copyinv_2026-11-11/copyinv.csv $R/copyinv_2026-11-11
 finish
 
 echo

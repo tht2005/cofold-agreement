@@ -1,0 +1,21 @@
+all between-model pairs of wrong samples, seeds 1 to 5: 8324 of 60886 agree (13.7%)
+within the seed-1 joint failures, all their pairs of wrong samples, seeds 1 to 5: 7623 of 56311 agree (13.5%)
+joint failures of seeds 1 to 5: 473, top-1 pairs agreeing 77
+  top-1 pair rate              +0.163 [+0.090, +0.254]
+  wrong x wrong sample pairs   +0.141 [+0.082, +0.213]
+  difference                   +0.022 [-0.010, +0.060]
+  seed 1: 15 of 93; sample pairs 0.129
+  seed 2: 21 of 94; sample pairs 0.160
+  seed 3: 15 of 95; sample pairs 0.130
+  seed 4: 14 of 96; sample pairs 0.153
+  seed 5: 12 of 95; sample pairs 0.134
+seed 1, top-1s (113 wrong): AUROC ipTM +0.860 [+0.792, +0.921], agreement of top-1s +0.951 [+0.907, +0.985], over all 5 x 5 pairs +0.959 [+0.914, +0.993]; all pairs minus ipTM +0.099 [+0.046, +0.152]
+seed 1, samples (1830, 585 wrong): AUROC own ipTM +0.883 [+0.819, +0.938], agreement +0.957 [+0.913, +0.989]; difference +0.075 [+0.025, +0.123]
+seed 2, top-1s (115 wrong): AUROC ipTM +0.848 [+0.782, +0.907], agreement of top-1s +0.940 [+0.892, +0.978], over all 5 x 5 pairs +0.972 [+0.948, +0.990]; all pairs minus ipTM +0.124 [+0.074, +0.179]
+seed 2, samples (1830, 584 wrong): AUROC own ipTM +0.873 [+0.811, +0.927], agreement +0.973 [+0.953, +0.988]; difference +0.100 [+0.053, +0.154]
+seed 3, top-1s (116 wrong): AUROC ipTM +0.856 [+0.792, +0.913], agreement of top-1s +0.955 [+0.921, +0.981], over all 5 x 5 pairs +0.970 [+0.944, +0.987]; all pairs minus ipTM +0.114 [+0.066, +0.164]
+seed 3, samples (1830, 593 wrong): AUROC own ipTM +0.883 [+0.824, +0.935], agreement +0.967 [+0.945, +0.984]; difference +0.084 [+0.041, +0.132]
+seed 4, top-1s (115 wrong): AUROC ipTM +0.849 [+0.780, +0.914], agreement of top-1s +0.961 [+0.927, +0.987], over all 5 x 5 pairs +0.966 [+0.932, +0.989]; all pairs minus ipTM +0.117 [+0.068, +0.167]
+seed 4, samples (1830, 586 wrong): AUROC own ipTM +0.880 [+0.813, +0.937], agreement +0.966 [+0.934, +0.988]; difference +0.085 [+0.043, +0.134]
+seed 5, top-1s (114 wrong): AUROC ipTM +0.850 [+0.782, +0.912], agreement of top-1s +0.960 [+0.926, +0.985], over all 5 x 5 pairs +0.974 [+0.950, +0.991]; all pairs minus ipTM +0.123 [+0.071, +0.177]
+seed 5, samples (1830, 589 wrong): AUROC own ipTM +0.886 [+0.826, +0.939], agreement +0.975 [+0.954, +0.989]; difference +0.088 [+0.045, +0.137]

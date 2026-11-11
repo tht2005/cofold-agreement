@@ -171,6 +171,16 @@ def main():
         lost = [r["id"] for r in det if r["holm_reject"] != "1"]
         print(f"  Holm at 0.05 over {len(rows)} differences: {len(det) - len(lost)} of {len(det)} detectable stay so; "
               f"not: {', '.join(sorted(lost))}   [42; 31 of 35; R04, R09, R31, I08]")
+    ap = os.path.join(rec, "allpairs_2026-11-11", "allpairs.json")
+    if os.path.exists(ap):
+        w = json.load(open(ap))["wrong_pairs_seed1_joint_failures"]
+        print(f"  seed-1 joint failures, their wrong sample pairs that agree (seeds 1 to 5): {w['agree']} of {w['pairs']} "
+              f"({100 * w['share']:.0f}%)   [14%]")
+    cv = os.path.join(rec, "copyinv_2026-11-11", "copyinv.txt")
+    if os.path.exists(cv):
+        first = open(cv).readline()
+        print(f"  seed 1, joint failures agreeing with any chain copy: "
+              f"{first.split('agree with any chain copy ')[1].split(';')[0]}   [17%]")
     sys.exit(1 if bad else 0)
 
 
