@@ -108,9 +108,13 @@ The main analysis repeated with each of the release's seeds 1 to 5 in place of s
 
 The main analysis without the 5 main-set interfaces whose homologous complex was released only inside Boltz-2's training window (117 interfaces in 99 entries; the same 113 failures, since all 5 are correct for all three models): the gain over ipTM, and the rule that needs no labels (95 flags among 351 top-1s) against as many lowest-ipTM top-1s.
 
+## gain-without-boltz2-newer.json
+
+The gain from adding agreement to ipTM without Boltz-2 on the 434 newer interfaces (the seed-1 top-1s of Chai-1 and Protenix-v1, 868 predictions, 296 failures, 406 entries): the three AUROCs, the gain with its 95% bootstrap interval, the counts of draws at or below and at or above 0 and the two-sided p-value. A copy of `data/holm_2026-12-10/without_b2_newer.json`; the rule and the script are named in the README.
+
 ## multiple-comparisons.csv
 
-The differences adjusted together by Holm's method, 106 rows, in the order of their p-values. Columns: plain description; the interfaces it is computed on; estimate and interval (rate differences in percentage points, the others as named in the unit column); unit; whether the difference is called detectable (its interval excludes 0); the two-sided bootstrap p-value from the same draws as the interval (rows within a factor of 2 of their threshold recomputed with 100,000 draws; one row with a 97.5% interval that includes 0 and no stored draws is entered at p 0.025); the number of draws; the Holm threshold at family-wise 0.05; whether it stays detectable after the adjustment. AUROCs, fractions, kappa and Spearman values on their own are estimates, not differences, and are outside the table.
+The differences adjusted together by Holm's method, 107 rows, in the order of their p-values (106 until 10 December 2026; the row "Adding agreement to ipTM without Boltz-2" on the 434 newer interfaces was added then, and the thresholds are those of the adjustment over 107, under which no earlier verdict changes). Columns: plain description; the interfaces it is computed on; estimate and interval (rate differences in percentage points, the others as named in the unit column); unit; whether the difference is called detectable (its interval excludes 0); the two-sided bootstrap p-value from the same draws as the interval (rows within a factor of 2 of their threshold recomputed with 100,000 draws; one row with a 97.5% interval that includes 0 and no stored draws is entered at p 0.025); the number of draws; the Holm threshold at family-wise 0.05; whether it stays detectable after the adjustment. AUROCs, fractions, kappa and Spearman values on their own are estimates, not differences, and are outside the table.
 
 ## wrong-pairs-and-chain-copies.csv
 

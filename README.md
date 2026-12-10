@@ -4,7 +4,8 @@ Code and per-interface results for *"Three Open Co-Folding Models Fail Together,
 Between-Model Agreement Flags Wrong Protein Interface Predictions"* (Duong Nguyen and Kien Thai), earlier titled
 *"Open Co-Folding Models Fail Together, but Rarely the Same Way: Between-Model Agreement as a Reliability Signal for
 Protein Interfaces"*. Release 1.1.0 adds the results of December 2026: the 434 newer interfaces and the later checks
-(see "Results added in December 2026").
+(see "Results added in December 2026"). Release 1.1.1 adds one difference, the gain without Boltz-2 on the newer
+interfaces, and Holm's adjustment over the 107 differences that the paper now counts.
 
 The main analysis scores the public Thal-Kak predictions of Boltz-2, Chai-1 and Protenix-v1 on FoldBench
 (Zenodo record 21947699): 122 low-homology protein–protein interfaces in 104 entries. No model code was changed.
@@ -283,7 +284,8 @@ there. `reproduce_from_data.sh` itself recomputes the p-values and the adjustmen
 
 The paper also reports analyses made after the main analysis: 434 newer interfaces, ipTM of the scored chain pair on
 112 of the 122 interfaces, other thresholds for calling two top-1s agreeing, a same-information baseline on the newer
-interfaces, and Holm's adjustment over the 106 differences that the paper prints or cites. Their outputs are shipped
+interfaces, and Holm's adjustment over the 107 differences that the paper prints or cites (106 until 10 December,
+when the gain without Boltz-2 on the newer interfaces was added). Their outputs are shipped
 as computed, with the scripts that computed them. `reproduce_from_data.sh` does not recompute them.
 
 | Folder | Content | Scripts |
@@ -294,13 +296,25 @@ as computed, with the scripts that computed them. `reproduce_from_data.sh` does 
 | `data/pair_iptm_112_2026-12-05/` | ipTM of the scored chain pair on the main set: the 23 interfaces run later (`stageA/`) and the statistics on the 112 interfaces that have it (`x2_stats.json`, `.txt`) | `x2_stats.py` |
 | `data/thresholds_2026-12-06/` | how often two failing top-1s agree when agreement is set at DockQ 0.10, 0.23 or 0.49, on the 122 and on the newer interfaces, with the Holm pass of that step (`holm109.txt`) | `b5_shares.py`, `b5_holm109.py` |
 | `data/same_info_newer_2026-12-06/` | the same-information baseline on the newer interfaces | `b6_control.py` |
-| `data/holm_2026-12-06/` | Holm's adjustment as the paper reports it, over 106 differences (`holm106.txt`); the earlier passes (`holm104.txt`, `holm/`); the p-values computed for it (`family_new_pvalues_10000.csv`, `out/`) | `fam_pvals.py`, `fam_holm99.py`, `fam_pass2_table.py`, `b5_holm104.py`, `b6_holm106.py` |
+| `data/holm_2026-12-06/` | Holm's adjustment over 106 differences, the paper's count until 10 December (`holm106.txt`); the earlier passes (`holm104.txt`, `holm/`); the p-values computed for it (`family_new_pvalues_10000.csv`, `out/`) | `fam_pvals.py`, `fam_holm99.py`, `fam_pass2_table.py`, `b5_holm104.py`, `b6_holm106.py` |
+| `data/holm_2026-12-10/` | the 107th difference and Holm's adjustment as the paper reports it: the gain from adding agreement to ipTM without Boltz-2 on the 434 newer interfaces, +0.029 [0.013, 0.046] (`without_b2_newer.json`, `.txt`); its rule, written before the value was computed (`RULE_without_boltz2_newer.md`, sha256 `517c27dd...bb98cc`); the adjustment over 107 (`holm107.txt`: 92 differences called detectable, 70 stay so, and no verdict of the 106 changes) | `without_b2_newer.py`, `holm107.py` |
 | `paper_results/` | the tables that the paper's numbers are read from, one quantity per row, described in `paper_results/data-dictionary.md` | |
 
 What this part of the release does and does not let you redo:
 
 - `x2_stats.py`, `b5_shares.py` and `b6_control.py` read only files that this release holds; the usage line of each
   script gives its arguments. They were not run again for this release.
+- `without_b2_newer.py` and `holm107.py` also read only files that this release holds, and were run again from them
+  for release 1.1.1 (numpy and scipy needed for the first); the outputs are byte-identical to the shipped ones:
+
+  ```bash
+  python3 -I scripts/without_b2_newer.py scripts data/endpoints/per_target_primary.csv \
+      paper_results/per-model-gain.json data/newer_2026-12-05/ep/per_target_s1_all_all.csv \
+      data/newer_2026-12-05/ep/endpoints_s1_all_all.json out.json > out.txt   # equals data/holm_2026-12-10/without_b2_newer.*
+  python3 -I scripts/holm107.py data/holm_2026-12-06/holm106.txt out.json    # equals data/holm_2026-12-10/holm107.txt
+  ```
+- The rule file of the 107th difference is shipped as written; it cites a review and a decision of the authors that
+  are not part of the release.
 - `x1_lines.py` builds its inputs from the predictions and DockQ scores of the 434 newer interfaces, which this
   release does not hold. Only its outputs are shipped.
 - The checks of the main set with 40 seeds and the label checks (`paper_results/forty-seeds-and-label-checks.csv`,

@@ -1,0 +1,30 @@
+{
+ "n_pairs": 868,
+ "n_fail": 296,
+ "n_entries": 406,
+ "auroc": {
+  "iptm": 0.890625,
+  "A": 0.8935397372897372,
+  "iptm+A": 0.9194091381591382
+ },
+ "delta1": {
+  "est": 0.028784138159138162,
+  "lo": 0.012719374447156232,
+  "hi": 0.04572256763842739
+ },
+ "draws": {
+  "est": 0.028784138159138162,
+  "lo": 0.012719374447156232,
+  "hi": 0.04572256763842739,
+  "n_draws": 10000,
+  "le0": 2,
+  "ge0": 9998,
+  "p": 0.0004
+ },
+ "verdict": "above 0",
+ "rule": "RULE_without_boltz2_newer.md",
+ "set": "434 newer interfaces, seed 1, Chai-1 and Protenix-v1 top-1s",
+ "seed": 20261023,
+ "n_boot": 10000,
+ "gate": "passed"
+}

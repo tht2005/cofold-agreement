@@ -1,0 +1,4 @@
+GATE passed: the 122's stored block reproduced (1e-9); the newer table's sizes and pooled gain equal the stored endpoints (1e-9); kept draws equal the release's ci
+868 predictions, 296 failures, 406 entries; 10000 draws, seed 20261023
+AUROC {"iptm": 0.8906, "A": 0.8935, "iptm+A": 0.9194}
+gain +0.0288 [+0.0127, +0.0457]  p=0.00040 (le0 2, ge0 9998 of 10000)  above 0
