@@ -1,7 +1,10 @@
 # Between-model agreement as a reliability signal for co-folding models
 
-Code and per-interface results for *"Open Co-Folding Models Fail Together, but Rarely the Same Way:
-Between-Model Agreement as a Reliability Signal for Protein Interfaces"* (anonymous submission).
+Code and per-interface results for *"Three Open Co-Folding Models Fail Together, but Mostly in Different Ways:
+Between-Model Agreement Flags Wrong Protein Interface Predictions"* (Duong Nguyen and Kien Thai), earlier titled
+*"Open Co-Folding Models Fail Together, but Rarely the Same Way: Between-Model Agreement as a Reliability Signal for
+Protein Interfaces"*. Release 1.0.0 holds the code and results as of 11 November 2026; the analyses of the 434 newer
+interfaces in the paper are not yet included.
 
 The main analysis scores the public Thal-Kak predictions of Boltz-2, Chai-1 and Protenix-v1 on FoldBench
 (Zenodo record 21947699): 122 low-homology protein–protein interfaces in 104 entries. No model code was changed.

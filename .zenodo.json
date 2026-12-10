@@ -1,0 +1,12 @@
+{
+  "title": "cofold-agreement: code and per-interface results for \"Three Open Co-Folding Models Fail Together, but Mostly in Different Ways\"",
+  "upload_type": "software",
+  "description": "<p>Analysis code, run settings, lists of interfaces and per-interface scores for the paper \"Three Open Co-Folding Models Fail Together, but Mostly in Different Ways: Between-Model Agreement Flags Wrong Protein Interface Predictions\". The analysis scores the public predictions of Boltz-2, Chai-1 and Protenix-v1 on the low-homology protein-protein interfaces of FoldBench. Version 1.0.0 holds the code and results as of 11 November 2026; the analyses of the 434 newer interfaces in the paper are not yet included.</p>",
+  "creators": [
+    {"name": "Nguyen, Duong", "affiliation": "Hanoi University of Science and Technology"},
+    {"name": "Thai, Kien", "affiliation": "VNU University of Engineering and Technology"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["protein structure prediction", "protein-protein interfaces", "co-folding models", "model agreement", "model confidence estimation"]
+}
