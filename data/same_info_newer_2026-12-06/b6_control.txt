@@ -1,0 +1,5 @@
+newer interfaces, seed 1: 1302 predictions, 452 failures, 406 entries; 10000 draws, seed 20261022
+auroc_O                0.8567 [0.8222, 0.8878]
+auroc_iptm+O           0.8705 [0.8387, 0.8998]
+D1_A_minus_O           +0.0419 [+0.0104, +0.0745]  p=0.00920 (le0 46, ge0 9954 of 10000)  ahead
+D2_iptmA_minus_iptmO   +0.0342 [+0.0167, +0.0526]  p=0.00040 (le0 2, ge0 9998 of 10000)  ahead

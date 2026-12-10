@@ -1,0 +1,153 @@
+X1 members, p and lower end:
+  X1-3 B2-C1     p 0.00000 lo +0.1609
+  X1-3 B2-P1     p 0.00000 lo +0.1593
+  X1-3 C1-P1     p 0.00000 lo +0.1446
+  X1-4 B2-C1     p 0.00000 lo +0.1006
+  X1-4 B2-P1     p 0.00000 lo +0.1252
+  X1-4 C1-P1     p 0.00000 lo +0.1024
+  X1-5           p 0.00000 lo +0.0201
+  X1-5 hetero    p 0.00000 lo +0.0259
+  X1-6           p 0.00000 lo +0.2896
+  X1-7 ipTM      p 0.05000 lo +0.0018
+  X1-7 r         p 0.16780 lo -0.0114
+  X1-8           p 0.00000 lo +0.0507
+  X1-9 B2        p 0.00000 lo +0.0764
+  X1-9 C1        p 0.00316 lo +0.0074
+  X1-9 P1        p 0.01320 lo +0.0056
+  X1-11 gain     p 0.00000 lo +0.0439
+  X1-11 rule     p 0.00920 lo +0.0139
+  X1-12          p 0.00000 lo +0.0666
+  X1-12b         p 0.00000 lo +0.0467
+  X1-12b B2      p 0.02360 lo +0.0040
+  X1-12b C1      p 0.00000 lo +0.0677
+  X1-12b P1      p 0.00096 lo +0.0256
+  X1-14 gain     p 0.00000 lo +0.0588
+  X1-14 rule     p 0.00542 lo +0.0247
+  X1-14 share    p 0.00000 lo +0.2718
+  X1-14 B2-C1    p 0.00000 lo +0.1309
+  X1-14 B2-P1    p 0.00000 lo +0.1187
+  X1-14 C1-P1    p 0.00000 lo +0.1122
+  X1-15 hi gain  p 0.47680 lo -0.0300
+  X1-15 lo gain  p 0.00000 lo +0.0536
+  X1-15 diff     p 0.00800 lo +0.0168
+  X1-15 hi rule  p 0.00114 lo +0.0943
+
+== A. sentences as proposed (table 5d50d24f): 19 X1 + X2 112 + 2 F7
+  unknown p of +0.087 (112) and +0.393 = 0.0: family 63; N140 63 / 53 / 47; N141 6
+    of the 31 now fall: ['Label-free rule minus as many lowest ipTM, seed 3']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00217; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00250; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00238; P:Variant: heteromers p 0.00244 th 0.00278; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00263; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00313; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00294; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00227; X1-15 hi rule p 0.00114 th 0.00208
+  unknown p of +0.087 (112) and +0.393 = 0.05: family 63; N140 63 / 53 / 44; N141 9
+    of the 31 now fall: ['Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00200; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00227; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00217; P:Variant: heteromers p 0.00244 th 0.00250; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00238; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00278; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00263; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00208; X1-15 hi rule p 0.00114 th 0.00192
+    X2 +0.087 on 112 (replaces the 89-line): stands while its p (and the other unknown's) is at most 0.00263
+    F7 PISA stable +0.393: stands while its p (and the other unknown's) is at most 0.00263
+
+== B. A + the reasons of rows 4 and 6 (newer per-model gains, line (h))
+  unknown p of +0.087 (112) and +0.393 = 0.0: family 67; N140 67 / 57 / 45; N141 12
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00192; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00217; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00208; P:Variant: heteromers p 0.00244 th 0.00238; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00227; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00263; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00250; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00200; X1-15 hi rule p 0.00114 th 0.00185; X1-9 C1 p 0.00316 th 0.00278
+  unknown p of +0.087 (112) and +0.393 = 0.05: family 67; N140 67 / 57 / 43; N141 14
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00179; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00200; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00192; P:Variant: heteromers p 0.00244 th 0.00217; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00208; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00238; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00227; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00185; X1-15 hi rule p 0.00114 th 0.00172; X1-9 C1 p 0.00316 th 0.00250
+    X2 +0.087 on 112 (replaces the 89-line): stands while its p (and the other unknown's) is at most 0.00208
+    F7 PISA stable +0.393: stands while its p (and the other unknown's) is at most 0.00208
+
+== C. B + newer seed 2 (gain, rule) + p-0 lines X1-5, X1-5 hetero, X1-12 (recommended)
+  unknown p of +0.087 (112) and +0.393 = 0.0: family 72; N140 72 / 62 / 49; N141 13
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00185; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00208; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00200; P:Variant: heteromers p 0.00244 th 0.00227; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00250; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00238; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00192; X1-15 hi rule p 0.00114 th 0.00179; X1-9 C1 p 0.00316 th 0.00263
+  unknown p of +0.087 (112) and +0.393 = 0.05: family 72; N140 72 / 62 / 47; N141 15
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00172; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00192; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00185; P:Variant: heteromers p 0.00244 th 0.00208; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00200; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00227; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00179; X1-15 hi rule p 0.00114 th 0.00167; X1-9 C1 p 0.00316 th 0.00238
+    X2 +0.087 on 112 (replaces the 89-line): stands while its p (and the other unknown's) is at most 0.00200
+    F7 PISA stable +0.393: stands while its p (and the other unknown's) is at most 0.00200
+
+== B + PISA-stable rule (X1-14 rule)
+  unknown p of +0.087 (112) and +0.393 = 0.0: family 68; N140 68 / 58 / 45; N141 13
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-14 rule', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00185; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00208; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00200; P:Variant: heteromers p 0.00244 th 0.00227; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00250; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00238; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00192; X1-15 hi rule p 0.00114 th 0.00179; X1-9 C1 p 0.00316 th 0.00263; X1-14 rule p 0.00542 th 0.00278
+  unknown p of +0.087 (112) and +0.393 = 0.05: family 68; N140 68 / 58 / 43; N141 15
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-14 rule', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00172; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00192; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00185; P:Variant: heteromers p 0.00244 th 0.00208; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00200; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00227; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00179; X1-15 hi rule p 0.00114 th 0.00167; X1-9 C1 p 0.00316 th 0.00238
+    X2 +0.087 on 112 (replaces the 89-line): stands while its p (and the other unknown's) is at most 0.00200
+    F7 PISA stable +0.393: stands while its p (and the other unknown's) is at most 0.00200
+
+== B + seed-2 rule (X1-11 rule)
+  unknown p of +0.087 (112) and +0.393 = 0.0: family 68; N140 68 / 58 / 45; N141 13
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00185; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00208; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00200; P:Variant: heteromers p 0.00244 th 0.00227; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00250; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00238; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00192; X1-15 hi rule p 0.00114 th 0.00179; X1-9 C1 p 0.00316 th 0.00263
+  unknown p of +0.087 (112) and +0.393 = 0.05: family 68; N140 68 / 58 / 43; N141 15
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00172; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00192; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00185; P:Variant: heteromers p 0.00244 th 0.00208; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00200; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00227; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00179; X1-15 hi rule p 0.00114 th 0.00167; X1-9 C1 p 0.00316 th 0.00238
+    X2 +0.087 on 112 (replaces the 89-line): stands while its p (and the other unknown's) is at most 0.00200
+    F7 PISA stable +0.393: stands while its p (and the other unknown's) is at most 0.00200
+
+== B + per-model X1-12b
+  unknown p of +0.087 (112) and +0.393 = 0.0: family 70; N140 70 / 60 / 47; N141 13
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-12b B2', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00185; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00208; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00200; P:Variant: heteromers p 0.00244 th 0.00227; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00250; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00238; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00192; X1-15 hi rule p 0.00114 th 0.00179; X1-9 C1 p 0.00316 th 0.00263; X1-12b P1 p 0.00096 th 0.00172
+  unknown p of +0.087 (112) and +0.393 = 0.05: family 70; N140 70 / 60 / 45; N141 15
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-12b B2', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00172; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00192; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00185; P:Variant: heteromers p 0.00244 th 0.00208; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00200; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00227; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00179; X1-15 hi rule p 0.00114 th 0.00167; X1-9 C1 p 0.00316 th 0.00238; X1-12b P1 p 0.00096 th 0.00161
+    X2 +0.087 on 112 (replaces the 89-line): stands while its p (and the other unknown's) is at most 0.00200
+    F7 PISA stable +0.393: stands while its p (and the other unknown's) is at most 0.00200
+
+== B + X2 +0.008 (if Results says chain-pair ipTM is not better)
+  unknown p of +0.087 (112) and +0.393 = 0.0: family 68; N140 68 / 57 / 45; N141 12
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'X2 chain-pair minus complex ipTM +0.008 (interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00185; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00208; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00200; P:Variant: heteromers p 0.00244 th 0.00227; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00250; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00238; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00192; X1-15 hi rule p 0.00114 th 0.00179; X1-9 C1 p 0.00316 th 0.00263
+  unknown p of +0.087 (112) and +0.393 = 0.05: family 68; N140 68 / 57 / 43; N141 14
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'X2 chain-pair minus complex ipTM +0.008 (interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00172; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00192; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00185; P:Variant: heteromers p 0.00244 th 0.00208; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00200; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00227; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00179; X1-15 hi rule p 0.00114 th 0.00167; X1-9 C1 p 0.00316 th 0.00238
+    X2 +0.087 on 112 (replaces the 89-line): stands while its p (and the other unknown's) is at most 0.00200
+    F7 PISA stable +0.393: stands while its p (and the other unknown's) is at most 0.00200
+
+== C + PISA-stable rule (X1-14 rule)
+  unknown p of +0.087 (112) and +0.393 = 0.0: family 73; N140 73 / 63 / 49; N141 14
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X1-14 rule', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00179; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00200; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00192; P:Variant: heteromers p 0.00244 th 0.00217; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00208; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00238; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00227; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00185; X1-15 hi rule p 0.00114 th 0.00172; X1-9 C1 p 0.00316 th 0.00250
+  unknown p of +0.087 (112) and +0.393 = 0.05: family 73; N140 73 / 63 / 47; N141 16
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X1-14 rule', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00167; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00185; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00179; P:Variant: heteromers p 0.00244 th 0.00200; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00192; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00208; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00172; X1-15 hi rule p 0.00114 th 0.00161; X1-9 C1 p 0.00316 th 0.00227
+    X2 +0.087 on 112 (replaces the 89-line): stands while its p (and the other unknown's) is at most 0.00192
+    F7 PISA stable +0.393: stands while its p (and the other unknown's) is at most 0.00192
+
+== C + largest crystal contact +0.161
+  unknown p of +0.087 (112) and +0.393 = 0.0: family 73; N140 73 / 62 / 49; N141 13
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'F7 largest contact +0.161 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00179; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00200; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00192; P:Variant: heteromers p 0.00244 th 0.00217; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00208; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00238; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00227; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00185; X1-15 hi rule p 0.00114 th 0.00172; X1-9 C1 p 0.00316 th 0.00250
+  unknown p of +0.087 (112) and +0.393 = 0.05: family 73; N140 73 / 62 / 47; N141 15
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'F7 largest contact +0.161 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00167; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00185; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00179; P:Variant: heteromers p 0.00244 th 0.00200; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00192; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00208; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00172; X1-15 hi rule p 0.00114 th 0.00161; X1-9 C1 p 0.00316 th 0.00227
+    X2 +0.087 on 112 (replaces the 89-line): stands while its p (and the other unknown's) is at most 0.00192
+    F7 PISA stable +0.393: stands while its p (and the other unknown's) is at most 0.00192
+
+== C + both
+  unknown p of +0.087 (112) and +0.393 = 0.0: family 74; N140 74 / 63 / 49; N141 14
+    of the 31 now fall: ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X1-14 rule', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'F7 largest contact +0.161 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00172; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00192; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00185; P:Variant: heteromers p 0.00244 th 0.00208; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00200; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00227; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00217; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00179; X1-15 hi rule p 0.00114 th 0.00167; X1-9 C1 p 0.00316 th 0.00238
+  unknown p of +0.087 (112) and +0.393 = 0.05: family 74; N140 74 / 63 / 46; N141 17
+    of the 31 now fall: ['Flags at 31%: agreement minus rank ipTM', 'Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall: ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X1-14 rule', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'F7 largest contact +0.161 (97.5% interval includes 0)']
+    p within a factor 2 of its threshold: P:Flags at 31%: agreement minus ipTM p 0.00120 th 0.00161; P:Flags at 31%: agreement minus rank ipTM p 0.00182 th 0.00179; P:ipTM+A minus ipTM+baseline p 0.00158 th 0.00172; P:Variant: heteromers p 0.00244 th 0.00192; P:Gain over ipTM, main set minus familiar control p 0.00238 th 0.00185; P:Label-free rule minus as many lowest ipTM, seed 3 p 0.00314 th 0.00208; P:Label-free rule minus as many lowest ipTM, seed 4 p 0.00264 th 0.00200; P:Label-free rule minus as many lowest ipTM, seed 5 p 0.00150 th 0.00167; X1-15 hi rule p 0.00114 th 0.00156; X1-9 C1 p 0.00316 th 0.00217
+    X2 +0.087 on 112 (replaces the 89-line): stands while its p (and the other unknown's) is at most 0.00179
+    F7 PISA stable +0.393: stands while its p (and the other unknown's) is at most 0.00179

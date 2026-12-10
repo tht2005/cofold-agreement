@@ -1,0 +1,48 @@
+{
+ "x2_delta1_pair_112": {
+  "est": 0.08749593892137741,
+  "lo": 0.05603335289514871,
+  "hi": 0.11947315174214457,
+  "matched": 1,
+  "copies": 1,
+  "p": 0.0,
+  "n_le0": 0,
+  "n_ge0": 10000,
+  "n_defined": 10000,
+  "caller": "s2_extra_checks.py:54",
+  "call": 23,
+  "col": null
+ },
+ "x2_pair_minus_iptm_112": {
+  "est": 0.00836582196231328,
+  "lo": -0.018040167088278578,
+  "hi": 0.03093598563516786,
+  "matched": 1,
+  "copies": 1,
+  "p": 0.5518,
+  "n_le0": 2759,
+  "n_ge0": 7242,
+  "n_defined": 10000,
+  "caller": "s2_extra_checks.py:54",
+  "call": 25,
+  "col": null
+ },
+ "label1_all72_R_minus_F": {
+  "est": 0.3929765886287625,
+  "lo": 0.15217391304347827,
+  "hi": 0.6118072145246057,
+  "matched": 1,
+  "copies": 1,
+  "p": 0.0014,
+  "n_le0": 7,
+  "n_ge0": 9995,
+  "n_defined": 10000,
+  "caller": "s3_label_check1.py:70",
+  "call": 0,
+  "col": null
+ },
+ "n_records": {
+  "x2": 30,
+  "label1": 2
+ }
+}

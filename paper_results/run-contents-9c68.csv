@@ -1,0 +1,10 @@
+model,chain,residues,residue_name,record_type,molecule
+Boltz-2,A,185,amino acids,ATOM,protein
+Boltz-2,B,185,amino acids,ATOM,protein
+Boltz-2,C,6,A,ATOM,RNA (six adenosines)
+Chai-1,A,185,amino acids,ATOM,protein
+Chai-1,B,185,amino acids,ATOM,protein
+Chai-1,C,6,A,ATOM,RNA (six adenosines)
+Protenix-v1,A,185,amino acids,ATOM,protein
+Protenix-v1,C,185,amino acids,ATOM,protein
+Protenix-v1,B,6,A,ATOM,RNA (six adenosines)

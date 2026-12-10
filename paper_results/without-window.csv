@@ -1,0 +1,12 @@
+quantity,value,low,high
+interfaces left without the 5 interfaces inside Boltz-2's training window,117,,
+entries left,99,,
+top-1s left,351,,
+failures among them,113,,
+gain over ipTM,+0.091,0.051,0.131
+flags of the rule that needs no labels,95,,
+failures caught by the rule,87,,
+percent caught by the rule,77,,
+failures caught by the 95 lowest-ipTM top-1s,71,,
+percent caught by them,63,,
+rule minus as many lowest-ipTM top-1s (points),+14.2,6.4,25.0

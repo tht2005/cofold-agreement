@@ -1,0 +1,130 @@
+{
+ "definition": "Defined by the user on 2026-12-05 after the first numbers of X1 were seen (log 2026-12-05, \"X1-12b\"); line (e) of\nthe X1 rule (X1-12, \"two other models against one second run\") stays as ruled and is not recomputed here.",
+ "check_max_abs_mean_single_minus_A_m": 0.0,
+ "n_top1": 1302,
+ "n_entries": 406,
+ "pooled": {
+  "auroc_assignment_1": {
+   "est": 0.8780804268610098,
+   "lo": 0.8477826117797089,
+   "hi": 0.9058247542522675
+  },
+  "auroc_assignment_2": {
+   "est": 0.8762597605413847,
+   "lo": 0.845889965249121,
+   "hi": 0.9042977970489239
+  },
+  "auroc_one_other_model_mean": {
+   "est": 0.8771700937011973,
+   "lo": 0.8470368612835552,
+   "hi": 0.9048494162169993
+  },
+  "auroc_second_seed": {
+   "est": 0.8084812597605414,
+   "lo": 0.7743620817320597,
+   "hi": 0.8414745236359465
+  },
+  "one_other_model_minus_second_seed": {
+   "est": 0.06868883394065584,
+   "lo": 0.04667886772959924,
+   "hi": 0.09170611192581306
+  },
+  "assignment_1": {
+   "B2": "C1",
+   "C1": "P1",
+   "P1": "B2"
+  },
+  "assignment_2": {
+   "C1": "B2",
+   "P1": "C1",
+   "B2": "P1"
+  }
+ },
+ "B2": {
+  "auroc_with_C1": {
+   "est": 0.8790121748754842,
+   "lo": 0.840688277823871,
+   "hi": 0.914612266821877
+  },
+  "auroc_with_P1": {
+   "est": 0.8921209186496957,
+   "lo": 0.8541061386102643,
+   "hi": 0.9259027286473492
+  },
+  "auroc_one_other_model_mean": {
+   "est": 0.88556654676259,
+   "lo": 0.8527447897839879,
+   "hi": 0.916117080544782
+  },
+  "auroc_second_seed": {
+   "est": 0.8494050913115662,
+   "lo": 0.8054012432815327,
+   "hi": 0.8892868535614519
+  },
+  "one_other_model_minus_second_seed": {
+   "est": 0.03616145545102378,
+   "lo": 0.003963313525084339,
+   "hi": 0.06981693119190531
+  }
+ },
+ "C1": {
+  "auroc_with_B2": {
+   "est": 0.8759569267662792,
+   "lo": 0.8366852077558165,
+   "hi": 0.9122427195424008
+  },
+  "auroc_with_P1": {
+   "est": 0.8971015495296071,
+   "lo": 0.8621308152755485,
+   "hi": 0.9288302571094996
+  },
+  "auroc_one_other_model_mean": {
+   "est": 0.8865292381479432,
+   "lo": 0.8537551744529864,
+   "hi": 0.9166332965233703
+  },
+  "auroc_second_seed": {
+   "est": 0.7801950747094631,
+   "lo": 0.7327036933460586,
+   "hi": 0.8241706733616817
+  },
+  "one_other_model_minus_second_seed": {
+   "est": 0.10633416343848001,
+   "lo": 0.06770617597192073,
+   "hi": 0.14714907974598612
+  }
+ },
+ "P1": {
+  "auroc_with_B2": {
+   "est": 0.8592444120505345,
+   "lo": 0.8155032428491097,
+   "hi": 0.8987315764629074
+  },
+  "auroc_with_C1": {
+   "est": 0.8622206025267249,
+   "lo": 0.8219786726551205,
+   "hi": 0.8990084124614255
+  },
+  "auroc_one_other_model_mean": {
+   "est": 0.8607325072886297,
+   "lo": 0.8234177733793495,
+   "hi": 0.8945915342087234
+  },
+  "auroc_second_seed": {
+   "est": 0.7957847424684159,
+   "lo": 0.7488099726258853,
+   "hi": 0.8421124938778267
+  },
+  "one_other_model_minus_second_seed": {
+   "est": 0.0649477648202138,
+   "lo": 0.025138067269314786,
+   "hi": 0.1046657617609465
+  }
+ },
+ "grade": {
+  "pooled": "a second model beats a second run",
+  "B2": "a second model beats a second run",
+  "C1": "a second model beats a second run",
+  "P1": "a second model beats a second run"
+ }
+}

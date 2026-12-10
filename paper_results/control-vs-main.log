@@ -1,0 +1,37 @@
+core entries with ligands: 50 of 104
+A_unmatched      all    n 122/100  median size 418/576
+    delta1     novel +0.092 [+0.052, +0.132]  familiar +0.007 [-0.035, +0.047]  novel-familiar +0.085 [+0.029, +0.142]
+    auroc_iptm novel +0.860 [+0.791, +0.921]  familiar +0.920 [+0.874, +0.956]  novel-familiar -0.059 [-0.137, +0.017]
+    auroc_A    novel +0.951 [+0.907, +0.985]  familiar +0.857 [+0.766, +0.937]  novel-familiar +0.094 [+0.003, +0.190]
+A_unmatched      hetero n  36/ 50  median size 325/552
+    delta1     novel +0.209 [+0.051, +0.297]  familiar +0.014 [-0.064, +0.086]  novel-familiar +0.195 [+0.018, +0.307]
+    auroc_iptm novel +0.626 [+0.500, +0.938]  familiar +0.920 [+0.844, +0.977]  novel-familiar -0.295 [-0.435, +0.030]
+    auroc_A    novel +0.895 [+0.798, +1.000]  familiar +0.849 [+0.689, +0.987]  novel-familiar +0.046 [-0.122, +0.261]
+A_unmatched      homo   n  86/ 50  median size 430/589
+    delta1     novel +0.079 [+0.044, +0.118]  familiar +0.005 [-0.042, +0.052]  novel-familiar +0.073 [+0.015, +0.135]
+    auroc_iptm novel +0.879 [+0.817, +0.929]  familiar +0.916 [+0.851, +0.966]  novel-familiar -0.037 [-0.116, +0.046]
+    auroc_A    novel +0.961 [+0.921, +0.989]  familiar +0.877 [+0.770, +0.965]  novel-familiar +0.084 [-0.012, +0.196]
+B_size_matched   all    n  73/ 73  median size 504/496
+    delta1     novel +0.098 [+0.047, +0.148]  familiar +0.011 [-0.034, +0.056]  novel-familiar +0.086 [+0.018, +0.153]
+    auroc_iptm novel +0.854 [+0.771, +0.930]  familiar +0.925 [+0.872, +0.965]  novel-familiar -0.071 [-0.166, +0.022]
+    auroc_A    novel +0.943 [+0.881, +0.993]  familiar +0.875 [+0.772, +0.960]  novel-familiar +0.068 [-0.039, +0.186]
+B_size_matched   hetero n  27/ 27  median size 457/459
+    delta1     novel +0.265 [+0.078, +0.378]  familiar +0.026 [+0.000, +0.060]  novel-familiar +0.239 [+0.048, +0.355]
+    auroc_iptm novel +0.595 [+0.444, +0.922]  familiar +0.968 [+0.936, +1.000]  novel-familiar -0.373 [-0.527, -0.047]
+    auroc_A    novel +0.905 [+0.802, +1.000]  familiar +0.905 [+0.809, +1.000]  novel-familiar -0.000 [-0.172, +0.156]
+B_size_matched   homo   n  46/ 46  median size 552/556
+    delta1     novel +0.080 [+0.031, +0.139]  familiar +0.002 [-0.050, +0.054]  novel-familiar +0.078 [+0.006, +0.156]
+    auroc_iptm novel +0.875 [+0.788, +0.943]  familiar +0.917 [+0.844, +0.969]  novel-familiar -0.042 [-0.145, +0.055]
+    auroc_A    novel +0.951 [+0.882, +0.999]  familiar +0.866 [+0.746, +0.965]  novel-familiar +0.085 [-0.034, +0.216]
+ligand_free_core all    n  65/100  median size 258/576
+    delta1     novel +0.051 [+0.018, +0.094]  familiar +0.007 [-0.034, +0.047]  novel-familiar +0.044 [-0.009, +0.102]
+    auroc_iptm novel +0.923 [+0.869, +0.964]  familiar +0.920 [+0.875, +0.956]  novel-familiar +0.004 [-0.061, +0.064]
+    auroc_A    novel +0.959 [+0.894, +0.995]  familiar +0.857 [+0.767, +0.937]  novel-familiar +0.102 [+0.002, +0.200]
+ligand_free_core hetero n  19/ 50  median size 240/552
+    delta1     novel +0.114 [+0.000, +0.262]  familiar +0.014 [-0.066, +0.087]  novel-familiar +0.100 [-0.031, +0.261]
+    auroc_iptm novel +0.840 [+0.612, +1.000]  familiar +0.920 [+0.844, +0.977]  novel-familiar -0.081 [-0.313, +0.087]
+    auroc_A    novel +0.951 [+0.804, +1.000]  familiar +0.849 [+0.687, +0.986]  novel-familiar +0.102 [-0.098, +0.288]
+ligand_free_core homo   n  46/ 50  median size 270/589
+    delta1     novel +0.056 [+0.018, +0.114]  familiar +0.005 [-0.042, +0.052]  novel-familiar +0.051 [-0.011, +0.124]
+    auroc_iptm novel +0.913 [+0.832, +0.969]  familiar +0.916 [+0.851, +0.966]  novel-familiar -0.004 [-0.102, +0.085]
+    auroc_A    novel +0.968 [+0.908, +0.998]  familiar +0.877 [+0.770, +0.966]  novel-familiar +0.091 [-0.015, +0.205]

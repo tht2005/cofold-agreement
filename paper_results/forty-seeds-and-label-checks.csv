@@ -1,0 +1,29 @@
+interfaces,quantity,value,low,high,unit
+"the 122 interfaces, 40 seeds",seeds per model in the prediction release,40,,,seeds
+"the 122 interfaces, 40 seeds",interfaces where all three models are wrong in more than 90% of the 40 seeds (all homomeric),26,,,interfaces
+"the 122 interfaces, 40 seeds",homomeric interfaces where all three models are correct in more than 90% of the 40 seeds,46,,,interfaces
+"the 122 interfaces, 40 seeds","interfaces where all three models are correct in more than 90% of the 40 seeds, homomeric and heteromeric",71,,,interfaces
+"the 122 interfaces, 40 seeds",interfaces on which exactly one model fails at seed 1,14,,,interfaces
+"the 122 interfaces, 40 seeds",share of seeds 2 to 40 in which that one model fails again,0.8828,0.7051,0.9808,share of seeds
+"the 122 interfaces, 40 seeds",share of seeds 2 to 40 in which the two other models fail on those interfaces,0.076,0.0221,0.1538,share of seeds
+"the 122 interfaces, 40 seeds",failed seed-1 top-1s,113,,,top-1s
+"the 122 interfaces, 40 seeds","later samples of the same model (seeds 2 to 40, five each)",195,,,samples
+"the 122 interfaces, 40 seeds",failed seed-1 top-1s with no correct sample among the 195 later samples,82,,,top-1s
+"the 122 interfaces, 40 seeds",share of failed seed-1 top-1s with no correct later sample,0.7257,0.6186,0.825,share
+"the 122 interfaces, 40 seeds",PISA-stable among the 26 interfaces where all three are almost always wrong,9,,,of 26
+"the 122 interfaces, 40 seeds",PISA-stable among the 46 homomeric interfaces where all three are almost always correct,34,,,of 46
+"the 122 interfaces, 40 seeds","PISA-stable share, almost always correct minus almost always wrong",0.393,0.152,0.612,"difference of shares, 95% interval"
+"the 122 interfaces, 40 seeds","the benchmark contact is the crystal's largest, almost always wrong",15,,,of 25
+"the 122 interfaces, 40 seeds","the benchmark contact is the crystal's largest, almost always correct",35,,,of 46
+"the 122 interfaces, 40 seeds","largest-contact share, almost always correct minus almost always wrong",0.161,-0.093,0.43,"difference of shares, 97.5% interval"
+"the 122 interfaces, 40 seeds",mean share of wrong top-1s that match another contact of the crystal (25 interfaces),0.0143,,,share
+"the 122 interfaces, 40 seeds","the same share expected by chance, from random poses",0.0116,,,share
+"the 122 interfaces, 40 seeds","match another crystal contact, observed minus chance",0.0027,-0.0133,0.0212,"difference of shares, 97.5% interval"
+"the 122 interfaces, 40 seeds",chance that an interface where all three are almost always wrong has a shallower alignment than a homomeric one where all three are almost always correct,0.515,0.364,0.681,probability
+"the 122 interfaces, 40 seeds",chance that an interface where all three are almost always wrong has lower similarity to complexes released up to Boltz-2's training cutoff than a homomeric one where all three are almost always correct,0.802,0.685,0.904,probability
+"the 122 interfaces, 40 seeds",interfaces where all three are almost always wrong that were run with further models and newer weights,20,,,interfaces
+"the 122 interfaces, 40 seeds","of those 20, correct at any seed with Protenix-v1 weights whose training window covers the entries",1,,,of 20
+"the 122 interfaces, 40 seeds","of those 20, RoseTTAFold3 top-1 correct",0,,,of 20
+"the 122 interfaces, 40 seeds","of those 20, OpenFold3 top-1 correct",0,,,of 20
+"the 122 interfaces, 40 seeds",RoseTTAFold3 top-1 correct among the interfaces run with exactly the three models' input information,0,,,of 6
+"the 122 interfaces, 40 seeds",OpenFold3 top-1 correct among the interfaces run with exactly the three models' input information,0,,,of 7

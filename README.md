@@ -3,8 +3,8 @@
 Code and per-interface results for *"Three Open Co-Folding Models Fail Together, but Mostly in Different Ways:
 Between-Model Agreement Flags Wrong Protein Interface Predictions"* (Duong Nguyen and Kien Thai), earlier titled
 *"Open Co-Folding Models Fail Together, but Rarely the Same Way: Between-Model Agreement as a Reliability Signal for
-Protein Interfaces"*. Release 1.0.0 holds the code and results as of 11 November 2026; the analyses of the 434 newer
-interfaces in the paper are not yet included.
+Protein Interfaces"*. Release 1.1.0 adds the results of December 2026: the 434 newer interfaces and the later checks
+(see "Results added in December 2026").
 
 The main analysis scores the public Thal-Kak predictions of Boltz-2, Chai-1 and Protenix-v1 on FoldBench
 (Zenodo record 21947699): 122 low-homology protein–protein interfaces in 104 entries. No model code was changed.
@@ -24,7 +24,8 @@ pip install -r requirements.txt
 bash reproduce_from_data.sh    # writes repro_out/; JOBS=n parallel steps (default: number of cores, at most 8)
 ```
 
-The script recomputes every result in the paper from the DockQ scores and prepared-structure tables in `data/`,
+The script recomputes every result of the main analysis (the state of 11 November 2026; the results added in
+December are shipped as computed, see below) from the DockQ scores and prepared-structure tables in `data/`,
 redraws both figures and the tables into `repro_out/figures/`, and compares each recomputed file with the shipped
 one. Bootstraps use fixed seeds, so it should end with `86 files identical to the shipped ones, 0 differ`, followed
 by the headline numbers next to the paper's values.
@@ -277,6 +278,39 @@ In a copy of the repository with `N_BOOT = 100_000` in `scripts/s2_endpoints.py`
 (the other scripts import it), the same recording gives, at the call sites in `recheck_100k.csv`, the counts shipped
 there. `reproduce_from_data.sh` itself recomputes the p-values and the adjustment from the shipped counts
 (`holm.csv`).
+
+## Results added in December 2026
+
+The paper also reports analyses made after the main analysis: 434 newer interfaces, ipTM of the scored chain pair on
+112 of the 122 interfaces, other thresholds for calling two top-1s agreeing, a same-information baseline on the newer
+interfaces, and Holm's adjustment over the 106 differences that the paper prints or cites. Their outputs are shipped
+as computed, with the scripts that computed them. `reproduce_from_data.sh` does not recompute them.
+
+| Folder | Content | Scripts |
+|---|---|---|
+| `data/newer_2026-12-05/` | the 434 newer interfaces (`targets_all.csv`); per-interface scores at seeds 1 and 2 and on the subsets (`ep/per_target_*.csv`, columns as in `data/endpoints/`); endpoints and the paper's lines with their intervals (`ep/endpoints_*`, `ep/lines_*.json`, `extra.json`, `extra_e2.json`); a summary (`x1_summary.md`) | `x1_lines.py`, `x1_e2.py`, `x1_collect.py` |
+| `data/newer_five_models_2026-12-05/` | the same interfaces with OpenFold3-preview2 and RoseTTAFold3 added: per-interface scores at seed 1 and the five-model lines | `x1_lines.py` (job `five`) |
+| `data/newer_pvals_2026-12-05/` | two-sided bootstrap p-values of the differences on the newer interfaces (10,000 draws; 100,000 for those close to a Holm threshold) and the Holm passes of 5 December | `x1_pvals.py`, `x1_holm.py`, `x1_holm_complete.py`, `x1_holm_m29_appendix.py` |
+| `data/pair_iptm_112_2026-12-05/` | ipTM of the scored chain pair on the main set: the 23 interfaces run later (`stageA/`) and the statistics on the 112 interfaces that have it (`x2_stats.json`, `.txt`) | `x2_stats.py` |
+| `data/thresholds_2026-12-06/` | how often two failing top-1s agree when agreement is set at DockQ 0.10, 0.23 or 0.49, on the 122 and on the newer interfaces, with the Holm pass of that step (`holm109.txt`) | `b5_shares.py`, `b5_holm109.py` |
+| `data/same_info_newer_2026-12-06/` | the same-information baseline on the newer interfaces | `b6_control.py` |
+| `data/holm_2026-12-06/` | Holm's adjustment as the paper reports it, over 106 differences (`holm106.txt`); the earlier passes (`holm104.txt`, `holm/`); the p-values computed for it (`family_new_pvalues_10000.csv`, `out/`) | `fam_pvals.py`, `fam_holm99.py`, `fam_pass2_table.py`, `b5_holm104.py`, `b6_holm106.py` |
+| `paper_results/` | the tables that the paper's numbers are read from, one quantity per row, described in `paper_results/data-dictionary.md` | |
+
+What this part of the release does and does not let you redo:
+
+- `x2_stats.py`, `b5_shares.py` and `b6_control.py` read only files that this release holds; the usage line of each
+  script gives its arguments. They were not run again for this release.
+- `x1_lines.py` builds its inputs from the predictions and DockQ scores of the 434 newer interfaces, which this
+  release does not hold. Only its outputs are shipped.
+- The checks of the main set with 40 seeds and the label checks (`paper_results/forty-seeds-and-label-checks.csv`,
+  `paper_results/label-support-joint-failure.csv`) are shipped as result tables only. Their code belongs to a
+  follow-up study and is not included.
+- Script docstrings and a few output fields cite an internal log (`docs/discussion/log.md`) that is not part of the
+  release.
+- Three columns that held run folders were removed from `data/pair_iptm_112_2026-12-05/stageA/targets.csv`, and a
+  server name from one note in `data/holm_2026-12-06/holm/holm99_final.txt` and `holm/pass2b_table.csv`. Server
+  names were also removed from the usage text of five scripts. Nothing else differs from the files as computed.
 
 ## What is in `data/`
 

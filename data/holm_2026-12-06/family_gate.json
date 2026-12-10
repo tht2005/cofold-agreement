@@ -1,0 +1,22 @@
+{
+ "n_boot": 10000,
+ "checks": 64,
+ "differ": [],
+ "pass": true,
+ "inputs_sha256": {
+  "label_support.csv": "4ffa8120416c947b16a28aecf7f9952447dda65038e180fc5b8043ed0145a996",
+  "per_target_primary.csv": "1ed2d76a4e7c011c7e8c3ff3d9b0ba636ce36ac43a715d9bb9624f1db0d5e345",
+  "per_target_s1_all_all.csv": "26c92be70cee20d31830cb0a3a45cbd99ff2cc438fc4ef80a78a5e1734cfb9a2",
+  "same_way_pairs.csv": "c9be4039da371a7183f5c5dece7b066863f7644c473887a4b727be8cc1903b13"
+ },
+ "ref_sha256": {
+  "check1.json": "4d13e7c7e7cca32ee1d1e468f00dbc8d05a657d3514a3f8ad912d63bfd8628af",
+  "direct-contrasts.json": "5a91a414da4e6045cbfd4be6c14b383e1f9f99f3894eb25f58da6cb9ba451369",
+  "label-support.json": "0ce07479c0931692321b6091848e0bdddc57762a66988f2592a05e6d34169a43",
+  "main-endpoints.json": "7b208aa59e8280124161eb50ba56c208ea3bdea88494bf10a701634bde96d602",
+  "same-wrong-answer.json": "393d3328c394d20c0f8140af64666e73171578109d58f0a144dbc29dd8afb423",
+  "x1_endpoints_s1_all_all.json": "b7d8bf322f7c2af85da040a02df18af9c5f89ed432bc94704bcaf1dd8088a53b",
+  "x1_lines_s1_all_all.json": "f68e3e34b0bd1163d3cb440561f0bdc15908711aa8a99bb8db2009bf6aad7b4f",
+  "x2_stats.json": "eb957b7222d913235c27d4b3f4d55a44a3b47092223156a02826941623f9151d"
+ }
+}

@@ -1,0 +1,13 @@
+item,date,meaning,source
+Boltz-2 training data,2023-06-01,experimental training structures are PDB entries released before this date,Boltz-2 preprint (boltz2) Section on training data
+Chai-1 training data,2021-01-12,training data date cutoff,Chai-1 technical report (chai1) Section 2.1
+Protenix-v1 training data,2021-09-30,training data cutoff of the protenix_base_default_v1.0.0 model,Protenix repository README model table (protenixv1)
+AlphaFold3 training data,2021-09-30,Protenix-v1's cutoff is stated to be aligned with AlphaFold3's,Protenix repository README (protenixv1)
+main set release window start,2024-01-01,FoldBench interfaces released on or after this date were kept,prediction release paper Methods (bae2026thalkak); code release target list
+main set earliest release,2024-01-03,earliest release date among the 122 main-set interfaces,code release target list
+main set latest release,2024-10-30,latest release date among the 122 main-set interfaces,code release target list
+template cutoff in the prediction release,2023-12-31,templates restricted to structures available on or before this date,prediction release paper Methods (bae2026thalkak)
+template database snapshot,2023-05-17,ColabFold template database snapshot that supplied the templates (pdb100_230517),code release README and homolog script
+familiar control release window start,2024-01-01,familiar control entries released on or after this date,code release familiar-selection script
+familiar control release window end,2025-05-20,familiar control entries released on or before this date (end of FoldBench's reference window),code release familiar-selection script
+familiar control training complex cutoff,2021-01-12,a familiar interface has both chains homologous to two chains of one complex released on or before this date (the earliest of the three training cutoffs),code release familiar-selection script

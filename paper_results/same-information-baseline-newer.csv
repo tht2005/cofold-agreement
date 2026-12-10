@@ -1,0 +1,10 @@
+interfaces,quantity,value,low,high,unit
+"all 434 newer interfaces, seed 1",top-1s,1302,,,count
+"all 434 newer interfaces, seed 1",failed top-1s,452,,,count
+"all 434 newer interfaces, seed 1",PDB entries,406,,,count
+"all 434 newer interfaces, seed 1",AUROC of the same-information baseline (mean of the other two models' rank-transformed ipTM),0.856655,0.822193,0.887777,AUROC
+"all 434 newer interfaces, seed 1",AUROC of ipTM combined with the same-information baseline,0.870455,0.838686,0.899831,AUROC
+"all 434 newer interfaces, seed 1",AUROC of agreement minus AUROC of the same-information baseline,0.0419053,0.0104378,0.0745424,AUROC difference
+"all 434 newer interfaces, seed 1","of 10,000 bootstrap draws of that difference, draws at or below 0",46,,,count
+"all 434 newer interfaces, seed 1",AUROC of ipTM with agreement minus AUROC of ipTM with the same-information baseline,0.034184,0.016731,0.0526279,AUROC difference
+"all 434 newer interfaces, seed 1","of 10,000 bootstrap draws of that difference, draws at or below 0",2,,,count

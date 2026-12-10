@@ -1,0 +1,6 @@
+key,est,p,draws,source
+R15,0.09106649410612477,0.0009,100000,"fam_pvals.py contrasts122, 100,000 draws"
+"job: follow-up PISA stable, R minus F, 9 of 26 against 34 of 46",0.3929765886287625,0.00166,100000,s3_label_check1_n100000.py under the recorder (s3_label_check1_n100000.py:70 call 0)
+X1-13 C1 gain,0.024015403062165652,0.00136,100000,"x1_pvals.py five, 100,000 draws"
+X1-13 P1 gain,0.032653061224489854,0.00236,100000,"x1_pvals.py five, 100,000 draws"
+R25,14.159,0.0004,100000,"boot100k s2_flags_seeds.py under the recorder (call 0, s2_flags_seeds.py:72; le0 20, ge0 99989)"

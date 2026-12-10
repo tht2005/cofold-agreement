@@ -1,0 +1,97 @@
+interfaces,quantity,value,low,high,unit
+"the 122, all pairs, agree from DockQ 0.10",pairs of two failing top-1s of two models,93,,,count
+"the 122, all pairs, agree from DockQ 0.10","of them, pairs that agree",22,,,count
+"the 122, all pairs, agree from DockQ 0.10","share that agree, two failing top-1s of two models",0.236559,0.131313,0.358974,share
+"the 122, all pairs, agree from DockQ 0.10",pairs of two failing top-1s of one model from two seeds,1103,,,count
+"the 122, all pairs, agree from DockQ 0.10","of them, pairs that agree",749,,,count
+"the 122, all pairs, agree from DockQ 0.10","share that agree, two failing top-1s of one model from two seeds",0.679057,0.599616,0.757318,share
+"the 122, all pairs, agree from DockQ 0.10","share that agree, one model's two seeds minus two models",0.442498,0.338085,0.547268,difference of shares
+"the 122, all pairs, agree from DockQ 0.23",pairs of two failing top-1s of two models,93,,,count
+"the 122, all pairs, agree from DockQ 0.23","of them, pairs that agree",15,,,count
+"the 122, all pairs, agree from DockQ 0.23","share that agree, two failing top-1s of two models",0.16129,0.0681818,0.271605,share
+"the 122, all pairs, agree from DockQ 0.23",pairs of two failing top-1s of one model from two seeds,1103,,,count
+"the 122, all pairs, agree from DockQ 0.23","of them, pairs that agree",667,,,count
+"the 122, all pairs, agree from DockQ 0.23","share that agree, two failing top-1s of one model from two seeds",0.604714,0.523036,0.686057,share
+"the 122, all pairs, agree from DockQ 0.23","share that agree, one model's two seeds minus two models",0.443424,0.339091,0.546035,difference of shares
+"the 122, all pairs, agree from DockQ 0.49",pairs of two failing top-1s of two models,93,,,count
+"the 122, all pairs, agree from DockQ 0.49","of them, pairs that agree",7,,,count
+"the 122, all pairs, agree from DockQ 0.49","share that agree, two failing top-1s of two models",0.0752688,0.0105263,0.164706,share
+"the 122, all pairs, agree from DockQ 0.49",pairs of two failing top-1s of one model from two seeds,1103,,,count
+"the 122, all pairs, agree from DockQ 0.49","of them, pairs that agree",528,,,count
+"the 122, all pairs, agree from DockQ 0.49","share that agree, two failing top-1s of one model from two seeds",0.478694,0.391181,0.566952,share
+"the 122, all pairs, agree from DockQ 0.49","share that agree, one model's two seeds minus two models",0.403426,0.299691,0.506508,difference of shares
+"the 122, same interfaces, each counted once, agree from DockQ 0.10",interfaces with pairs of both kinds,35,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.10",PDB entries of these interfaces,34,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.10",pairs of failing top-1s of two models on these interfaces,93,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.10",pairs of failing top-1s of one model from two seeds on these interfaces,967,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.10",pairs of two models left out (their interface has no pair of the other kind),0,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.10",pairs of one model left out (their interface has no pair of the other kind),136,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.10","share that agree, two failing top-1s of two models (mean over interfaces)",0.285714,0.156863,0.425926,share
+"the 122, same interfaces, each counted once, agree from DockQ 0.10","share that agree, two failing top-1s of one model from two seeds (mean over interfaces)",0.676346,0.583641,0.768477,share
+"the 122, same interfaces, each counted once, agree from DockQ 0.10","share that agree, one model's two seeds minus two models",0.390632,0.281174,0.503956,difference of shares
+"the 122, same interfaces, each counted once, agree from DockQ 0.23",interfaces with pairs of both kinds,35,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.23",PDB entries of these interfaces,34,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.23",pairs of failing top-1s of two models on these interfaces,93,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.23",pairs of failing top-1s of one model from two seeds on these interfaces,967,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.23",pairs of two models left out (their interface has no pair of the other kind),0,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.23",pairs of one model left out (their interface has no pair of the other kind),136,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.23","share that agree, two failing top-1s of two models (mean over interfaces)",0.2,0.0784314,0.342342,share
+"the 122, same interfaces, each counted once, agree from DockQ 0.23","share that agree, two failing top-1s of one model from two seeds (mean over interfaces)",0.600483,0.504868,0.697292,share
+"the 122, same interfaces, each counted once, agree from DockQ 0.23","share that agree, one model's two seeds minus two models",0.400483,0.284134,0.521457,difference of shares
+"the 122, same interfaces, each counted once, agree from DockQ 0.49",interfaces with pairs of both kinds,35,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.49",PDB entries of these interfaces,34,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.49",pairs of failing top-1s of two models on these interfaces,93,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.49",pairs of failing top-1s of one model from two seeds on these interfaces,967,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.49",pairs of two models left out (their interface has no pair of the other kind),0,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.49",pairs of one model left out (their interface has no pair of the other kind),136,,,count
+"the 122, same interfaces, each counted once, agree from DockQ 0.49","share that agree, two failing top-1s of two models (mean over interfaces)",0.104762,0.00980392,0.234234,share
+"the 122, same interfaces, each counted once, agree from DockQ 0.49","share that agree, two failing top-1s of one model from two seeds (mean over interfaces)",0.459662,0.357652,0.568905,share
+"the 122, same interfaces, each counted once, agree from DockQ 0.49","share that agree, one model's two seeds minus two models",0.3549,0.250221,0.469802,difference of shares
+"434 newer interfaces, all pairs, agree from DockQ 0.10",pairs of two failing top-1s of two models,384,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.10","of them, pairs that agree",153,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.10","share that agree, two failing top-1s of two models",0.398438,0.333314,0.466671,share
+"434 newer interfaces, all pairs, agree from DockQ 0.10",pairs of two failing top-1s of one model from two seeds,426,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.10","of them, pairs that agree",306,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.10","share that agree, two failing top-1s of one model from two seeds",0.71831,0.670615,0.766265,share
+"434 newer interfaces, all pairs, agree from DockQ 0.10","share that agree, one model's two seeds minus two models",0.319872,0.259978,0.379766,difference of shares
+"434 newer interfaces, all pairs, agree from DockQ 0.23",pairs of two failing top-1s of two models,384,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.23","of them, pairs that agree",104,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.23","share that agree, two failing top-1s of two models",0.270833,0.212595,0.334171,share
+"434 newer interfaces, all pairs, agree from DockQ 0.23",pairs of two failing top-1s of one model from two seeds,426,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.23","of them, pairs that agree",261,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.23","share that agree, two failing top-1s of one model from two seeds",0.612676,0.558962,0.667453,share
+"434 newer interfaces, all pairs, agree from DockQ 0.23","share that agree, one model's two seeds minus two models",0.341843,0.289612,0.395119,difference of shares
+"434 newer interfaces, all pairs, agree from DockQ 0.49",pairs of two failing top-1s of two models,384,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.49","of them, pairs that agree",55,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.49","share that agree, two failing top-1s of two models",0.143229,0.0963542,0.194226,share
+"434 newer interfaces, all pairs, agree from DockQ 0.49",pairs of two failing top-1s of one model from two seeds,426,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.49","of them, pairs that agree",194,,,count
+"434 newer interfaces, all pairs, agree from DockQ 0.49","share that agree, two failing top-1s of one model from two seeds",0.455399,0.401514,0.511366,share
+"434 newer interfaces, all pairs, agree from DockQ 0.49","share that agree, one model's two seeds minus two models",0.31217,0.265437,0.35951,difference of shares
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.10",interfaces with pairs of both kinds,153,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.10",PDB entries of these interfaces,146,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.10",pairs of failing top-1s of two models on these interfaces,383,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.10",pairs of failing top-1s of one model from two seeds on these interfaces,403,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.10",pairs of two models left out (their interface has no pair of the other kind),1,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.10",pairs of one model left out (their interface has no pair of the other kind),23,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.10","share that agree, two failing top-1s of two models (mean over interfaces)",0.405229,0.339827,0.471491,share
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.10","share that agree, two failing top-1s of one model from two seeds (mean over interfaces)",0.714597,0.663579,0.763271,share
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.10","share that agree, one model's two seeds minus two models",0.309368,0.243929,0.375,difference of shares
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.23",interfaces with pairs of both kinds,153,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.23",PDB entries of these interfaces,146,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.23",pairs of failing top-1s of two models on these interfaces,383,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.23",pairs of failing top-1s of one model from two seeds on these interfaces,403,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.23",pairs of two models left out (their interface has no pair of the other kind),1,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.23",pairs of one model left out (their interface has no pair of the other kind),23,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.23","share that agree, two failing top-1s of two models (mean over interfaces)",0.276688,0.217002,0.339869,share
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.23","share that agree, two failing top-1s of one model from two seeds (mean over interfaces)",0.608932,0.551948,0.665605,share
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.23","share that agree, one model's two seeds minus two models",0.332244,0.277056,0.387778,difference of shares
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.49",interfaces with pairs of both kinds,153,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.49",PDB entries of these interfaces,146,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.49",pairs of failing top-1s of two models on these interfaces,383,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.49",pairs of failing top-1s of one model from two seeds on these interfaces,403,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.49",pairs of two models left out (their interface has no pair of the other kind),1,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.49",pairs of one model left out (their interface has no pair of the other kind),23,,,count
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.49","share that agree, two failing top-1s of two models (mean over interfaces)",0.132898,0.0899123,0.181439,share
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.49","share that agree, two failing top-1s of one model from two seeds (mean over interfaces)",0.457516,0.399782,0.515556,share
+"434 newer interfaces, same interfaces, each counted once, agree from DockQ 0.49","share that agree, one model's two seeds minus two models",0.324619,0.270698,0.377551,difference of shares

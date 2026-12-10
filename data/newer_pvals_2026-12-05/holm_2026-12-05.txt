@@ -1,0 +1,196 @@
+X1 differences, p (draws):
+  X1-3 B2-C1       joint - product B2-C1, newer, seed 1                    est +0.1796 [+0.1609, +0.1964] p 0.00000 (10000)
+  X1-3 B2-P1       joint - product B2-P1, newer, seed 1                    est +0.1790 [+0.1593, +0.1961] p 0.00000 (10000)
+  X1-3 C1-P1       joint - product C1-P1, newer, seed 1                    est +0.1652 [+0.1446, +0.1837] p 0.00000 (10000)
+  X1-4 B2-C1       joint - product B2-C1, heteromeric                      est +0.1351 [+0.1006, +0.1661] p 0.00000 (10000)
+  X1-4 B2-P1       joint - product B2-P1, heteromeric                      est +0.1596 [+0.1252, +0.1899] p 0.00000 (10000)
+  X1-4 C1-P1       joint - product C1-P1, heteromeric                      est +0.1374 [+0.1024, +0.1695] p 0.00000 (10000)
+  X1-5             two seeds minus two models, joint failure (W - B)       est +0.0323 [+0.0201, +0.0449] p 0.00000 (10000)
+  X1-6             same wrong answer, within minus between                 est +0.3418 [+0.2896, +0.3951] p 0.00000 (10000)
+  X1-7 ipTM        rule minus as many lowest ipTM                          est +0.0509 [+0.0018, +0.0914] p 0.05000 (10000)
+  X1-7 r           rule minus as many lowest ranked ipTM                   est +0.0288 [-0.0114, +0.0740] p 0.16780 (10000)
+  X1-7 homo        rule minus lowest ipTM, homomeric                       est +0.0429 [+0.0000, +0.0923] p 0.05160 (10000)
+  X1-7 hetero      rule minus lowest ipTM, heteromeric                     est +0.0698 [-0.0215, +0.1447] p 0.17580 (10000)
+  X1-8             gain over ipTM, pooled                                  est +0.0699 [+0.0507, +0.0892] p 0.00000 (10000)
+  X1-9 B2          gain over ipTM, B2                                      est +0.1097 [+0.0764, +0.1453] p 0.00000 (10000)
+  X1-9 C1          gain over ipTM, C1                                      est +0.0223 [+0.0074, +0.0383] p 0.00316 (100000)
+  X1-9 P1          gain over ipTM, P1                                      est +0.0287 [+0.0056, +0.0537] p 0.01320 (10000)
+  X1-10 homo       gain over ipTM, homomeric                               est +0.0480 [+0.0285, +0.0674] p 0.00000 (10000)
+  X1-10 hetero     gain over ipTM, heteromeric                             est +0.0958 [+0.0618, +0.1291] p 0.00000 (10000)
+  X1-11 gain       gain over ipTM, seed 2                                  est +0.0632 [+0.0439, +0.0829] p 0.00000 (10000)
+  X1-11 rule       rule minus lowest ipTM, seed 2                          est +0.0611 [+0.0139, +0.0984] p 0.00920 (10000)
+  X1-11 share      same wrong answer, within minus between, seed 2         est +0.3469 [+0.2948, +0.3988] p 0.00000 (10000)
+  X1-12            two other models minus second run, pooled               est +0.0901 [+0.0666, +0.1147] p 0.00000 (10000)
+  X1-12 B2         two other models minus second run, B2                   est +0.0594 [+0.0262, +0.0937] p 0.00020 (10000)
+  X1-12 C1         two other models minus second run, C1                   est +0.1258 [+0.0865, +0.1671] p 0.00000 (10000)
+  X1-12 P1         two other models minus second run, P1                   est +0.0854 [+0.0445, +0.1266] p 0.00000 (10000)
+  X1-12b           one other model minus second run, pooled                est +0.0687 [+0.0467, +0.0917] p 0.00000 (10000)
+  X1-12b B2        one other model minus second run, B2                    est +0.0362 [+0.0040, +0.0698] p 0.02360 (10000)
+  X1-12b C1        one other model minus second run, C1                    est +0.1063 [+0.0677, +0.1471] p 0.00000 (10000)
+  X1-12b P1        one other model minus second run, P1                    est +0.0649 [+0.0256, +0.1057] p 0.00096 (100000)
+  X1-13 gain       five models: gain over ipTM                             est +0.0592 [+0.0435, +0.0750] p 0.00000 (10000)
+  X1-13 rule       five models: rule minus lowest ipTM                     est +0.0357 [+0.0043, +0.0661] p 0.02640 (10000)
+  X1-13 share      five models: within minus between share                 est +0.3018 [+0.2630, +0.3406] p 0.00000 (10000)
+  X1-14 gain       PISA-stable 330: gain over ipTM                         est +0.0823 [+0.0588, +0.1068] p 0.00000 (10000)
+  X1-14 rule       PISA-stable 330: rule minus lowest ipTM                 est +0.0861 [+0.0247, +0.1377] p 0.00542 (100000)
+  X1-14 share      PISA-stable 330: within minus between share             est +0.3421 [+0.2718, +0.4148] p 0.00000 (10000)
+  X1-14 B2-C1      PISA-stable 330: joint - product B2-C1                  est +0.1548 [+0.1309, +0.1764] p 0.00000 (10000)
+  X1-14 B2-P1      PISA-stable 330: joint - product B2-P1                  est +0.1444 [+0.1187, +0.1672] p 0.00000 (10000)
+  X1-14 C1-P1      PISA-stable 330: joint - product C1-P1                  est +0.1375 [+0.1122, +0.1609] p 0.00000 (10000)
+  X1-15 hi gain    similarity >= 0.5: gain over ipTM                       est +0.0146 [-0.0300, +0.0549] p 0.47680 (10000)
+  X1-15 lo gain    similarity < 0.5: gain over ipTM                        est +0.0781 [+0.0536, +0.1015] p 0.00000 (10000)
+  X1-15 diff       gain below minus above similarity 0.5 (line (h))        est +0.0636 [+0.0168, +0.1110] p 0.00800 (10000)
+  X1-15 hi rule    similarity >= 0.5: rule minus lowest ipTM               est +0.2128 [+0.0943, +0.3667] p 0.00114 (100000)
+  X1-15 lo rule    similarity < 0.5: rule minus lowest ipTM                est +0.0190 [-0.0274, +0.0661] p 0.48040 (10000)
+
+== recommended: 19 X1 differences, family 61
+  X1-3 B2-C1       p 0.00000 rank 21 threshold 0.00122 stands
+  X1-3 B2-P1       p 0.00000 rank 22 threshold 0.00125 stands
+  X1-3 C1-P1       p 0.00000 rank 23 threshold 0.00128 stands
+  X1-4 B2-C1       p 0.00000 rank 24 threshold 0.00132 stands
+  X1-4 B2-P1       p 0.00000 rank 25 threshold 0.00135 stands
+  X1-4 C1-P1       p 0.00000 rank 26 threshold 0.00139 stands
+  X1-6             p 0.00000 rank 27 threshold 0.00143 stands
+  X1-8             p 0.00000 rank 28 threshold 0.00147 stands
+  X1-7 ipTM        p 0.05000 rank 52 threshold 0.00500 falls
+  X1-7 r           p 0.16780 rank 56 threshold 0.00833 falls
+  X1-12b           p 0.00000 rank 29 threshold 0.00152 stands
+  X1-15 lo gain    p 0.00000 rank 30 threshold 0.00156 stands
+  X1-15 hi gain    p 0.47680 rank 59 threshold 0.01667 falls
+  X1-15 hi rule    p 0.00114 rank 39 threshold 0.00217 stands
+  X1-14 gain       p 0.00000 rank 31 threshold 0.00161 stands
+  X1-14 share      p 0.00000 rank 32 threshold 0.00167 stands
+  X1-14 B2-C1      p 0.00000 rank 33 threshold 0.00172 stands
+  X1-14 B2-P1      p 0.00000 rank 34 threshold 0.00179 stands
+  X1-14 C1-P1      p 0.00000 rank 35 threshold 0.00185 stands
+  of the 31 of the 42 that stand alone, now fall: none
+  N142 (main minus familiar, p 0.00238): rank 44, threshold 0.00278, stands
+  N140 would read: 61 / 52 called detectable / 47 stand
+
+== recommended + PISA-stable rule: 20 X1 differences, family 62
+  X1-3 B2-C1       p 0.00000 rank 21 threshold 0.00119 stands
+  X1-3 B2-P1       p 0.00000 rank 22 threshold 0.00122 stands
+  X1-3 C1-P1       p 0.00000 rank 23 threshold 0.00125 stands
+  X1-4 B2-C1       p 0.00000 rank 24 threshold 0.00128 stands
+  X1-4 B2-P1       p 0.00000 rank 25 threshold 0.00132 stands
+  X1-4 C1-P1       p 0.00000 rank 26 threshold 0.00135 stands
+  X1-6             p 0.00000 rank 27 threshold 0.00139 stands
+  X1-8             p 0.00000 rank 28 threshold 0.00143 stands
+  X1-7 ipTM        p 0.05000 rank 53 threshold 0.00500 falls
+  X1-7 r           p 0.16780 rank 57 threshold 0.00833 falls
+  X1-12b           p 0.00000 rank 29 threshold 0.00147 stands
+  X1-15 lo gain    p 0.00000 rank 30 threshold 0.00152 stands
+  X1-15 hi gain    p 0.47680 rank 60 threshold 0.01667 falls
+  X1-15 hi rule    p 0.00114 rank 39 threshold 0.00208 stands
+  X1-14 gain       p 0.00000 rank 31 threshold 0.00156 stands
+  X1-14 share      p 0.00000 rank 32 threshold 0.00161 stands
+  X1-14 B2-C1      p 0.00000 rank 33 threshold 0.00167 stands
+  X1-14 B2-P1      p 0.00000 rank 34 threshold 0.00172 stands
+  X1-14 C1-P1      p 0.00000 rank 35 threshold 0.00179 stands
+  X1-14 rule       p 0.00542 rank 48 threshold 0.00333 falls
+  of the 31 of the 42 that stand alone, now fall: ['Label-free rule minus as many lowest ipTM, seed 3']
+  N142 (main minus familiar, p 0.00238): rank 44, threshold 0.00263, stands
+  N140 would read: 62 / 53 called detectable / 46 stand
+
+== recommended + line (h) below minus above: 20 X1 differences, family 62
+  X1-3 B2-C1       p 0.00000 rank 21 threshold 0.00119 stands
+  X1-3 B2-P1       p 0.00000 rank 22 threshold 0.00122 stands
+  X1-3 C1-P1       p 0.00000 rank 23 threshold 0.00125 stands
+  X1-4 B2-C1       p 0.00000 rank 24 threshold 0.00128 stands
+  X1-4 B2-P1       p 0.00000 rank 25 threshold 0.00132 stands
+  X1-4 C1-P1       p 0.00000 rank 26 threshold 0.00135 stands
+  X1-6             p 0.00000 rank 27 threshold 0.00139 stands
+  X1-8             p 0.00000 rank 28 threshold 0.00143 stands
+  X1-7 ipTM        p 0.05000 rank 53 threshold 0.00500 falls
+  X1-7 r           p 0.16780 rank 57 threshold 0.00833 falls
+  X1-12b           p 0.00000 rank 29 threshold 0.00147 stands
+  X1-15 lo gain    p 0.00000 rank 30 threshold 0.00152 stands
+  X1-15 hi gain    p 0.47680 rank 60 threshold 0.01667 falls
+  X1-15 hi rule    p 0.00114 rank 39 threshold 0.00208 stands
+  X1-14 gain       p 0.00000 rank 31 threshold 0.00156 stands
+  X1-14 share      p 0.00000 rank 32 threshold 0.00161 stands
+  X1-14 B2-C1      p 0.00000 rank 33 threshold 0.00167 stands
+  X1-14 B2-P1      p 0.00000 rank 34 threshold 0.00172 stands
+  X1-14 C1-P1      p 0.00000 rank 35 threshold 0.00179 stands
+  X1-15 diff       p 0.00800 rank 49 threshold 0.00357 falls
+  of the 31 of the 42 that stand alone, now fall: ['Label-free rule minus as many lowest ipTM, seed 3']
+  N142 (main minus familiar, p 0.00238): rank 44, threshold 0.00263, stands
+  N140 would read: 62 / 53 called detectable / 46 stand
+
+== recommended + per-model X1-9 and X1-12b: 25 X1 differences, family 67
+  X1-3 B2-C1       p 0.00000 rank 21 threshold 0.00106 stands
+  X1-3 B2-P1       p 0.00000 rank 22 threshold 0.00109 stands
+  X1-3 C1-P1       p 0.00000 rank 23 threshold 0.00111 stands
+  X1-4 B2-C1       p 0.00000 rank 24 threshold 0.00114 stands
+  X1-4 B2-P1       p 0.00000 rank 25 threshold 0.00116 stands
+  X1-4 C1-P1       p 0.00000 rank 26 threshold 0.00119 stands
+  X1-6             p 0.00000 rank 27 threshold 0.00122 stands
+  X1-8             p 0.00000 rank 28 threshold 0.00125 stands
+  X1-7 ipTM        p 0.05000 rank 58 threshold 0.00500 falls
+  X1-7 r           p 0.16780 rank 62 threshold 0.00833 falls
+  X1-12b           p 0.00000 rank 29 threshold 0.00128 stands
+  X1-15 lo gain    p 0.00000 rank 30 threshold 0.00132 stands
+  X1-15 hi gain    p 0.47680 rank 65 threshold 0.01667 falls
+  X1-15 hi rule    p 0.00114 rank 42 threshold 0.00192 stands
+  X1-14 gain       p 0.00000 rank 31 threshold 0.00135 stands
+  X1-14 share      p 0.00000 rank 32 threshold 0.00139 stands
+  X1-14 B2-C1      p 0.00000 rank 33 threshold 0.00143 stands
+  X1-14 B2-P1      p 0.00000 rank 34 threshold 0.00147 stands
+  X1-14 C1-P1      p 0.00000 rank 35 threshold 0.00152 stands
+  X1-9 B2          p 0.00000 rank 36 threshold 0.00156 stands
+  X1-9 C1          p 0.00316 rank 51 threshold 0.00294 falls
+  X1-9 P1          p 0.01320 rank 55 threshold 0.00385 falls
+  X1-12b B2        p 0.02360 rank 56 threshold 0.00417 falls
+  X1-12b C1        p 0.00000 rank 37 threshold 0.00161 stands
+  X1-12b P1        p 0.00096 rank 41 threshold 0.00185 stands
+  of the 31 of the 42 that stand alone, now fall: ['Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+  N142 (main minus familiar, p 0.00238): rank 47, threshold 0.00238, stands
+  N140 would read: 67 / 58 called detectable / 48 stand
+
+== every X1 difference listed above: 43 X1 differences, family 85
+  X1-3 B2-C1       p 0.00000 rank 21 threshold 0.00077 stands
+  X1-3 B2-P1       p 0.00000 rank 22 threshold 0.00078 stands
+  X1-3 C1-P1       p 0.00000 rank 23 threshold 0.00079 stands
+  X1-4 B2-C1       p 0.00000 rank 24 threshold 0.00081 stands
+  X1-4 B2-P1       p 0.00000 rank 25 threshold 0.00082 stands
+  X1-4 C1-P1       p 0.00000 rank 26 threshold 0.00083 stands
+  X1-5             p 0.00000 rank 27 threshold 0.00085 stands
+  X1-6             p 0.00000 rank 28 threshold 0.00086 stands
+  X1-7 ipTM        p 0.05000 rank 73 threshold 0.00385 falls
+  X1-7 r           p 0.16780 rank 78 threshold 0.00625 falls
+  X1-7 homo        p 0.05160 rank 74 threshold 0.00417 falls
+  X1-7 hetero      p 0.17580 rank 79 threshold 0.00714 falls
+  X1-8             p 0.00000 rank 29 threshold 0.00088 stands
+  X1-9 B2          p 0.00000 rank 30 threshold 0.00089 stands
+  X1-9 C1          p 0.00316 rank 62 threshold 0.00208 falls
+  X1-9 P1          p 0.01320 rank 69 threshold 0.00294 falls
+  X1-10 homo       p 0.00000 rank 31 threshold 0.00091 stands
+  X1-10 hetero     p 0.00000 rank 32 threshold 0.00093 stands
+  X1-11 gain       p 0.00000 rank 33 threshold 0.00094 stands
+  X1-11 rule       p 0.00920 rank 66 threshold 0.00250 falls
+  X1-11 share      p 0.00000 rank 34 threshold 0.00096 stands
+  X1-12            p 0.00000 rank 35 threshold 0.00098 stands
+  X1-12 B2         p 0.00020 rank 49 threshold 0.00135 stands
+  X1-12 C1         p 0.00000 rank 36 threshold 0.00100 stands
+  X1-12 P1         p 0.00000 rank 37 threshold 0.00102 stands
+  X1-12b           p 0.00000 rank 38 threshold 0.00104 stands
+  X1-12b B2        p 0.02360 rank 70 threshold 0.00313 falls
+  X1-12b C1        p 0.00000 rank 39 threshold 0.00106 stands
+  X1-12b P1        p 0.00096 rank 52 threshold 0.00147 stands
+  X1-13 gain       p 0.00000 rank 40 threshold 0.00109 stands
+  X1-13 rule       p 0.02640 rank 72 threshold 0.00357 falls
+  X1-13 share      p 0.00000 rank 41 threshold 0.00111 stands
+  X1-14 gain       p 0.00000 rank 42 threshold 0.00114 stands
+  X1-14 rule       p 0.00542 rank 63 threshold 0.00217 falls
+  X1-14 share      p 0.00000 rank 43 threshold 0.00116 stands
+  X1-14 B2-C1      p 0.00000 rank 44 threshold 0.00119 stands
+  X1-14 B2-P1      p 0.00000 rank 45 threshold 0.00122 stands
+  X1-14 C1-P1      p 0.00000 rank 46 threshold 0.00125 stands
+  X1-15 hi gain    p 0.47680 rank 82 threshold 0.01250 falls
+  X1-15 lo gain    p 0.00000 rank 47 threshold 0.00128 stands
+  X1-15 diff       p 0.00800 rank 65 threshold 0.00238 falls
+  X1-15 hi rule    p 0.00114 rank 53 threshold 0.00152 stands
+  X1-15 lo rule    p 0.48040 rank 83 threshold 0.01667 falls
+  of the 31 of the 42 that stand alone, now fall: ['Flags at 31%: agreement minus rank ipTM', 'Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+  N142 (main minus familiar, p 0.00238): rank 58, threshold 0.00179, falls
+  N140 would read: 85 / 73 called detectable / 56 stand

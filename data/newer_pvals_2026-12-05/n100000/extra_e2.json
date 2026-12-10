@@ -1,0 +1,230 @@
+{
+ "definition": "Defined by the user on 2026-12-05 after the first numbers of X1 were seen (log 2026-12-05, \"X1-12b\"); line (e) of\nthe X1 rule (X1-12, \"two other models against one second run\") stays as ruled and is not recomputed here.",
+ "check_max_abs_mean_single_minus_A_m": 0.0,
+ "n_top1": 1302,
+ "n_entries": 406,
+ "pooled": {
+  "auroc_assignment_1": {
+   "est": 0.8780804268610098,
+   "lo": 0.8480882389873228,
+   "hi": 0.9055744925923981,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_assignment_2": {
+   "est": 0.8762597605413847,
+   "lo": 0.8461050649359977,
+   "hi": 0.903850924234137,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_one_other_model_mean": {
+   "est": 0.8771700937011973,
+   "lo": 0.8472017974776241,
+   "hi": 0.9045730254860919,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_second_seed": {
+   "est": 0.8084812597605414,
+   "lo": 0.7748784344100584,
+   "hi": 0.840047869097305,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "one_other_model_minus_second_seed": {
+   "est": 0.06868883394065584,
+   "lo": 0.04694684317199484,
+   "hi": 0.09159783352827099,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "assignment_1": {
+   "B2": "C1",
+   "C1": "P1",
+   "P1": "B2"
+  },
+  "assignment_2": {
+   "C1": "B2",
+   "P1": "C1",
+   "B2": "P1"
+  }
+ },
+ "B2": {
+  "auroc_with_C1": {
+   "est": 0.8790121748754842,
+   "lo": 0.8407012709357651,
+   "hi": 0.9144678227964265,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_with_P1": {
+   "est": 0.8921209186496957,
+   "lo": 0.854804510569321,
+   "hi": 0.9255673226888073,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_one_other_model_mean": {
+   "est": 0.88556654676259,
+   "lo": 0.8528459629867062,
+   "hi": 0.915411276521316,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_second_seed": {
+   "est": 0.8494050913115662,
+   "lo": 0.8070104100401634,
+   "hi": 0.8890801146424975,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "one_other_model_minus_second_seed": {
+   "est": 0.03616145545102378,
+   "lo": 0.0036633072133584587,
+   "hi": 0.07007280296754112,
+   "p": 0.02868,
+   "share_le0": 0.01434,
+   "share_ge0": 0.98569,
+   "n_draws": 100000,
+   "n_defined": 100000
+  }
+ },
+ "C1": {
+  "auroc_with_B2": {
+   "est": 0.8759569267662792,
+   "lo": 0.8367781176827292,
+   "hi": 0.9119770241178611,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_with_P1": {
+   "est": 0.8971015495296071,
+   "lo": 0.8620618658919698,
+   "hi": 0.9289679990773009,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_one_other_model_mean": {
+   "est": 0.8865292381479432,
+   "lo": 0.853328847063592,
+   "hi": 0.9167872900199526,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_second_seed": {
+   "est": 0.7801950747094631,
+   "lo": 0.7332952153187761,
+   "hi": 0.8239155365592769,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "one_other_model_minus_second_seed": {
+   "est": 0.10633416343848001,
+   "lo": 0.06798437570654889,
+   "hi": 0.14714144859100498,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  }
+ },
+ "P1": {
+  "auroc_with_B2": {
+   "est": 0.8592444120505345,
+   "lo": 0.817025729171913,
+   "hi": 0.8980283957544101,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_with_C1": {
+   "est": 0.8622206025267249,
+   "lo": 0.8221420560117089,
+   "hi": 0.899190853287174,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_one_other_model_mean": {
+   "est": 0.8607325072886297,
+   "lo": 0.8238288016317209,
+   "hi": 0.8945322876357358,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "auroc_second_seed": {
+   "est": 0.7957847424684159,
+   "lo": 0.7483729670297159,
+   "hi": 0.8405261710520421,
+   "p": 0.0,
+   "share_le0": 0.0,
+   "share_ge0": 1.0,
+   "n_draws": 100000,
+   "n_defined": 100000
+  },
+  "one_other_model_minus_second_seed": {
+   "est": 0.0649477648202138,
+   "lo": 0.02563095172993985,
+   "hi": 0.10569835511672111,
+   "p": 0.00096,
+   "share_le0": 0.00048,
+   "share_ge0": 0.99952,
+   "n_draws": 100000,
+   "n_defined": 100000
+  }
+ },
+ "grade": {
+  "pooled": "a second model beats a second run",
+  "B2": "a second model beats a second run",
+  "C1": "a second model beats a second run",
+  "P1": "a second model beats a second run"
+ }
+}

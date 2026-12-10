@@ -1,0 +1,13 @@
+{
+ "similarity_gain_below_minus_above": {
+  "est": 0.06355758117359644,
+  "lo": 0.016806034716852963,
+  "hi": 0.11102921649612298,
+  "entries": 378,
+  "p": 0.008,
+  "share_le0": 0.004,
+  "share_ge0": 0.996,
+  "n_draws": 10000,
+  "n_defined": 10000
+ }
+}

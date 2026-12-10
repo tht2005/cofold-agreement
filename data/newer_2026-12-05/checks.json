@@ -1,0 +1,30 @@
+{
+ "interfaces": 434,
+ "entries": 406,
+ "cells_without_5_samples": 0,
+ "missing_native_dockq": 0,
+ "ranking_composite_differs_gt_0.002": {
+  "B2": 0,
+  "C1": 10,
+  "P1": 0,
+  "O3": 3006,
+  "R3": 194
+ },
+ "rows_per_model": {
+  "B2": 4340,
+  "C1": 4340,
+  "P1": 4340,
+  "O3": 4340,
+  "R3": 4340
+ },
+ "needed_top1_pairs": 21700,
+ "missing_top1_pairs": 0,
+ "missing_examples": [],
+ "A5_rows_with_error_scored_0": 30,
+ "set_sizes": {
+  "all": 434,
+  "stable": 330,
+  "simhi": 145,
+  "simlo": 259
+ }
+}

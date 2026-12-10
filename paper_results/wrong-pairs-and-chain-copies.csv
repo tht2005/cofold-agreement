@@ -1,0 +1,22 @@
+quantity,value
+between-model pairs of wrong samples over seeds 1 to 5 (each sample judged by its own correctness),60886
+of them agreeing (symmetric DockQ at least 0.23),8324
+share agreeing (percent),13.7
+within the 93 seed-1 joint failures: pairs of the two models' wrong samples over seeds 1 to 5,56311
+of them agreeing,7623
+share agreeing within the seed-1 joint failures (percent),13.5
+mean over the 93 seed-1 joint failures of the share agreeing (percent),13.9
+seed-1 pairwise joint failures,93
+of them with agreeing top-1s (predicted interfaces),15
+of them agreeing when any chain copy of the other model's whole top-1 assembly may match,16
+share agreeing when any chain copy may match (percent),17.2
+seed-1 joint failures in runs with more than one candidate chain pair,10
+joint failures over seeds 1 to 5,473
+of them with agreeing top-1s,77
+of them agreeing when any chain copy may match,83
+over the 473 joint failures: mean share of agreeing pairs among that seed's wrong samples (percent),14.1
+top-1 agreement rate over the 473 joint failures (percent),16.3
+top-1 rate minus wrong-sample-pair rate (percentage points; interval -1.0 to 6.0),2.2
+seed-1 top-1s: AUROC of agreement averaged over all 5 x 5 sample pairs of two models (no confidence score picks the samples),0.959
+seed-1 top-1s: AUROC of top-1 agreement,0.951
+seed-1 top-1s: AUROC of ipTM,0.860

@@ -1,0 +1,48 @@
+interfaces,quantity,value,low,high,unit
+112 interfaces with ipTM of the scored chain pair,interfaces,112,,,count
+112 interfaces with ipTM of the scored chain pair,PDB entries,95,,,count
+112 interfaces with ipTM of the scored chain pair,top-1s,336,,,count
+112 interfaces with ipTM of the scored chain pair,failed top-1s,108,,,count
+112 interfaces with ipTM of the scored chain pair,AUROC of complex ipTM,0.8502680311890838,0.7828084296204314,0.9152459727644432,AUROC
+112 interfaces with ipTM of the scored chain pair,AUROC of ipTM of the scored chain pair,0.8586338531513971,0.7978715361260023,0.9156562828258803,AUROC
+112 interfaces with ipTM of the scored chain pair,AUROC of agreement,0.9539879792072774,0.9146077242527246,0.9829973648949548,AUROC
+112 interfaces with ipTM of the scored chain pair,AUROC of ipTM of the scored chain pair with agreement,0.9461297920727745,0.9060176619931127,0.9773484783181832,AUROC
+112 interfaces with ipTM of the scored chain pair,adding agreement to ipTM of the scored chain pair,0.08749593892137741,0.05603335289514871,0.11947315174214457,AUROC difference
+112 interfaces with ipTM of the scored chain pair,ipTM of the scored chain pair minus complex ipTM,0.00836582196231328,-0.018040167088278578,0.03093598563516786,AUROC difference
+89 interfaces from the first reruns,interfaces,89,,,count
+89 interfaces from the first reruns,PDB entries,75,,,count
+89 interfaces from the first reruns,top-1s,267,,,count
+89 interfaces from the first reruns,failed top-1s,84,,,count
+89 interfaces from the first reruns,AUROC of complex ipTM,0.8347970335675253,0.7521878726857395,0.9145580241121416,AUROC
+89 interfaces from the first reruns,AUROC of ipTM of the scored chain pair,0.8524590163934426,0.7780815517954335,0.9203047719755287,AUROC
+89 interfaces from the first reruns,AUROC of agreement,0.9455503512880562,0.8980725343686417,0.9798947459128113,AUROC
+89 interfaces from the first reruns,AUROC of ipTM of the scored chain pair with agreement,0.9398907103825137,0.8893325728044026,0.9784753146967755,AUROC
+89 interfaces from the first reruns,adding agreement to ipTM of the scored chain pair,0.08743169398907114,0.05098351977791434,0.1243505859374999,AUROC difference
+89 interfaces from the first reruns,ipTM of the scored chain pair minus complex ipTM,0.017661982825917244,-0.010876873897707223,0.04204196453321641,AUROC difference
+23 interfaces from runs on other cards,interfaces,23,,,count
+23 interfaces from runs on other cards,PDB entries,20,,,count
+23 interfaces from runs on other cards,top-1s,69,,,count
+23 interfaces from runs on other cards,failed top-1s,24,,,count
+23 interfaces from runs on other cards,AUROC of complex ipTM,0.9083333333333333,0.8103587962962963,0.9699882953181272,AUROC
+23 interfaces from runs on other cards,AUROC of ipTM of the scored chain pair,0.8851851851851852,0.7788461538461539,0.9629669334858013,AUROC
+23 interfaces from runs on other cards,AUROC of agreement,0.9935185185185185,0.9705224171539961,1.0,AUROC
+23 interfaces from runs on other cards,AUROC of ipTM of the scored chain pair with agreement,0.9699074074074074,0.9156345442422679,0.9973544973544973,AUROC
+23 interfaces from runs on other cards,adding agreement to ipTM of the scored chain pair,0.08472222222222225,0.031363517579981,0.15210075216932922,AUROC difference
+23 interfaces from runs on other cards,ipTM of the scored chain pair minus complex ipTM,-0.02314814814814814,-0.08099498982743775,0.024916053561553905,AUROC difference
+23 interfaces from runs on other cards,"fraction correct in our runs, Boltz-2",0.6956521739130435,,,share
+23 interfaces from runs on other cards,"fraction correct in the release, Boltz-2",0.6956521739130435,,,share
+23 interfaces from runs on other cards,"correct-or-wrong labels that differ from the release, Boltz-2",0,,,count
+23 interfaces from runs on other cards,"correct-or-wrong labels equal to the release, Boltz-2",23,,,count of 23
+23 interfaces from runs on other cards,"fraction correct in our runs, Chai-1",0.6086956521739131,,,share
+23 interfaces from runs on other cards,"fraction correct in the release, Chai-1",0.6086956521739131,,,share
+23 interfaces from runs on other cards,"correct-or-wrong labels that differ from the release, Chai-1",0,,,count
+23 interfaces from runs on other cards,"correct-or-wrong labels equal to the release, Chai-1",23,,,count of 23
+23 interfaces from runs on other cards,"fraction correct in our runs, Protenix-v1",0.6521739130434783,,,share
+23 interfaces from runs on other cards,"fraction correct in the release, Protenix-v1",0.6521739130434783,,,share
+23 interfaces from runs on other cards,"correct-or-wrong labels that differ from the release, Protenix-v1",0,,,count
+23 interfaces from runs on other cards,"correct-or-wrong labels equal to the release, Protenix-v1",23,,,count of 23
+10 interfaces without ipTM of the scored chain pair,interfaces,10,,,count
+10 interfaces without ipTM of the scored chain pair,PDB entries,9,,,count
+10 interfaces without ipTM of the scored chain pair,"entries too large for one card (8R7I with 1904 tokens, 8JD7 with 1058, 8QVC with 944)",3,,,entries
+10 interfaces without ipTM of the scored chain pair,"entries with an RNA chain (8Q9N, 9C68)",2,,,entries
+10 interfaces without ipTM of the scored chain pair,"entries whose ligands the release gives only as SMILES strings (8RKH, 8TCS, 8U48, 9ASX)",4,,,entries

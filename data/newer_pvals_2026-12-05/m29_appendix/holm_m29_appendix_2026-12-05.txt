@@ -1,0 +1,52 @@
+Added X1 members, p and lower end:
+  X1-10 homo         p 0.00000 lo +0.0285
+  X1-10 hetero       p 0.00000 lo +0.0618
+  X1-13 pooled gain  p 0.00000 lo +0.0435
+  X1-13 share        p 0.00000 lo +0.2630
+  X1-13 B2           p 0.00000 lo +0.0778
+  X1-13 C1           p 0.00160 lo +0.0091
+  X1-13 P1           p 0.00140 lo +0.0107
+  X1-13 O3           p 0.00460 lo +0.0069
+  X1-13 R3           p 0.00000 lo +0.0180
+  X1-14 rule         p 0.00542 lo +0.0247
+  X1-12b B2          p 0.02360 lo +0.0040
+  X1-12b C1          p 0.00000 lo +0.0677
+  X1-12b P1          p 0.00096 lo +0.0256
+
+== 1. the 42 + the six 4 Dec appendix differences outside them (family 48)
+  [six appendix p = 0.0] family 48; N140 48 / 41 / 37; N141 4
+    of the 31 now fall (0): none
+    new differences that fall (0): []
+  [six appendix p = 0.049] family 48; N140 48 / 41 / 29; N141 12
+    of the 31 now fall (2): ['Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall (6): ['App: gain over consensus, DockQ 0.49 +0.036', 'App: gain over consensus, homomers +0.030', 'App: agreement minus consensus, Boltz-2 +0.075', 'App: agreement minus consensus, Chai-1 +0.080', 'App: agreement minus consensus, Protenix-v1 +0.100', 'App: agreement minus consensus, pooled +0.086']
+
+== 2. list C under the interim rule: C + X1-10 (2)
+  [no appendix six; +0.087 and +0.393 p = 0.0] family 74; N140 74 / 64 / 51; N141 13
+    of the 31 now fall (4): ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall (8): ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+  [no appendix six; +0.087 and +0.393 p = 0.049] family 74; N140 74 / 64 / 49; N141 15
+    of the 31 now fall (4): ['Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall (10): ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)']
+
+== 3a. list C under the proposed sentence, without the six 4 Dec appendix differences
+  [no appendix six; +0.087 and +0.393 p = 0.0] family 86; N140 86 / 75 / 58; N141 17
+    of the 31 now fall (5): ['Flags at 31%: agreement minus rank ipTM', 'Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall (12): ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X1-14 rule', 'X1-12b B2', 'X1-13 O3', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'F7 largest contact +0.161 (97.5% interval includes 0)']
+  [no appendix six; +0.087 and +0.393 p = 0.049] family 86; N140 86 / 75 / 54; N141 21
+    of the 31 now fall (6): ['Flags at 31%: agreement minus rank ipTM', 'ipTM+A minus ipTM+baseline', 'Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall (15): ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X1-14 rule', 'X1-12b B2', 'X1-13 C1', 'X1-13 O3', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'F7 largest contact +0.161 (97.5% interval includes 0)']
+
+== 3b. list C under the proposed sentence, with the six 4 Dec appendix differences
+  [six appendix p = 0.0; +0.087 and +0.393 p = 0.0] family 92; N140 92 / 81 / 64; N141 17
+    of the 31 now fall (5): ['Flags at 31%: agreement minus rank ipTM', 'Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall (12): ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X1-14 rule', 'X1-12b B2', 'X1-13 O3', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'F7 largest contact +0.161 (97.5% interval includes 0)']
+  [six appendix p = 0.049; +0.087 and +0.393 p = 0.0] family 92; N140 92 / 81 / 54; N141 27
+    of the 31 now fall (7): ['Flags at 31%: agreement minus rank ipTM', 'ipTM+A minus ipTM+baseline', 'Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4', 'Label-free rule minus as many lowest ipTM, seed 5']
+    new differences that fall (20): ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X1-14 rule', 'X1-12b B2', 'X1-13 C1', 'X1-13 P1', 'X1-13 O3', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'F7 largest contact +0.161 (97.5% interval includes 0)', 'App: gain over consensus, DockQ 0.49 +0.036', 'App: gain over consensus, homomers +0.030', 'App: agreement minus consensus, Boltz-2 +0.075', 'App: agreement minus consensus, Chai-1 +0.080', 'App: agreement minus consensus, Protenix-v1 +0.100', 'App: agreement minus consensus, pooled +0.086']
+  [six appendix p = 0.0; +0.087 and +0.393 p = 0.049] family 92; N140 92 / 81 / 60; N141 21
+    of the 31 now fall (6): ['Flags at 31%: agreement minus rank ipTM', 'ipTM+A minus ipTM+baseline', 'Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4']
+    new differences that fall (15): ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X1-14 rule', 'X1-12b B2', 'X1-13 C1', 'X1-13 O3', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'F7 largest contact +0.161 (97.5% interval includes 0)']
+  [six appendix p = 0.049; +0.087 and +0.393 p = 0.049] family 92; N140 92 / 81 / 52; N141 29
+    of the 31 now fall (7): ['Flags at 31%: agreement minus rank ipTM', 'ipTM+A minus ipTM+baseline', 'Variant: heteromers', 'Gain over ipTM, main set minus familiar control', 'Label-free rule minus as many lowest ipTM, seed 3', 'Label-free rule minus as many lowest ipTM, seed 4', 'Label-free rule minus as many lowest ipTM, seed 5']
+    new differences that fall (22): ['X1-7 ipTM', 'X1-7 r', 'X1-15 hi gain', 'X1-9 C1', 'X1-9 P1', 'X1-15 diff', 'X1-11 rule', 'X1-14 rule', 'X1-12b B2', 'X1-13 C1', 'X1-13 P1', 'X1-13 O3', 'X2 +0.087 on 112 (replaces the 89-line)', 'F7 PISA stable +0.393', 'F7 crystal contact +0.0027 (97.5% interval includes 0)', 'F7 largest contact +0.161 (97.5% interval includes 0)', 'App: gain over consensus, DockQ 0.49 +0.036', 'App: gain over consensus, homomers +0.030', 'App: agreement minus consensus, Boltz-2 +0.075', 'App: agreement minus consensus, Chai-1 +0.080', 'App: agreement minus consensus, Protenix-v1 +0.100', 'App: agreement minus consensus, pooled +0.086']

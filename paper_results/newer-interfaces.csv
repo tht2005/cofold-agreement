@@ -1,0 +1,554 @@
+interfaces,quantity,value,low,high,unit
+"all 434 newer interfaces, seed 1",interfaces,434,,,count
+"all 434 newer interfaces, seed 1",PDB entries,406,,,count
+"all 434 newer interfaces, seed 1","fraction correct, Boltz-2",0.6405529953917051,0.5944055944055944,0.6875,share
+"all 434 newer interfaces, seed 1","failure rate, Boltz-2",0.35944700460829493,,,share
+"all 434 newer interfaces, seed 1","fraction correct, Chai-1",0.6405529953917051,0.5933775599649375,0.6872146118721462,share
+"all 434 newer interfaces, seed 1","failure rate, Chai-1",0.35944700460829493,,,share
+"all 434 newer interfaces, seed 1","fraction correct, Protenix-v1",0.6774193548387096,0.6314524242227559,0.7223476297968398,share
+"all 434 newer interfaces, seed 1","failure rate, Protenix-v1",0.32258064516129037,,,share
+"all 434 newer interfaces, seed 1","both fail, Boltz-2 and Chai-1",0.3087557603686636,0.26436781609195403,0.35454545454545455,share of interfaces
+"all 434 newer interfaces, seed 1","both fail if errors were independent, Boltz-2 and Chai-1",0.1292021491218756,0.09893821177609505,0.16254393276561402,share of interfaces
+"all 434 newer interfaces, seed 1","both fail over the independent rate, Boltz-2 and Chai-1",2.389710716633793,,,ratio
+"all 434 newer interfaces, seed 1","both fail minus the independent rate, Boltz-2 and Chai-1",17.9553611246788,16.09301954617749,19.64271302672902,percentage points
+"all 434 newer interfaces, seed 1","interfaces where both fail, Boltz-2 and Chai-1",134,,,count
+"all 434 newer interfaces, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Chai-1",37,,,count
+"all 434 newer interfaces, seed 1","both fail, Boltz-2 and Protenix-v1",0.29493087557603687,0.2517321016166282,0.33867276887871856,share of interfaces
+"all 434 newer interfaces, seed 1","both fail if errors were independent, Boltz-2 and Protenix-v1",0.11595064664783707,0.08810627002639072,0.14796429565895708,share of interfaces
+"all 434 newer interfaces, seed 1","both fail over the independent rate, Boltz-2 and Protenix-v1",2.543589743589744,,,ratio
+"all 434 newer interfaces, seed 1","both fail minus the independent rate, Boltz-2 and Protenix-v1",17.89802289281998,15.929791084400152,19.607998116903378,percentage points
+"all 434 newer interfaces, seed 1","interfaces where both fail, Boltz-2 and Protenix-v1",128,,,count
+"all 434 newer interfaces, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Protenix-v1",34,,,count
+"all 434 newer interfaces, seed 1","both fail, Chai-1 and Protenix-v1",0.28110599078341014,0.23853211009174313,0.3256880733944954,share of interfaces
+"all 434 newer interfaces, seed 1","both fail if errors were independent, Chai-1 and Protenix-v1",0.11595064664783707,0.0888237701605808,0.14672390971232233,share of interfaces
+"all 434 newer interfaces, seed 1","both fail over the independent rate, Chai-1 and Protenix-v1",2.4243589743589746,,,ratio
+"all 434 newer interfaces, seed 1","both fail minus the independent rate, Chai-1 and Protenix-v1",16.515534413557308,14.45537520429949,18.36549906448094,percentage points
+"all 434 newer interfaces, seed 1","interfaces where both fail, Chai-1 and Protenix-v1",122,,,count
+"all 434 newer interfaces, seed 1","of them, the two wrong top-1s agree, Chai-1 and Protenix-v1",33,,,count
+"all 434 newer interfaces, seed 1","share of one model's failures that another given model also fails, lowest of the six",0.782051282051282,,,share
+"all 434 newer interfaces, seed 1","share of one model's failures that another given model also fails, highest of the six",0.9142857142857143,,,share
+"all 434 newer interfaces, seed 1",interfaces where all three models fail,115,,,count
+"all 434 newer interfaces, seed 1",two seeds of one model both fail (mean over models),0.32718894009216587,0.2849584278155706,0.36918469592954717,share of interfaces
+"all 434 newer interfaces, seed 1",two models both fail (mean over pairs),0.29493087557603687,0.25327174749807546,0.33725536550317525,share of interfaces
+"all 434 newer interfaces, seed 1","two seeds of one model minus two models, both fail",3.2258064516129004,2.0061728395061706,4.485692188708434,percentage points
+"all 434 newer interfaces, seed 1","two models over two seeds of one model, both fail",0.9014084507042255,0.861460230016114,0.9389140271493212,ratio
+"all 434 newer interfaces, seed 1","two models both fail: the two wrong top-1s agree, cases",104,,,count
+"all 434 newer interfaces, seed 1","two models both fail: the two wrong top-1s agree, of",384,,,count
+"all 434 newer interfaces, seed 1","two models both fail: the two wrong top-1s agree, share",0.2708333333333333,0.21259507929780733,0.33417117475130753,share
+"all 434 newer interfaces, seed 1","two seeds of one model both fail: the two wrong top-1s agree, cases",261,,,count
+"all 434 newer interfaces, seed 1","two seeds of one model both fail: the two wrong top-1s agree, of",426,,,count
+"all 434 newer interfaces, seed 1","two seeds of one model both fail: the two wrong top-1s agree, share",0.6126760563380281,0.5589620066738074,0.6674529702415632,share
+"all 434 newer interfaces, seed 1","wrong top-1s agree, one model's two seeds minus two models",34.18427230046948,28.961172717126903,39.51189454606069,percentage points
+"all 434 newer interfaces, seed 1",top-1s,1302,,,count
+"all 434 newer interfaces, seed 1",failed top-1s,452,,,count
+"all 434 newer interfaces, seed 1",top-1s that agree with no other model's top-1 (flagged by the rule),346,,,count
+"all 434 newer interfaces, seed 1",failures among the flagged top-1s,290,,,count
+"all 434 newer interfaces, seed 1",correct top-1s among the flagged,56,,,count
+"all 434 newer interfaces, seed 1",share of failures the rule catches,0.6415929203539823,,,share of failures
+"all 434 newer interfaces, seed 1",share of the flagged top-1s that are wrong,0.838150289017341,,,share
+"all 434 newer interfaces, seed 1",failures that agree with another model's top-1 (not flagged),162,,,count
+"all 434 newer interfaces, seed 1",share of failures that agree with another model's top-1,0.3584070796460177,,,share of failures
+"all 434 newer interfaces, seed 1",failures among as many top-1s with the lowest ipTM,267,,,count
+"all 434 newer interfaces, seed 1",share of failures caught by as many top-1s with the lowest ipTM,0.5907079646017699,,,share of failures
+"all 434 newer interfaces, seed 1",the rule minus as many top-1s with the lowest ipTM,5.088495575221241,0.18292682926830212,9.144093054060766,percentage points
+"all 434 newer interfaces, seed 1",failures among as many top-1s with the lowest ipTM ranked within each model,277,,,count
+"all 434 newer interfaces, seed 1",share of failures caught by as many top-1s with the lowest ipTM ranked within each model,0.6128318584070797,,,share of failures
+"all 434 newer interfaces, seed 1",the rule minus as many top-1s with the lowest ipTM ranked within each model,2.8761061946902644,-1.1415525114155227,7.399310745723298,percentage points
+"all 434 newer interfaces, seed 1",pooled AUROC of agreement,0.8985606454971369,0.8678059133912548,0.9258640285876255,AUROC
+"all 434 newer interfaces, seed 1",pooled AUROC of ipTM,0.8347553357626236,0.8039917852233478,0.8646883776834041,AUROC
+"all 434 newer interfaces, seed 1",pooled AUROC of ipTM with agreement,0.9046395106715253,0.8776046796263971,0.928505540779176,AUROC
+"all 434 newer interfaces, seed 1","adding agreement to ipTM, pooled",0.06988417490890164,0.05068928340019824,0.08916668011406464,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement, Boltz-2",0.9088037262497695,,,AUROC
+"all 434 newer interfaces, seed 1","AUROC of ipTM, Boltz-2",0.7945835639180963,,,AUROC
+"all 434 newer interfaces, seed 1","adding agreement to ipTM, Boltz-2",0.10968917173953152,0.07644843544776973,0.1453426763751667,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement, Chai-1",0.9059675336653754,,,AUROC
+"all 434 newer interfaces, seed 1","AUROC of ipTM, Chai-1",0.9136229477956097,,,AUROC
+"all 434 newer interfaces, seed 1","adding agreement to ipTM, Chai-1",0.022332134292565864,0.007181085009975457,0.03828080620229739,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement, Protenix-v1",0.8811953352769679,,,AUROC
+"all 434 newer interfaces, seed 1","AUROC of ipTM, Protenix-v1",0.8740281827016521,,,AUROC
+"all 434 newer interfaces, seed 1","adding agreement to ipTM, Protenix-v1",0.028668610301263442,0.0055970357722606445,0.053674266307317475,AUROC difference
+"all 434 newer interfaces, seed 2",interfaces,434,,,count
+"all 434 newer interfaces, seed 2",PDB entries,406,,,count
+"all 434 newer interfaces, seed 2","fraction correct, Boltz-2",0.663594470046083,0.6178489702517163,0.7096774193548387,share
+"all 434 newer interfaces, seed 2","failure rate, Boltz-2",0.33640552995391704,,,share
+"all 434 newer interfaces, seed 2","fraction correct, Chai-1",0.6359447004608295,0.5885057471264368,0.682983682983683,share
+"all 434 newer interfaces, seed 2","failure rate, Chai-1",0.3640552995391705,,,share
+"all 434 newer interfaces, seed 2","fraction correct, Protenix-v1",0.6820276497695853,0.6363584356147285,0.7268521131176323,share
+"all 434 newer interfaces, seed 2","failure rate, Protenix-v1",0.3179723502304147,,,share
+"all 434 newer interfaces, seed 2","both fail, Boltz-2 and Chai-1",0.30184331797235026,0.25791677657610135,0.3477272727272727,share of interfaces
+"all 434 newer interfaces, seed 2","both fail if errors were independent, Boltz-2 and Chai-1",0.12247021597400666,0.09357278459855922,0.1550440816138956,share of interfaces
+"all 434 newer interfaces, seed 2","both fail over the independent rate, Boltz-2 and Chai-1",2.4646263221779092,,,ratio
+"all 434 newer interfaces, seed 2","both fail minus the independent rate, Boltz-2 and Chai-1",17.93731019983436,16.06530770186346,19.634319828842262,percentage points
+"all 434 newer interfaces, seed 2","interfaces where both fail, Boltz-2 and Chai-1",131,,,count
+"all 434 newer interfaces, seed 2","of them, the two wrong top-1s agree, Boltz-2 and Chai-1",33,,,count
+"all 434 newer interfaces, seed 2","both fail, Boltz-2 and Protenix-v1",0.2672811059907834,0.22535049376720093,0.30995475113122173,share of interfaces
+"all 434 newer interfaces, seed 2","both fail if errors were independent, Boltz-2 and Protenix-v1",0.1069676569899552,0.0808389836134809,0.13716596664231798,share of interfaces
+"all 434 newer interfaces, seed 2","both fail over the independent rate, Boltz-2 and Protenix-v1",2.4987095493349214,,,ratio
+"all 434 newer interfaces, seed 2","both fail minus the independent rate, Boltz-2 and Protenix-v1",16.03134490008282,13.953166021647185,17.950584561344623,percentage points
+"all 434 newer interfaces, seed 2","interfaces where both fail, Boltz-2 and Protenix-v1",116,,,count
+"all 434 newer interfaces, seed 2","of them, the two wrong top-1s agree, Boltz-2 and Protenix-v1",33,,,count
+"all 434 newer interfaces, seed 2","both fail, Chai-1 and Protenix-v1",0.271889400921659,0.2292134831460674,0.31616224606502913,share of interfaces
+"all 434 newer interfaces, seed 2","both fail if errors were independent, Chai-1 and Protenix-v1",0.11575951920830767,0.08899248599071215,0.14604746660580434,share of interfaces
+"all 434 newer interfaces, seed 2","both fail over the independent rate, Chai-1 and Protenix-v1",2.3487433498440655,,,ratio
+"all 434 newer interfaces, seed 2","both fail minus the independent rate, Chai-1 and Protenix-v1",15.612988171335129,13.535338727699276,17.504284146518025,percentage points
+"all 434 newer interfaces, seed 2","interfaces where both fail, Chai-1 and Protenix-v1",118,,,count
+"all 434 newer interfaces, seed 2","of them, the two wrong top-1s agree, Chai-1 and Protenix-v1",31,,,count
+"all 434 newer interfaces, seed 2","share of one model's failures that another given model also fails, lowest of the six",0.7468354430379747,,,share
+"all 434 newer interfaces, seed 2","share of one model's failures that another given model also fails, highest of the six",0.8972602739726028,,,share
+"all 434 newer interfaces, seed 2",interfaces where all three models fail,107,,,count
+"all 434 newer interfaces, seed 2",two seeds of one model both fail (mean over models),0.32718894009216587,0.2849584278155706,0.36918469592954717,share of interfaces
+"all 434 newer interfaces, seed 2",two models both fail (mean over pairs),0.28033794162826425,0.2396026955383092,0.32167832167832167,share of interfaces
+"all 434 newer interfaces, seed 2","two seeds of one model minus two models, both fail",4.685099846390162,3.560453468332613,5.891472868217051,percentage points
+"all 434 newer interfaces, seed 2","two models over two seeds of one model, both fail",0.8568075117370895,0.8179231829406022,0.8914558252665717,ratio
+"all 434 newer interfaces, seed 2","two models both fail: the two wrong top-1s agree, cases",97,,,count
+"all 434 newer interfaces, seed 2","two models both fail: the two wrong top-1s agree, of",365,,,count
+"all 434 newer interfaces, seed 2","two models both fail: the two wrong top-1s agree, share",0.26575342465753427,0.20343821984381147,0.33060109289617484,share
+"all 434 newer interfaces, seed 2","two seeds of one model both fail: the two wrong top-1s agree, cases",261,,,count
+"all 434 newer interfaces, seed 2","two seeds of one model both fail: the two wrong top-1s agree, of",426,,,count
+"all 434 newer interfaces, seed 2","two seeds of one model both fail: the two wrong top-1s agree, share",0.6126760563380281,0.5591634473615033,0.6674366238788335,share
+"all 434 newer interfaces, seed 2","wrong top-1s agree, one model's two seeds minus two models",34.69226316804939,29.47555177016271,39.87792659068858,percentage points
+"all 434 newer interfaces, seed 2",top-1s,1302,,,count
+"all 434 newer interfaces, seed 2",failed top-1s,442,,,count
+"all 434 newer interfaces, seed 2",top-1s that agree with no other model's top-1 (flagged by the rule),359,,,count
+"all 434 newer interfaces, seed 2",failures among the flagged top-1s,296,,,count
+"all 434 newer interfaces, seed 2",correct top-1s among the flagged,63,,,count
+"all 434 newer interfaces, seed 2",share of failures the rule catches,0.669683257918552,,,share of failures
+"all 434 newer interfaces, seed 2",share of the flagged top-1s that are wrong,0.8245125348189415,,,share
+"all 434 newer interfaces, seed 2",failures that agree with another model's top-1 (not flagged),146,,,count
+"all 434 newer interfaces, seed 2",share of failures that agree with another model's top-1,0.330316742081448,,,share of failures
+"all 434 newer interfaces, seed 2",failures among as many top-1s with the lowest ipTM,269,,,count
+"all 434 newer interfaces, seed 2",share of failures caught by as many top-1s with the lowest ipTM,0.6085972850678733,,,share of failures
+"all 434 newer interfaces, seed 2",the rule minus as many top-1s with the lowest ipTM,6.108597285067874,1.3919506170193467,9.842541704099062,percentage points
+"all 434 newer interfaces, seed 2",failures among as many top-1s with the lowest ipTM ranked within each model,280,,,count
+"all 434 newer interfaces, seed 2",share of failures caught by as many top-1s with the lowest ipTM ranked within each model,0.6334841628959276,,,share of failures
+"all 434 newer interfaces, seed 2",the rule minus as many top-1s with the lowest ipTM ranked within each model,3.6199095022624417,-0.2293577981651418,8.35266821345707,percentage points
+"all 434 newer interfaces, seed 2",pooled AUROC of agreement,0.8894625381458486,0.8578175419211495,0.9177686767353744,AUROC
+"all 434 newer interfaces, seed 2",pooled AUROC of ipTM,0.8399531726823108,0.8098575853263931,0.8695140830397845,AUROC
+"all 434 newer interfaces, seed 2",pooled AUROC of ipTM with agreement,0.9031884667999579,0.8764048086966327,0.9280242901623895,AUROC
+"all 434 newer interfaces, seed 2","adding agreement to ipTM, pooled",0.06323529411764706,0.043895072281707255,0.0828777300577198,AUROC difference
+"all 434 newer interfaces, seed 2","AUROC of agreement, Boltz-2",0.8934194254185692,,,AUROC
+"all 434 newer interfaces, seed 2","AUROC of ipTM, Boltz-2",0.782189402587519,,,AUROC
+"all 434 newer interfaces, seed 2","adding agreement to ipTM, Boltz-2",0.10771023592085238,0.0705730092712516,0.14828104241313164,AUROC difference
+"all 434 newer interfaces, seed 2","AUROC of agreement, Chai-1",0.9056824435883324,,,AUROC
+"all 434 newer interfaces, seed 2","AUROC of ipTM, Chai-1",0.9098445239405614,,,AUROC
+"all 434 newer interfaces, seed 2","adding agreement to ipTM, Chai-1",0.02340166941845534,0.007987969129739637,0.039840511966701256,AUROC difference
+"all 434 newer interfaces, seed 2","AUROC of agreement, Protenix-v1",0.8697121034077556,,,AUROC
+"all 434 newer interfaces, seed 2","AUROC of ipTM, Protenix-v1",0.8859919702311007,,,AUROC
+"all 434 newer interfaces, seed 2","adding agreement to ipTM, Protenix-v1",0.018703486094790445,0.0,0.03798738619801248,AUROC difference
+"269 homomeric newer interfaces, seed 1",interfaces,269,,,count
+"269 homomeric newer interfaces, seed 1",PDB entries,266,,,count
+"269 homomeric newer interfaces, seed 1","fraction correct, Boltz-2",0.6282527881040892,0.5692883895131086,0.6877382815775497,share
+"269 homomeric newer interfaces, seed 1","failure rate, Boltz-2",0.37174721189591076,,,share
+"269 homomeric newer interfaces, seed 1","fraction correct, Chai-1",0.6468401486988847,0.5888888888888889,0.7037037037037037,share
+"269 homomeric newer interfaces, seed 1","failure rate, Chai-1",0.35315985130111527,,,share
+"269 homomeric newer interfaces, seed 1","fraction correct, Protenix-v1",0.6840148698884758,0.625467824310521,0.7397769516728625,share
+"269 homomeric newer interfaces, seed 1","failure rate, Protenix-v1",0.3159851301115242,,,share
+"269 homomeric newer interfaces, seed 1","both fail, Boltz-2 and Chai-1",0.3382899628252788,0.2814814814814815,0.3940520446096654,share of interfaces
+"269 homomeric newer interfaces, seed 1","both fail if errors were independent, Boltz-2 and Chai-1",0.13128619007476403,0.09402855129144153,0.1759457980894668,share of interfaces
+"269 homomeric newer interfaces, seed 1","both fail over the independent rate, Boltz-2 and Chai-1",2.576736842105263,,,ratio
+"269 homomeric newer interfaces, seed 1","both fail minus the independent rate, Boltz-2 and Chai-1",20.700377275051476,18.501621789026267,22.44387002202303,percentage points
+"269 homomeric newer interfaces, seed 1","interfaces where both fail, Boltz-2 and Chai-1",91,,,count
+"269 homomeric newer interfaces, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Chai-1",24,,,count
+"269 homomeric newer interfaces, seed 1","both fail, Boltz-2 and Protenix-v1",0.30855018587360594,0.2527881040892193,0.3643122676579926,share of interfaces
+"269 homomeric newer interfaces, seed 1","both fail if errors were independent, Boltz-2 and Protenix-v1",0.1174665911195257,0.08296115131186362,0.15815416456747594,share of interfaces
+"269 homomeric newer interfaces, seed 1","both fail over the independent rate, Boltz-2 and Protenix-v1",2.6267058823529412,,,ratio
+"269 homomeric newer interfaces, seed 1","both fail minus the independent rate, Boltz-2 and Protenix-v1",19.108359475408022,16.76869848518601,21.106708033332875,percentage points
+"269 homomeric newer interfaces, seed 1","interfaces where both fail, Boltz-2 and Protenix-v1",83,,,count
+"269 homomeric newer interfaces, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Protenix-v1",19,,,count
+"269 homomeric newer interfaces, seed 1","both fail, Chai-1 and Protenix-v1",0.2936802973977695,0.2397003745318352,0.3505535055350554,share of interfaces
+"269 homomeric newer interfaces, seed 1","both fail if errors were independent, Chai-1 and Protenix-v1",0.11159326156354944,0.07839919202120946,0.1510331187139671,share of interfaces
+"269 homomeric newer interfaces, seed 1","both fail over the independent rate, Chai-1 and Protenix-v1",2.6317027863777085,,,ratio
+"269 homomeric newer interfaces, seed 1","both fail minus the independent rate, Chai-1 and Protenix-v1",18.208703583422007,15.740526328980684,20.349592505574556,percentage points
+"269 homomeric newer interfaces, seed 1","interfaces where both fail, Chai-1 and Protenix-v1",79,,,count
+"269 homomeric newer interfaces, seed 1","of them, the two wrong top-1s agree, Chai-1 and Protenix-v1",23,,,count
+"269 homomeric newer interfaces, seed 1","share of one model's failures that another given model also fails, lowest of the six",0.83,,,share
+"269 homomeric newer interfaces, seed 1","share of one model's failures that another given model also fails, highest of the six",0.9764705882352941,,,share
+"269 homomeric newer interfaces, seed 1",interfaces where all three models fail,78,,,count
+"269 homomeric newer interfaces, seed 1",two seeds of one model both fail (mean over models),0.3358116480793061,0.28252788104089216,0.3903345724907063,share of interfaces
+"269 homomeric newer interfaces, seed 1",two models both fail (mean over pairs),0.3135068153655514,0.2596754057428215,0.3679044471981274,share of interfaces
+"269 homomeric newer interfaces, seed 1","two seeds of one model minus two models, both fail",2.2304832713754665,0.8771929824561375,3.5802469135802486,percentage points
+"269 homomeric newer interfaces, seed 1","two models over two seeds of one model, both fail",0.9335793357933578,0.8921161825726143,0.9723320158102765,ratio
+"269 homomeric newer interfaces, seed 1","two models both fail: the two wrong top-1s agree, cases",66,,,count
+"269 homomeric newer interfaces, seed 1","two models both fail: the two wrong top-1s agree, of",253,,,count
+"269 homomeric newer interfaces, seed 1","two models both fail: the two wrong top-1s agree, share",0.2608695652173913,0.18587360594795538,0.34136791066705846,share
+"269 homomeric newer interfaces, seed 1","two seeds of one model both fail: the two wrong top-1s agree, cases",156,,,count
+"269 homomeric newer interfaces, seed 1","two seeds of one model both fail: the two wrong top-1s agree, of",271,,,count
+"269 homomeric newer interfaces, seed 1","two seeds of one model both fail: the two wrong top-1s agree, share",0.5756457564575646,0.5055340416041524,0.6465863453815262,share
+"269 homomeric newer interfaces, seed 1","wrong top-1s agree, one model's two seeds minus two models",31.477619124017327,25.23603312050059,37.79696931578247,percentage points
+"269 homomeric newer interfaces, seed 1",top-1s,807,,,count
+"269 homomeric newer interfaces, seed 1",failed top-1s,280,,,count
+"269 homomeric newer interfaces, seed 1",top-1s that agree with no other model's top-1 (flagged by the rule),201,,,count
+"269 homomeric newer interfaces, seed 1",failures among the flagged top-1s,183,,,count
+"269 homomeric newer interfaces, seed 1",correct top-1s among the flagged,18,,,count
+"269 homomeric newer interfaces, seed 1",share of failures the rule catches,0.6535714285714286,,,share of failures
+"269 homomeric newer interfaces, seed 1",share of the flagged top-1s that are wrong,0.9104477611940298,,,share
+"269 homomeric newer interfaces, seed 1",failures that agree with another model's top-1 (not flagged),97,,,count
+"269 homomeric newer interfaces, seed 1",share of failures that agree with another model's top-1,0.3464285714285714,,,share of failures
+"269 homomeric newer interfaces, seed 1",failures among as many top-1s with the lowest ipTM,171,,,count
+"269 homomeric newer interfaces, seed 1",share of failures caught by as many top-1s with the lowest ipTM,0.6107142857142858,,,share of failures
+"269 homomeric newer interfaces, seed 1",the rule minus as many top-1s with the lowest ipTM,4.285714285714281,0.0,9.225092250922506,percentage points
+"269 homomeric newer interfaces, seed 1",failures among as many top-1s with the lowest ipTM ranked within each model,171,,,count
+"269 homomeric newer interfaces, seed 1",share of failures caught by as many top-1s with the lowest ipTM ranked within each model,0.6107142857142858,,,share of failures
+"269 homomeric newer interfaces, seed 1",the rule minus as many top-1s with the lowest ipTM ranked within each model,4.285714285714281,-0.361043530581274,9.030100334448154,percentage points
+"269 homomeric newer interfaces, seed 1",pooled AUROC of agreement,0.9126118189211169,0.8749005163221525,0.9460659863118559,AUROC
+"269 homomeric newer interfaces, seed 1",pooled AUROC of ipTM,0.8730787476280835,0.836076710014218,0.9063772229514453,AUROC
+"269 homomeric newer interfaces, seed 1",pooled AUROC of ipTM with agreement,0.9211032800216861,0.8878813367704178,0.9494323477733374,AUROC
+"269 homomeric newer interfaces, seed 1","adding agreement to ipTM, pooled",0.048024532393602604,0.028532733124250923,0.06744395127743018,AUROC difference
+"269 homomeric newer interfaces, seed 1","AUROC of agreement, Boltz-2",0.9337278106508876,,,AUROC
+"269 homomeric newer interfaces, seed 1","AUROC of ipTM, Boltz-2",0.83698224852071,,,AUROC
+"269 homomeric newer interfaces, seed 1","adding agreement to ipTM, Boltz-2",0.08991124260355032,0.052585097661953566,0.13081731076470826,AUROC difference
+"269 homomeric newer interfaces, seed 1","AUROC of agreement, Chai-1",0.9169993950393225,,,AUROC
+"269 homomeric newer interfaces, seed 1","AUROC of ipTM, Chai-1",0.9221718088324259,,,AUROC
+"269 homomeric newer interfaces, seed 1","adding agreement to ipTM, Chai-1",0.015849969751966175,-9.687618718805755e-05,0.033175549384292354,AUROC difference
+"269 homomeric newer interfaces, seed 1","AUROC of agreement, Protenix-v1",0.8874040920716113,,,AUROC
+"269 homomeric newer interfaces, seed 1","AUROC of ipTM, Protenix-v1",0.9136189258312021,,,AUROC
+"269 homomeric newer interfaces, seed 1","adding agreement to ipTM, Protenix-v1",0.0038363171355498826,-0.016280853730784677,0.024483857916454507,AUROC difference
+"165 heteromeric newer interfaces, seed 1",interfaces,165,,,count
+"165 heteromeric newer interfaces, seed 1",PDB entries,155,,,count
+"165 heteromeric newer interfaces, seed 1","fraction correct, Boltz-2",0.6606060606060606,0.5847953216374269,0.7333333333333333,share
+"165 heteromeric newer interfaces, seed 1","failure rate, Boltz-2",0.33939393939393936,,,share
+"165 heteromeric newer interfaces, seed 1","fraction correct, Chai-1",0.6303030303030303,0.5521472392638037,0.7073170731707317,share
+"165 heteromeric newer interfaces, seed 1","failure rate, Chai-1",0.36969696969696975,,,share
+"165 heteromeric newer interfaces, seed 1","fraction correct, Protenix-v1",0.6666666666666666,0.5900621118012422,0.7409691708008503,share
+"165 heteromeric newer interfaces, seed 1","failure rate, Protenix-v1",0.33333333333333337,,,share
+"165 heteromeric newer interfaces, seed 1","both fail, Boltz-2 and Chai-1",0.2606060606060606,0.19161676646706588,0.3333333333333333,share of interfaces
+"165 heteromeric newer interfaces, seed 1","both fail if errors were independent, Boltz-2 and Chai-1",0.12547291092745638,0.08165142744570612,0.17975254687392678,share of interfaces
+"165 heteromeric newer interfaces, seed 1","both fail over the independent rate, Boltz-2 and Chai-1",2.0769906323185015,,,ratio
+"165 heteromeric newer interfaces, seed 1","both fail minus the independent rate, Boltz-2 and Chai-1",13.513314967860424,10.059346898338667,16.613439488903037,percentage points
+"165 heteromeric newer interfaces, seed 1","interfaces where both fail, Boltz-2 and Chai-1",43,,,count
+"165 heteromeric newer interfaces, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Chai-1",13,,,count
+"165 heteromeric newer interfaces, seed 1","both fail, Boltz-2 and Protenix-v1",0.2727272727272727,0.20245398773006135,0.345679012345679,share of interfaces
+"165 heteromeric newer interfaces, seed 1","both fail if errors were independent, Boltz-2 and Protenix-v1",0.11313131313131314,0.07153235688564286,0.16563833134352274,share of interfaces
+"165 heteromeric newer interfaces, seed 1","both fail over the independent rate, Boltz-2 and Protenix-v1",2.4107142857142856,,,ratio
+"165 heteromeric newer interfaces, seed 1","both fail minus the independent rate, Boltz-2 and Protenix-v1",15.959595959595957,12.516626804037449,18.99170861897517,percentage points
+"165 heteromeric newer interfaces, seed 1","interfaces where both fail, Boltz-2 and Protenix-v1",45,,,count
+"165 heteromeric newer interfaces, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Protenix-v1",15,,,count
+"165 heteromeric newer interfaces, seed 1","both fail, Chai-1 and Protenix-v1",0.2606060606060606,0.19135802469135801,0.3313953488372093,share of interfaces
+"165 heteromeric newer interfaces, seed 1","both fail if errors were independent, Chai-1 and Protenix-v1",0.12323232323232322,0.0803837001784652,0.1775150386577941,share of interfaces
+"165 heteromeric newer interfaces, seed 1","both fail over the independent rate, Chai-1 and Protenix-v1",2.114754098360656,,,ratio
+"165 heteromeric newer interfaces, seed 1","both fail minus the independent rate, Chai-1 and Protenix-v1",13.73737373737374,10.242251173651649,16.94881511017813,percentage points
+"165 heteromeric newer interfaces, seed 1","interfaces where both fail, Chai-1 and Protenix-v1",43,,,count
+"165 heteromeric newer interfaces, seed 1","of them, the two wrong top-1s agree, Chai-1 and Protenix-v1",10,,,count
+"165 heteromeric newer interfaces, seed 1","share of one model's failures that another given model also fails, lowest of the six",0.7049180327868853,,,share
+"165 heteromeric newer interfaces, seed 1","share of one model's failures that another given model also fails, highest of the six",0.8181818181818182,,,share
+"165 heteromeric newer interfaces, seed 1",interfaces where all three models fail,37,,,count
+"165 heteromeric newer interfaces, seed 1",two seeds of one model both fail (mean over models),0.31313131313131315,0.25146198830409355,0.37708738772455086,share of interfaces
+"165 heteromeric newer interfaces, seed 1",two models both fail (mean over pairs),0.26464646464646463,0.20155038759689922,0.33128865529452844,share of interfaces
+"165 heteromeric newer interfaces, seed 1","two seeds of one model minus two models, both fail",4.848484848484852,2.5948103792415136,7.157464212678938,percentage points
+"165 heteromeric newer interfaces, seed 1","two models over two seeds of one model, both fail",0.8451612903225806,0.7635096451413245,0.9190796323555812,ratio
+"165 heteromeric newer interfaces, seed 1","two models both fail: the two wrong top-1s agree, cases",38,,,count
+"165 heteromeric newer interfaces, seed 1","two models both fail: the two wrong top-1s agree, of",131,,,count
+"165 heteromeric newer interfaces, seed 1","two models both fail: the two wrong top-1s agree, share",0.2900763358778626,0.19379723837209303,0.39285714285714285,share
+"165 heteromeric newer interfaces, seed 1","two seeds of one model both fail: the two wrong top-1s agree, cases",105,,,count
+"165 heteromeric newer interfaces, seed 1","two seeds of one model both fail: the two wrong top-1s agree, of",155,,,count
+"165 heteromeric newer interfaces, seed 1","two seeds of one model both fail: the two wrong top-1s agree, share",0.6774193548387096,0.5941176470588235,0.7619047619047619,share
+"165 heteromeric newer interfaces, seed 1","wrong top-1s agree, one model's two seeds minus two models",38.7343018960847,29.50328332029561,47.546030663921194,percentage points
+"165 heteromeric newer interfaces, seed 1",top-1s,495,,,count
+"165 heteromeric newer interfaces, seed 1",failed top-1s,172,,,count
+"165 heteromeric newer interfaces, seed 1",top-1s that agree with no other model's top-1 (flagged by the rule),145,,,count
+"165 heteromeric newer interfaces, seed 1",failures among the flagged top-1s,107,,,count
+"165 heteromeric newer interfaces, seed 1",correct top-1s among the flagged,38,,,count
+"165 heteromeric newer interfaces, seed 1",share of failures the rule catches,0.622093023255814,,,share of failures
+"165 heteromeric newer interfaces, seed 1",share of the flagged top-1s that are wrong,0.7379310344827587,,,share
+"165 heteromeric newer interfaces, seed 1",failures that agree with another model's top-1 (not flagged),65,,,count
+"165 heteromeric newer interfaces, seed 1",share of failures that agree with another model's top-1,0.37790697674418605,,,share of failures
+"165 heteromeric newer interfaces, seed 1",failures among as many top-1s with the lowest ipTM,95,,,count
+"165 heteromeric newer interfaces, seed 1",share of failures caught by as many top-1s with the lowest ipTM,0.5523255813953488,,,share of failures
+"165 heteromeric newer interfaces, seed 1",the rule minus as many top-1s with the lowest ipTM,6.976744186046513,-2.150828247602439,14.465408805031444,percentage points
+"165 heteromeric newer interfaces, seed 1",failures among as many top-1s with the lowest ipTM ranked within each model,102,,,count
+"165 heteromeric newer interfaces, seed 1",share of failures caught by as many top-1s with the lowest ipTM ranked within each model,0.5930232558139535,,,share of failures
+"165 heteromeric newer interfaces, seed 1",the rule minus as many top-1s with the lowest ipTM ranked within each model,2.9069767441860406,-4.575163398692816,11.518828030608129,percentage points
+"165 heteromeric newer interfaces, seed 1",pooled AUROC of agreement,0.8741810065519476,0.8232011462432479,0.9186215296060336,AUROC
+"165 heteromeric newer interfaces, seed 1",pooled AUROC of ipTM,0.7792857657138743,0.7282339907472581,0.8294304549322346,AUROC
+"165 heteromeric newer interfaces, seed 1",pooled AUROC of ipTM with agreement,0.8751079991360069,0.8304164456874813,0.9136572369352783,AUROC
+"165 heteromeric newer interfaces, seed 1","adding agreement to ipTM, pooled",0.09582223342213259,0.06177781936189577,0.1290788691355434,AUROC difference
+"165 heteromeric newer interfaces, seed 1","AUROC of agreement, Boltz-2",0.8617300131061599,,,AUROC
+"165 heteromeric newer interfaces, seed 1","AUROC of ipTM, Boltz-2",0.7420543905635649,,,AUROC
+"165 heteromeric newer interfaces, seed 1","adding agreement to ipTM, Boltz-2",0.11254914809960681,0.060353860425580594,0.1677021004410317,AUROC difference
+"165 heteromeric newer interfaces, seed 1","AUROC of agreement, Chai-1",0.8863493064312736,,,AUROC
+"165 heteromeric newer interfaces, seed 1","AUROC of ipTM, Chai-1",0.8986443883984867,,,AUROC
+"165 heteromeric newer interfaces, seed 1","adding agreement to ipTM, Chai-1",0.03349621689785631,0.003799819975469121,0.06577620507158083,AUROC difference
+"165 heteromeric newer interfaces, seed 1","AUROC of agreement, Protenix-v1",0.8743801652892562,,,AUROC
+"165 heteromeric newer interfaces, seed 1","AUROC of ipTM, Protenix-v1",0.8090909090909091,,,AUROC
+"165 heteromeric newer interfaces, seed 1","adding agreement to ipTM, Protenix-v1",0.0723140495867769,0.021659416971916968,0.12627489330441408,AUROC difference
+"330 newer interfaces that PISA calls stable, seed 1",interfaces,330,,,count
+"330 newer interfaces that PISA calls stable, seed 1",PDB entries,310,,,count
+"330 newer interfaces that PISA calls stable, seed 1","fraction correct, Boltz-2",0.7151515151515152,0.6645755693581781,0.7636363636363637,share
+"330 newer interfaces that PISA calls stable, seed 1","failure rate, Boltz-2",0.2848484848484848,,,share
+"330 newer interfaces that PISA calls stable, seed 1","fraction correct, Chai-1",0.7242424242424242,0.6726726726726727,0.7732949747612167,share
+"330 newer interfaces that PISA calls stable, seed 1","failure rate, Chai-1",0.27575757575757576,,,share
+"330 newer interfaces that PISA calls stable, seed 1","fraction correct, Protenix-v1",0.7515151515151515,0.7039274924471299,0.7975460122699386,share
+"330 newer interfaces that PISA calls stable, seed 1","failure rate, Protenix-v1",0.24848484848484853,,,share
+"330 newer interfaces that PISA calls stable, seed 1","both fail, Boltz-2 and Chai-1",0.23333333333333334,0.18823529411764706,0.281437125748503,share of interfaces
+"330 newer interfaces that PISA calls stable, seed 1","both fail if errors were independent, Boltz-2 and Chai-1",0.07854912764003673,0.054800107796930536,0.1073614201183432,share of interfaces
+"330 newer interfaces that PISA calls stable, seed 1","both fail over the independent rate, Boltz-2 and Chai-1",2.970540098199673,,,ratio
+"330 newer interfaces that PISA calls stable, seed 1","both fail minus the independent rate, Boltz-2 and Chai-1",15.478420569329659,13.093148164741786,17.636363636363633,percentage points
+"330 newer interfaces that PISA calls stable, seed 1","interfaces where both fail, Boltz-2 and Chai-1",77,,,count
+"330 newer interfaces that PISA calls stable, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Chai-1",21,,,count
+"330 newer interfaces that PISA calls stable, seed 1","both fail, Boltz-2 and Protenix-v1",0.21515151515151515,0.1712538226299694,0.25958702064896755,share of interfaces
+"330 newer interfaces that PISA calls stable, seed 1","both fail if errors were independent, Boltz-2 and Protenix-v1",0.07078053259871442,0.04936183857115253,0.09734667752469568,share of interfaces
+"330 newer interfaces that PISA calls stable, seed 1","both fail over the independent rate, Boltz-2 and Protenix-v1",3.0396990140114166,,,ratio
+"330 newer interfaces that PISA calls stable, seed 1","both fail minus the independent rate, Boltz-2 and Protenix-v1",14.437098255280073,11.865749945222788,16.72415308615842,percentage points
+"330 newer interfaces that PISA calls stable, seed 1","interfaces where both fail, Boltz-2 and Protenix-v1",71,,,count
+"330 newer interfaces that PISA calls stable, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Protenix-v1",22,,,count
+"330 newer interfaces that PISA calls stable, seed 1","both fail, Chai-1 and Protenix-v1",0.20606060606060606,0.1626487545273117,0.25153374233128833,share of interfaces
+"330 newer interfaces that PISA calls stable, seed 1","both fail if errors were independent, Chai-1 and Protenix-v1",0.06852157943067033,0.0468860570293221,0.09481604349444273,share of interfaces
+"330 newer interfaces that PISA calls stable, seed 1","both fail over the independent rate, Chai-1 and Protenix-v1",3.0072366657732514,,,ratio
+"330 newer interfaces that PISA calls stable, seed 1","both fail minus the independent rate, Chai-1 and Protenix-v1",13.753902662993573,11.216947406422527,16.09103101423591,percentage points
+"330 newer interfaces that PISA calls stable, seed 1","interfaces where both fail, Chai-1 and Protenix-v1",68,,,count
+"330 newer interfaces that PISA calls stable, seed 1","of them, the two wrong top-1s agree, Chai-1 and Protenix-v1",18,,,count
+"330 newer interfaces that PISA calls stable, seed 1","share of one model's failures that another given model also fails, lowest of the six",0.7472527472527473,,,share
+"330 newer interfaces that PISA calls stable, seed 1","share of one model's failures that another given model also fails, highest of the six",0.8658536585365854,,,share
+"330 newer interfaces that PISA calls stable, seed 1",interfaces where all three models fail,62,,,count
+"330 newer interfaces that PISA calls stable, seed 1",two seeds of one model both fail (mean over models),0.2474747474747475,0.20496704465591578,0.29191321499013806,share of interfaces
+"330 newer interfaces that PISA calls stable, seed 1",two models both fail (mean over pairs),0.21818181818181817,0.17592450579413768,0.26183282980866057,share of interfaces
+"330 newer interfaces that PISA calls stable, seed 1","two seeds of one model minus two models, both fail",2.9292929292929317,1.5384615384615385,4.347933599965594,percentage points
+"330 newer interfaces that PISA calls stable, seed 1","two models over two seeds of one model, both fail",0.8816326530612244,0.8235294117647058,0.9362568452780639,ratio
+"330 newer interfaces that PISA calls stable, seed 1","two models both fail: the two wrong top-1s agree, cases",61,,,count
+"330 newer interfaces that PISA calls stable, seed 1","two models both fail: the two wrong top-1s agree, of",216,,,count
+"330 newer interfaces that PISA calls stable, seed 1","two models both fail: the two wrong top-1s agree, share",0.2824074074074074,0.20192194835680752,0.36842711617754054,share
+"330 newer interfaces that PISA calls stable, seed 1","two seeds of one model both fail: the two wrong top-1s agree, cases",153,,,count
+"330 newer interfaces that PISA calls stable, seed 1","two seeds of one model both fail: the two wrong top-1s agree, of",245,,,count
+"330 newer interfaces that PISA calls stable, seed 1","two seeds of one model both fail: the two wrong top-1s agree, share",0.6244897959183674,0.5517241379310345,0.6988031773110139,share
+"330 newer interfaces that PISA calls stable, seed 1","wrong top-1s agree, one model's two seeds minus two models",34.208238851096,27.1838229843053,41.479396743912936,percentage points
+"330 newer interfaces that PISA calls stable, seed 1",top-1s,990,,,count
+"330 newer interfaces that PISA calls stable, seed 1",failed top-1s,267,,,count
+"330 newer interfaces that PISA calls stable, seed 1",top-1s that agree with no other model's top-1 (flagged by the rule),210,,,count
+"330 newer interfaces that PISA calls stable, seed 1",failures among the flagged top-1s,171,,,count
+"330 newer interfaces that PISA calls stable, seed 1",correct top-1s among the flagged,39,,,count
+"330 newer interfaces that PISA calls stable, seed 1",share of failures the rule catches,0.6404494382022472,,,share of failures
+"330 newer interfaces that PISA calls stable, seed 1",share of the flagged top-1s that are wrong,0.8142857142857143,,,share
+"330 newer interfaces that PISA calls stable, seed 1",failures that agree with another model's top-1 (not flagged),96,,,count
+"330 newer interfaces that PISA calls stable, seed 1",share of failures that agree with another model's top-1,0.3595505617977528,,,share of failures
+"330 newer interfaces that PISA calls stable, seed 1",failures among as many top-1s with the lowest ipTM,148,,,count
+"330 newer interfaces that PISA calls stable, seed 1",share of failures caught by as many top-1s with the lowest ipTM,0.5543071161048689,,,share of failures
+"330 newer interfaces that PISA calls stable, seed 1",the rule minus as many top-1s with the lowest ipTM,8.614232209737827,2.648570930637856,13.750116171003723,percentage points
+"330 newer interfaces that PISA calls stable, seed 1",failures among as many top-1s with the lowest ipTM ranked within each model,156,,,count
+"330 newer interfaces that PISA calls stable, seed 1",share of failures caught by as many top-1s with the lowest ipTM ranked within each model,0.5842696629213483,,,share of failures
+"330 newer interfaces that PISA calls stable, seed 1",the rule minus as many top-1s with the lowest ipTM ranked within each model,5.61797752808989,0.6993006993007087,11.6,percentage points
+"330 newer interfaces that PISA calls stable, seed 1",pooled AUROC of agreement,0.9107754311260302,0.8730218615614169,0.9435000180086791,AUROC
+"330 newer interfaces that PISA calls stable, seed 1",pooled AUROC of ipTM,0.8209913956102589,0.7806947145111349,0.8596330274805357,AUROC
+"330 newer interfaces that PISA calls stable, seed 1",pooled AUROC of ipTM with agreement,0.9033081055319855,0.8696895555059587,0.9334651005741545,AUROC
+"330 newer interfaces that PISA calls stable, seed 1","adding agreement to ipTM, pooled",0.08231670992172657,0.05880045873841861,0.10683709905578043,AUROC difference
+"330 newer interfaces that PISA calls stable, seed 1","AUROC of agreement, Boltz-2",0.9221961774251713,,,AUROC
+"330 newer interfaces that PISA calls stable, seed 1","AUROC of ipTM, Boltz-2",0.7843490804183195,,,AUROC
+"330 newer interfaces that PISA calls stable, seed 1","adding agreement to ipTM, Boltz-2",0.11771997836278403,0.07813545445910196,0.16068721378439024,AUROC difference
+"330 newer interfaces that PISA calls stable, seed 1","AUROC of agreement, Chai-1",0.9125017242172054,,,AUROC
+"330 newer interfaces that PISA calls stable, seed 1","AUROC of ipTM, Chai-1",0.9168697411375236,,,AUROC
+"330 newer interfaces that PISA calls stable, seed 1","adding agreement to ipTM, Chai-1",0.024322957377350574,0.005321742044275315,0.04461715164432635,AUROC difference
+"330 newer interfaces that PISA calls stable, seed 1","AUROC of agreement, Protenix-v1",0.8984559402045633,,,AUROC
+"330 newer interfaces that PISA calls stable, seed 1","AUROC of ipTM, Protenix-v1",0.856559795436664,,,AUROC
+"330 newer interfaces that PISA calls stable, seed 1","adding agreement to ipTM, Protenix-v1",0.04806746656176242,0.013879163975838415,0.08515635089758498,AUROC difference
+"145 newer interfaces with similarity at least 0.5, seed 1",interfaces,145,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1",PDB entries,143,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","fraction correct, Boltz-2",0.8896551724137931,0.8344827586206897,0.9379310344827586,share
+"145 newer interfaces with similarity at least 0.5, seed 1","failure rate, Boltz-2",0.1103448275862069,,,share
+"145 newer interfaces with similarity at least 0.5, seed 1","fraction correct, Chai-1",0.8827586206896552,0.8263888888888888,0.9315068493150684,share
+"145 newer interfaces with similarity at least 0.5, seed 1","failure rate, Chai-1",0.11724137931034484,,,share
+"145 newer interfaces with similarity at least 0.5, seed 1","fraction correct, Protenix-v1",0.903448275862069,0.8531468531468531,0.9459550154181026,share
+"145 newer interfaces with similarity at least 0.5, seed 1","failure rate, Protenix-v1",0.096551724137931,,,share
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail, Boltz-2 and Chai-1",0.09655172413793103,0.04895104895104895,0.14685314685314685,share of interfaces
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail if errors were independent, Boltz-2 and Chai-1",0.012936979785969084,0.0043885030864197535,0.02734839476813318,share of interfaces
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail over the independent rate, Boltz-2 and Chai-1",7.463235294117647,,,ratio
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail minus the independent rate, Boltz-2 and Chai-1",8.361474435196195,4.780415567587578,12.10343414017611,percentage points
+"145 newer interfaces with similarity at least 0.5, seed 1","interfaces where both fail, Boltz-2 and Chai-1",14,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Chai-1",4,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail, Boltz-2 and Protenix-v1",0.0896551724137931,0.04794520547945205,0.1388888888888889,share of interfaces
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail if errors were independent, Boltz-2 and Protenix-v1",0.01065398335315101,0.0033777444173390876,0.023230127340567657,share of interfaces
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail over the independent rate, Boltz-2 and Protenix-v1",8.415178571428571,,,ratio
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail minus the independent rate, Boltz-2 and Protenix-v1",7.9001189060642085,4.344154625633327,11.559534354878528,percentage points
+"145 newer interfaces with similarity at least 0.5, seed 1","interfaces where both fail, Boltz-2 and Protenix-v1",13,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Protenix-v1",4,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail, Chai-1 and Protenix-v1",0.08275862068965517,0.0410958904109589,0.1310344827586207,share of interfaces
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail if errors were independent, Chai-1 and Protenix-v1",0.011319857312722949,0.003753049352598986,0.024325018486105132,share of interfaces
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail over the independent rate, Chai-1 and Protenix-v1",7.310924369747899,,,ratio
+"145 newer interfaces with similarity at least 0.5, seed 1","both fail minus the independent rate, Chai-1 and Protenix-v1",7.143876337693222,3.6602739807473776,10.649317788898745,percentage points
+"145 newer interfaces with similarity at least 0.5, seed 1","interfaces where both fail, Chai-1 and Protenix-v1",12,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","of them, the two wrong top-1s agree, Chai-1 and Protenix-v1",4,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","share of one model's failures that another given model also fails, lowest of the six",0.7058823529411765,,,share
+"145 newer interfaces with similarity at least 0.5, seed 1","share of one model's failures that another given model also fails, highest of the six",0.9285714285714286,,,share
+"145 newer interfaces with similarity at least 0.5, seed 1",interfaces where all three models fail,12,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1",two seeds of one model both fail (mean over models),0.10114942528735632,0.0574712643678161,0.15046296296296294,share of interfaces
+"145 newer interfaces with similarity at least 0.5, seed 1",two models both fail (mean over pairs),0.0896551724137931,0.047619047619047616,0.1383219954648526,share of interfaces
+"145 newer interfaces with similarity at least 0.5, seed 1","two seeds of one model minus two models, both fail",1.1494252873563218,0.0,2.331002331002331,percentage points
+"145 newer interfaces with similarity at least 0.5, seed 1","two models over two seeds of one model, both fail",0.8863636363636364,0.7380952380952381,1.0,ratio
+"145 newer interfaces with similarity at least 0.5, seed 1","two models both fail: the two wrong top-1s agree, cases",12,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","two models both fail: the two wrong top-1s agree, of",39,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","two models both fail: the two wrong top-1s agree, share",0.3076923076923077,0.07692307692307693,0.5714285714285714,share
+"145 newer interfaces with similarity at least 0.5, seed 1","two seeds of one model both fail: the two wrong top-1s agree, cases",32,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","two seeds of one model both fail: the two wrong top-1s agree, of",44,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1","two seeds of one model both fail: the two wrong top-1s agree, share",0.7272727272727273,0.574468085106383,0.8717948717948718,share
+"145 newer interfaces with similarity at least 0.5, seed 1","wrong top-1s agree, one model's two seeds minus two models",41.95804195804196,22.04927211646137,62.62837581803099,percentage points
+"145 newer interfaces with similarity at least 0.5, seed 1",top-1s,435,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1",failed top-1s,47,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1",top-1s that agree with no other model's top-1 (flagged by the rule),44,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1",failures among the flagged top-1s,35,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1",correct top-1s among the flagged,9,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1",share of failures the rule catches,0.7446808510638298,,,share of failures
+"145 newer interfaces with similarity at least 0.5, seed 1",share of the flagged top-1s that are wrong,0.7954545454545454,,,share
+"145 newer interfaces with similarity at least 0.5, seed 1",failures that agree with another model's top-1 (not flagged),12,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1",share of failures that agree with another model's top-1,0.25531914893617025,,,share of failures
+"145 newer interfaces with similarity at least 0.5, seed 1",failures among as many top-1s with the lowest ipTM,25,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1",share of failures caught by as many top-1s with the lowest ipTM,0.5319148936170213,,,share of failures
+"145 newer interfaces with similarity at least 0.5, seed 1",the rule minus as many top-1s with the lowest ipTM,21.276595744680847,9.677419354838701,37.2093023255814,percentage points
+"145 newer interfaces with similarity at least 0.5, seed 1",failures among as many top-1s with the lowest ipTM ranked within each model,26,,,count
+"145 newer interfaces with similarity at least 0.5, seed 1",share of failures caught by as many top-1s with the lowest ipTM ranked within each model,0.5531914893617021,,,share of failures
+"145 newer interfaces with similarity at least 0.5, seed 1",the rule minus as many top-1s with the lowest ipTM ranked within each model,19.14893617021276,6.382978723404253,36.8421052631579,percentage points
+"145 newer interfaces with similarity at least 0.5, seed 1",pooled AUROC of agreement,0.8625246764641369,0.7281681272293896,0.9764147045353874,AUROC
+"145 newer interfaces with similarity at least 0.5, seed 1",pooled AUROC of ipTM,0.8797433647729765,0.7990687164954522,0.9403057492265091,AUROC
+"145 newer interfaces with similarity at least 0.5, seed 1",pooled AUROC of ipTM with agreement,0.8943024786137311,0.7846646970394143,0.9728373261013834,AUROC
+"145 newer interfaces with similarity at least 0.5, seed 1","adding agreement to ipTM, pooled",0.01455911384075459,-0.030031617594608605,0.054891764551131275,AUROC difference
+"145 newer interfaces with similarity at least 0.5, seed 1","AUROC of agreement, Boltz-2",0.8643410852713178,,,AUROC
+"145 newer interfaces with similarity at least 0.5, seed 1","AUROC of ipTM, Boltz-2",0.845203488372093,,,AUROC
+"145 newer interfaces with similarity at least 0.5, seed 1","adding agreement to ipTM, Boltz-2",0.040455426356589164,-0.010927935208748948,0.09530378671604774,AUROC difference
+"145 newer interfaces with similarity at least 0.5, seed 1","AUROC of agreement, Chai-1",0.8662683823529411,,,AUROC
+"145 newer interfaces with similarity at least 0.5, seed 1","AUROC of ipTM, Chai-1",0.9287683823529411,,,AUROC
+"145 newer interfaces with similarity at least 0.5, seed 1","adding agreement to ipTM, Chai-1",-0.018382352941176405,-0.05205323357413144,0.005727168863063824,AUROC difference
+"145 newer interfaces with similarity at least 0.5, seed 1","AUROC of agreement, Protenix-v1",0.8582333696837514,,,AUROC
+"145 newer interfaces with similarity at least 0.5, seed 1","AUROC of ipTM, Protenix-v1",0.9285714285714286,,,AUROC
+"145 newer interfaces with similarity at least 0.5, seed 1","adding agreement to ipTM, Protenix-v1",-0.019356597600872494,-0.08571428571428563,0.034353586884654654,AUROC difference
+"259 newer interfaces with similarity below 0.5, seed 1",interfaces,259,,,count
+"259 newer interfaces with similarity below 0.5, seed 1",PDB entries,238,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","fraction correct, Boltz-2",0.4980694980694981,0.43609022556390975,0.5601503759398496,share
+"259 newer interfaces with similarity below 0.5, seed 1","failure rate, Boltz-2",0.5019305019305019,,,share
+"259 newer interfaces with similarity below 0.5, seed 1","fraction correct, Chai-1",0.5173745173745173,0.45387382912290664,0.5801526717557252,share
+"259 newer interfaces with similarity below 0.5, seed 1","failure rate, Chai-1",0.48262548262548266,,,share
+"259 newer interfaces with similarity below 0.5, seed 1","fraction correct, Protenix-v1",0.5637065637065637,0.5019455252918288,0.625,share
+"259 newer interfaces with similarity below 0.5, seed 1","failure rate, Protenix-v1",0.4362934362934363,,,share
+"259 newer interfaces with similarity below 0.5, seed 1","both fail, Boltz-2 and Chai-1",0.4362934362934363,0.375968992248062,0.49615384615384617,share of interfaces
+"259 newer interfaces with similarity below 0.5, seed 1","both fail if errors were independent, Boltz-2 and Chai-1",0.24224445073865922,0.18754977082161367,0.3040004072327025,share of interfaces
+"259 newer interfaces with similarity below 0.5, seed 1","both fail over the independent rate, Boltz-2 and Chai-1",1.801046153846154,,,ratio
+"259 newer interfaces with similarity below 0.5, seed 1","both fail minus the independent rate, Boltz-2 and Chai-1",19.404898555477708,17.34263296193538,21.16865694789082,percentage points
+"259 newer interfaces with similarity below 0.5, seed 1","interfaces where both fail, Boltz-2 and Chai-1",113,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Chai-1",31,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","both fail, Boltz-2 and Protenix-v1",0.41312741312741313,0.3524859901010349,0.47346938775510206,share of interfaces
+"259 newer interfaces with similarity below 0.5, seed 1","both fail if errors were independent, Boltz-2 and Protenix-v1",0.21898898346774795,0.16660406496214009,0.2771330286938818,share of interfaces
+"259 newer interfaces with similarity below 0.5, seed 1","both fail over the independent rate, Boltz-2 and Protenix-v1",1.8865214431586113,,,ratio
+"259 newer interfaces with similarity below 0.5, seed 1","both fail minus the independent rate, Boltz-2 and Protenix-v1",19.41384296596652,17.382772146177686,21.151888552195164,percentage points
+"259 newer interfaces with similarity below 0.5, seed 1","interfaces where both fail, Boltz-2 and Protenix-v1",107,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","of them, the two wrong top-1s agree, Boltz-2 and Protenix-v1",26,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","both fail, Chai-1 and Protenix-v1",0.3861003861003861,0.32452830188679244,0.4461538461538462,share of interfaces
+"259 newer interfaces with similarity below 0.5, seed 1","both fail if errors were independent, Chai-1 and Protenix-v1",0.21056633025744995,0.16027779124441083,0.26893071376060534,share of interfaces
+"259 newer interfaces with similarity below 0.5, seed 1","both fail over the independent rate, Chai-1 and Protenix-v1",1.833628318584071,,,ratio
+"259 newer interfaces with similarity below 0.5, seed 1","both fail minus the independent rate, Chai-1 and Protenix-v1",17.553405584293618,15.11278986106626,19.726616288824978,percentage points
+"259 newer interfaces with similarity below 0.5, seed 1","interfaces where both fail, Chai-1 and Protenix-v1",100,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","of them, the two wrong top-1s agree, Chai-1 and Protenix-v1",27,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","share of one model's failures that another given model also fails, lowest of the six",0.8,,,share
+"259 newer interfaces with similarity below 0.5, seed 1","share of one model's failures that another given model also fails, highest of the six",0.9469026548672567,,,share
+"259 newer interfaces with similarity below 0.5, seed 1",interfaces where all three models fail,96,,,count
+"259 newer interfaces with similarity below 0.5, seed 1",two seeds of one model both fail (mean over models),0.4543114543114543,0.3955879552426244,0.51171875,share of interfaces
+"259 newer interfaces with similarity below 0.5, seed 1",two models both fail (mean over pairs),0.4118404118404119,0.35198831585566587,0.4698162729658793,share of interfaces
+"259 newer interfaces with similarity below 0.5, seed 1","two seeds of one model minus two models, both fail",4.247104247104239,2.464224350414707,6.095979247730221,percentage points
+"259 newer interfaces with similarity below 0.5, seed 1","two models over two seeds of one model, both fail",0.9065155807365441,0.8647053970102891,0.9460920477105089,ratio
+"259 newer interfaces with similarity below 0.5, seed 1","two models both fail: the two wrong top-1s agree, cases",84,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","two models both fail: the two wrong top-1s agree, of",320,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","two models both fail: the two wrong top-1s agree, share",0.2625,0.20186335403726707,0.3271604938271605,share
+"259 newer interfaces with similarity below 0.5, seed 1","two seeds of one model both fail: the two wrong top-1s agree, cases",205,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","two seeds of one model both fail: the two wrong top-1s agree, of",353,,,count
+"259 newer interfaces with similarity below 0.5, seed 1","two seeds of one model both fail: the two wrong top-1s agree, share",0.5807365439093485,0.5222222222222223,0.6418338108882522,share
+"259 newer interfaces with similarity below 0.5, seed 1","wrong top-1s agree, one model's two seeds minus two models",31.82365439093485,26.54446460497983,37.19442716526552,percentage points
+"259 newer interfaces with similarity below 0.5, seed 1",top-1s,777,,,count
+"259 newer interfaces with similarity below 0.5, seed 1",failed top-1s,368,,,count
+"259 newer interfaces with similarity below 0.5, seed 1",top-1s that agree with no other model's top-1 (flagged by the rule),267,,,count
+"259 newer interfaces with similarity below 0.5, seed 1",failures among the flagged top-1s,232,,,count
+"259 newer interfaces with similarity below 0.5, seed 1",correct top-1s among the flagged,35,,,count
+"259 newer interfaces with similarity below 0.5, seed 1",share of failures the rule catches,0.6304347826086957,,,share of failures
+"259 newer interfaces with similarity below 0.5, seed 1",share of the flagged top-1s that are wrong,0.8689138576779026,,,share
+"259 newer interfaces with similarity below 0.5, seed 1",failures that agree with another model's top-1 (not flagged),136,,,count
+"259 newer interfaces with similarity below 0.5, seed 1",share of failures that agree with another model's top-1,0.3695652173913043,,,share of failures
+"259 newer interfaces with similarity below 0.5, seed 1",failures among as many top-1s with the lowest ipTM,225,,,count
+"259 newer interfaces with similarity below 0.5, seed 1",share of failures caught by as many top-1s with the lowest ipTM,0.6114130434782609,,,share of failures
+"259 newer interfaces with similarity below 0.5, seed 1",the rule minus as many top-1s with the lowest ipTM,1.9021739130434812,-2.735581212478638,6.611624907079452,percentage points
+"259 newer interfaces with similarity below 0.5, seed 1",failures among as many top-1s with the lowest ipTM ranked within each model,230,,,count
+"259 newer interfaces with similarity below 0.5, seed 1",share of failures caught by as many top-1s with the lowest ipTM ranked within each model,0.625,,,share of failures
+"259 newer interfaces with similarity below 0.5, seed 1",the rule minus as many top-1s with the lowest ipTM ranked within each model,0.5434782608695676,-3.324808184143213,5.420054200542001,percentage points
+"259 newer interfaces with similarity below 0.5, seed 1",pooled AUROC of agreement,0.8837667428510684,0.8458936669720735,0.9171132949879551,AUROC
+"259 newer interfaces with similarity below 0.5, seed 1",pooled AUROC of ipTM,0.8172737057510364,0.778363108499247,0.8543475065713585,AUROC
+"259 newer interfaces with similarity below 0.5, seed 1",pooled AUROC of ipTM with agreement,0.8953904007653875,0.8617749083916928,0.9253027637270109,AUROC
+"259 newer interfaces with similarity below 0.5, seed 1","adding agreement to ipTM, pooled",0.07811669501435103,0.05363021814722813,0.10154374455558776,AUROC difference
+"259 newer interfaces with similarity below 0.5, seed 1","AUROC of agreement, Boltz-2",0.9126416219439475,,,AUROC
+"259 newer interfaces with similarity below 0.5, seed 1","AUROC of ipTM, Boltz-2",0.7782647584973167,,,AUROC
+"259 newer interfaces with similarity below 0.5, seed 1","adding agreement to ipTM, Boltz-2",0.13157423971377458,0.08594836913096297,0.17929272858992867,AUROC difference
+"259 newer interfaces with similarity below 0.5, seed 1","AUROC of agreement, Chai-1",0.8854925373134328,,,AUROC
+"259 newer interfaces with similarity below 0.5, seed 1","AUROC of ipTM, Chai-1",0.8838208955223881,,,AUROC
+"259 newer interfaces with similarity below 0.5, seed 1","adding agreement to ipTM, Chai-1",0.03143283582089551,0.010041060587846404,0.05494428746016307,AUROC difference
+"259 newer interfaces with similarity below 0.5, seed 1","AUROC of agreement, Protenix-v1",0.8542853679233846,,,AUROC
+"259 newer interfaces with similarity below 0.5, seed 1","AUROC of ipTM, Protenix-v1",0.8809855740089708,,,AUROC
+"259 newer interfaces with similarity below 0.5, seed 1","adding agreement to ipTM, Protenix-v1",0.014729058067644574,-0.010023165045746922,0.040320388671186244,AUROC difference
+"all 434 newer interfaces, seed 1","adding agreement to ipTM, similarity below 0.5 minus similarity at least 0.5",0.06355758117359644,0.016806034716852963,0.11102921649612298,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement with the two other models, pooled",0.8985606454971369,0.8678427186388611,0.9265158860185274,AUROC
+"all 434 newer interfaces, seed 1","AUROC of agreement with the model's own second-seed top-1, pooled",0.8084812597605414,0.7743620817320597,0.8414745236359465,AUROC
+"all 434 newer interfaces, seed 1","two other models minus the model's own second run, pooled",0.09007938573659546,0.06663756502394225,0.11472476375819225,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement with the two other models, Boltz-2",0.9088037262497695,0.8757393702623895,0.9390443323623987,AUROC
+"all 434 newer interfaces, seed 1","AUROC of agreement with the model's own second-seed top-1, Boltz-2",0.8494050913115662,0.8054012432815327,0.8892868535614519,AUROC
+"all 434 newer interfaces, seed 1","two other models minus the model's own second run, Boltz-2",0.0593986349382033,0.026248363160788542,0.09374224073805851,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement with the two other models, Chai-1",0.9059675336653754,0.8727567857314575,0.9352900486012553,AUROC
+"all 434 newer interfaces, seed 1","AUROC of agreement with the model's own second-seed top-1, Chai-1",0.7801950747094631,0.7327036933460586,0.8241706733616817,AUROC
+"all 434 newer interfaces, seed 1","two other models minus the model's own second run, Chai-1",0.12577245895591227,0.0865212589660492,0.16708795950719282,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement with the two other models, Protenix-v1",0.8811953352769679,0.8429264122469744,0.9153880942916501,AUROC
+"all 434 newer interfaces, seed 1","AUROC of agreement with the model's own second-seed top-1, Protenix-v1",0.7957847424684159,0.7488099726258853,0.8421124938778267,AUROC
+"all 434 newer interfaces, seed 1","two other models minus the model's own second run, Protenix-v1",0.08541059280855201,0.04447744978604041,0.1265506768154931,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement with one other model, pooled",0.8771700937011973,0.8470368612835552,0.9048494162169993,AUROC
+"all 434 newer interfaces, seed 1","one other model minus the model's own second run, pooled",0.06868883394065584,0.04667886772959924,0.09170611192581306,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement with one other model, Boltz-2",0.88556654676259,0.8527447897839879,0.916117080544782,AUROC
+"all 434 newer interfaces, seed 1","one other model minus the model's own second run, Boltz-2",0.03616145545102378,0.003963313525084339,0.06981693119190531,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement with one other model, Chai-1",0.8865292381479432,0.8537551744529864,0.9166332965233703,AUROC
+"all 434 newer interfaces, seed 1","one other model minus the model's own second run, Chai-1",0.10633416343848001,0.06770617597192073,0.14714907974598612,AUROC difference
+"all 434 newer interfaces, seed 1","AUROC of agreement with one other model, Protenix-v1",0.8607325072886297,0.8234177733793495,0.8945915342087234,AUROC
+"all 434 newer interfaces, seed 1","one other model minus the model's own second run, Protenix-v1",0.0649477648202138,0.025138067269314786,0.1046657617609465,AUROC difference
+"all 434 newer interfaces, seed 1","agreement alone minus ipTM alone, pooled",0.06380530973451326,0.031701285475139555,0.0953781273763514,AUROC difference
+"all 434 newer interfaces, seed 1","agreement alone minus ipTM alone, Boltz-2",0.1142201623316732,0.06055634798320494,0.17023452023452024,AUROC difference
+"all 434 newer interfaces, seed 1","agreement alone minus ipTM alone, Chai-1",-0.007655414130234295,-0.03571364726046781,0.020038360873533282,AUROC difference
+"all 434 newer interfaces, seed 1","agreement alone minus ipTM alone, Protenix-v1",0.0071671525753158605,-0.03494184705391898,0.0512817548328262,AUROC difference
+"all 434 newer interfaces, five models, seed 1","fraction correct, Boltz-2",0.6405529953917051,0.5944055944055944,0.6875,share
+"all 434 newer interfaces, five models, seed 1","fraction correct, Chai-1",0.6405529953917051,0.5933775599649375,0.6872146118721462,share
+"all 434 newer interfaces, five models, seed 1","fraction correct, Protenix-v1",0.6774193548387096,0.6314524242227559,0.7223476297968398,share
+"all 434 newer interfaces, five models, seed 1","fraction correct, OpenFold3",0.6428571428571429,0.593607305936073,0.6923122065727698,share
+"all 434 newer interfaces, five models, seed 1","fraction correct, RoseTTAFold3",0.6566820276497696,0.6112412177985949,0.703018032416465,share
+"all 434 newer interfaces, five models, seed 1","both fail minus the independent rate, Boltz-2 and Chai-1",17.9553611246788,16.066481854685744,19.596450703790016,percentage points
+"all 434 newer interfaces, five models, seed 1","both fail minus the independent rate, Boltz-2 and Protenix-v1",17.89802289281998,15.943659764352933,19.634703392862928,percentage points
+"all 434 newer interfaces, five models, seed 1","both fail minus the independent rate, Boltz-2 and OpenFold3",18.268597761685317,16.375090835183045,19.9299957495059,percentage points
+"all 434 newer interfaces, five models, seed 1","both fail minus the independent rate, Boltz-2 and RoseTTAFold3",17.613455371742866,15.713105236582848,19.332928516631778,percentage points
+"all 434 newer interfaces, five models, seed 1","both fail minus the independent rate, Chai-1 and Protenix-v1",16.515534413557308,14.474289825565714,18.35424747011763,percentage points
+"all 434 newer interfaces, five models, seed 1","both fail minus the independent rate, Chai-1 and OpenFold3",17.346938775510207,15.3810211292023,19.09159435819884,percentage points
+"all 434 newer interfaces, five models, seed 1","both fail minus the independent rate, Chai-1 and RoseTTAFold3",17.15262587865531,15.156339199286334,18.907550703944523,percentage points
+"all 434 newer interfaces, five models, seed 1","both fail minus the independent rate, Protenix-v1 and OpenFold3",17.05069124423963,15.102943493659646,18.801249335058348,percentage points
+"all 434 newer interfaces, five models, seed 1","both fail minus the independent rate, Protenix-v1 and RoseTTAFold3",16.34458153708934,14.295055746707591,18.20998407369968,percentage points
+"all 434 newer interfaces, five models, seed 1","both fail minus the independent rate, OpenFold3 and RoseTTAFold3",17.462146148782093,15.516212797041598,19.234776054759877,percentage points
+"all 434 newer interfaces, five models, seed 1",model pairs whose both-fail rate lies above the independent rate (interval above 0),10,,,count of 10 pairs
+"all 434 newer interfaces, five models, seed 1",interfaces where all five models fail,103,,,count
+"all 434 newer interfaces, five models, seed 1",two seeds of one model both fail (mean over models),0.32949308755760365,0.2884871597397424,0.37090929428513325,share of interfaces
+"all 434 newer interfaces, five models, seed 1",two models both fail (mean over pairs),0.29493087557603687,0.25397014061562206,0.33706293706293705,share of interfaces
+"all 434 newer interfaces, five models, seed 1","two seeds of one model minus two models, both fail",3.456221198156678,2.4942263279445767,4.457337208993659,percentage points
+"all 434 newer interfaces, five models, seed 1","two models over two seeds of one model, both fail",0.8951048951048952,0.8619044102131248,0.9251012145748988,ratio
+"all 434 newer interfaces, five models, seed 1","two models both fail: the two wrong top-1s agree, cases",328,,,count
+"all 434 newer interfaces, five models, seed 1","two models both fail: the two wrong top-1s agree, of",1280,,,count
+"all 434 newer interfaces, five models, seed 1","two models both fail: the two wrong top-1s agree, share",0.25625,0.20394736842105263,0.31208441705909323,share
+"all 434 newer interfaces, five models, seed 1","two seeds of one model both fail: the two wrong top-1s agree, cases",399,,,count
+"all 434 newer interfaces, five models, seed 1","two seeds of one model both fail: the two wrong top-1s agree, of",715,,,count
+"all 434 newer interfaces, five models, seed 1","two seeds of one model both fail: the two wrong top-1s agree, share",0.558041958041958,0.5062408998566997,0.6121012360015483,share
+"all 434 newer interfaces, five models, seed 1","wrong top-1s agree, one model's two seeds minus two models",30.179195804195803,26.29965306710835,34.06020959900587,percentage points
+"all 434 newer interfaces, five models, seed 1",top-1s,2170,,,count
+"all 434 newer interfaces, five models, seed 1",failed top-1s,756,,,count
+"all 434 newer interfaces, five models, seed 1",top-1s that agree with no other model's top-1 (flagged by the rule),479,,,count
+"all 434 newer interfaces, five models, seed 1",failures among the flagged top-1s,427,,,count
+"all 434 newer interfaces, five models, seed 1",correct top-1s among the flagged,52,,,count
+"all 434 newer interfaces, five models, seed 1",share of failures the rule catches,0.5648148148148148,,,share of failures
+"all 434 newer interfaces, five models, seed 1",share of the flagged top-1s that are wrong,0.8914405010438413,,,share
+"all 434 newer interfaces, five models, seed 1",failures that agree with another model's top-1 (not flagged),329,,,count
+"all 434 newer interfaces, five models, seed 1",share of failures that agree with another model's top-1,0.43518518518518523,,,share of failures
+"all 434 newer interfaces, five models, seed 1",failures among as many top-1s with the lowest ipTM,400,,,count
+"all 434 newer interfaces, five models, seed 1",share of failures caught by as many top-1s with the lowest ipTM,0.5291005291005291,,,share of failures
+"all 434 newer interfaces, five models, seed 1",the rule minus as many top-1s with the lowest ipTM,3.57142857142857,0.43274648537807175,6.607383752497921,percentage points
+"all 434 newer interfaces, five models, seed 1",failures among as many top-1s with the lowest ipTM ranked within each model,399,,,count
+"all 434 newer interfaces, five models, seed 1",share of failures caught by as many top-1s with the lowest ipTM ranked within each model,0.5277777777777778,,,share of failures
+"all 434 newer interfaces, five models, seed 1",the rule minus as many top-1s with the lowest ipTM ranked within each model,3.703703703703698,0.7101020563533876,6.965174129353235,percentage points
+"all 434 newer interfaces, five models, seed 1",pooled AUROC of agreement,0.9094822747580881,0.8807365611531657,0.9351890459538219,AUROC
+"all 434 newer interfaces, five models, seed 1",pooled AUROC of ipTM,0.8559828771992846,0.829296175311432,0.8805443007544381,AUROC
+"all 434 newer interfaces, five models, seed 1","adding agreement to ipTM, pooled",0.059238491876398514,0.04345067437625728,0.07498496268614331,AUROC difference
+"all 434 newer interfaces, five models, seed 1","adding agreement to ipTM, Boltz-2",0.11134938203283529,0.07782967622000642,0.14733096263933854,AUROC difference
+"all 434 newer interfaces, five models, seed 1","adding agreement to ipTM, Chai-1",0.024015403062165652,0.009142763415239381,0.0400778703826828,AUROC difference
+"all 434 newer interfaces, five models, seed 1","adding agreement to ipTM, Protenix-v1",0.032653061224489854,0.010710531418230449,0.05685865275394559,AUROC difference
+"all 434 newer interfaces, five models, seed 1","adding agreement to ipTM, OpenFold3",0.02191004740432423,0.006897144512015616,0.03815679790275005,AUROC difference
+"all 434 newer interfaces, five models, seed 1","adding agreement to ipTM, RoseTTAFold3",0.03584128105498652,0.018004057258933552,0.054393459887228525,AUROC difference
+"all 434 newer interfaces, five models, seed 1",models whose own gain has its interval above 0,5,,,count of 5 models

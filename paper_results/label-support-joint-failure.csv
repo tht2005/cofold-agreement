@@ -1,0 +1,4 @@
+interfaces,quantity,value,low,high,unit
+72 interfaces with supported labels,"both fail minus the independent rate, Boltz-2 and Chai-1",11.766975308641976,6.185121107266436,16.97541572184429,percentage points
+72 interfaces with supported labels,"both fail minus the independent rate, Boltz-2 and Protenix-v1",10.879629629629632,5.332235817666246,16.365800436421345,percentage points
+72 interfaces with supported labels,"both fail minus the independent rate, Chai-1 and Protenix-v1",10.648148148148149,5.160338038328016,15.837868267967723,percentage points

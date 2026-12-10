@@ -1,0 +1,9 @@
+{
+ "n_boot": 10000,
+ "intervals_compared": 856,
+ "differ": [],
+ "missing": [],
+ "per_target_tables": 9,
+ "per_target_differ": [],
+ "pass": true
+}

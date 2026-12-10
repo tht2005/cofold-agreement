@@ -1,0 +1,107 @@
+difference,interfaces,estimate,low,high,unit,called detectable (its interval excludes 0),two-sided p,bootstrap draws,Holm threshold,detectable after Holm's adjustment
+"Two seeds of one model minus two models, joint failure",the 122,4.7,1.9,7.9,percentage points,yes,0.00000,10000,0.00047,yes
+Adding agreement to ipTM,the 122,0.092,0.053,0.131,AUROC difference,yes,0.00000,10000,0.00048,yes
+Adding agreement to ipTM minus adding within-model consensus,the 122,0.054,0.021,0.093,AUROC difference,yes,0.00000,10000,0.00048,yes
+The rule minus the 96 lowest ipTM,the 122,15.9,7.1,25.6,percentage points,yes,0.00000,10000,0.00049,yes
+The rule minus the 96 lowest ipTM ranked within each model,the 122,14.2,5.8,23.2,percentage points,yes,0.00000,10000,0.00049,yes
+"Adding agreement to ipTM, Boltz-2",the 122,0.141,0.077,0.206,AUROC difference,yes,0.00000,10000,0.00050,yes
+"Adding agreement to ipTM, Chai-1",the 122,0.061,0.028,0.104,AUROC difference,yes,0.00000,10000,0.00050,yes
+"Adding agreement to ipTM, top-1 among 25 samples",the 122,0.111,0.074,0.147,AUROC difference,yes,0.00000,10000,0.00051,yes
+"Adding agreement to ipTM, DockQ 0.49",the 122,0.085,0.05,0.122,AUROC difference,yes,0.00000,10000,0.00051,yes
+"Adding agreement to ipTM, Homomers",the 122,0.079,0.044,0.119,AUROC difference,yes,0.00000,10000,0.00052,yes
+"Adding agreement to ipTM, Whole assemblies (120)",the 122,0.077,0.044,0.109,AUROC difference,yes,0.00000,10000,0.00052,yes
+Adding agreement to ipTM without the 5 interfaces inside Boltz-2's training window,the 122,0.091,0.051,0.131,AUROC difference,yes,0.00000,10000,0.00053,yes
+"Adding agreement to ipTM, 72 with label support",the 122,0.068,0.029,0.121,AUROC difference,yes,0.00000,10000,0.00053,yes
+"Agreement alone minus ipTM alone, Boltz-2",the 122,0.166,0.069,0.261,AUROC difference,yes,0.00000,10000,0.00054,yes
+"Adding agreement to ipTM, seed 2",the 122,0.095,0.056,0.134,AUROC difference,yes,0.00000,10000,0.00054,yes
+"Adding agreement to ipTM, seed 3",the 122,0.093,0.058,0.13,AUROC difference,yes,0.00000,10000,0.00055,yes
+"Adding agreement to ipTM, seed 4",the 122,0.1,0.062,0.136,AUROC difference,yes,0.00000,10000,0.00056,yes
+"Adding agreement to ipTM, seed 5",the 122,0.099,0.061,0.137,AUROC difference,yes,0.00000,10000,0.00056,yes
+"Both fail minus the independent rate, Boltz-2 and Chai-1",the 122,15.959999999999999,11.62,19.8,percentage points,yes,0.00000,10000,0.00057,yes
+"Both fail minus the independent rate, Boltz-2 and Protenix-v1",the 122,16.53,12.709999999999999,19.98,percentage points,yes,0.00000,10000,0.00057,yes
+"Both fail minus the independent rate, Chai-1 and Protenix-v1",the 122,15.14,10.780000000000001,19.15,percentage points,yes,0.00000,10000,0.00058,yes
+"Wrong top-1s agree, two models (seed 1) minus two seeds of one model (seeds 1 to 5)",the 122,-44.34,-54.6,-33.910000000000004,percentage points,yes,0.00000,10000,0.00059,yes
+"Agreement alone minus within-model consensus alone, pooled",the 122,0.08552,0.04028,0.1356,AUROC difference,yes,0.00000,10000,0.00060,yes
+"Both fail minus the independent rate, Boltz-2 and Chai-1",72 with supported labels,11.77,6.1850000000000005,16.98,percentage points,yes,0.00000,10000,0.00060,yes
+"Both fail minus the independent rate, Boltz-2 and Protenix-v1",72 with supported labels,10.879999999999999,5.332,16.37,percentage points,yes,0.00000,10000,0.00061,yes
+"Both fail minus the independent rate, Chai-1 and Protenix-v1",72 with supported labels,10.65,5.16,15.840000000000002,percentage points,yes,0.00000,10000,0.00062,yes
+"Agreement alone minus ipTM alone, pooled (added after the first results on these interfaces were known)",434 newer interfaces,0.06381,0.0317,0.09538,AUROC difference,yes,0.00000,10000,0.00063,yes
+"Agreement alone minus ipTM alone, Boltz-2 (added after the first results on these interfaces were known)",434 newer interfaces,0.1142,0.06056,0.1702,AUROC difference,yes,0.00000,10000,0.00063,yes
+Adding agreement to ipTM of the scored chain pair,112 of the 122,0.0875,0.05603,0.1195,AUROC difference,yes,0.00000,10000,0.00064,yes
+"Both fail minus the independent rate, Boltz-2 and Chai-1",434 newer interfaces,17.96,16.09,19.64,percentage points,yes,0.00000,10000,0.00065,yes
+"Both fail minus the independent rate, Boltz-2 and Protenix-v1",434 newer interfaces,17.9,15.93,19.61,percentage points,yes,0.00000,10000,0.00066,yes
+"Both fail minus the independent rate, Chai-1 and Protenix-v1",434 newer interfaces,16.520000000000003,14.46,18.37,percentage points,yes,0.00000,10000,0.00067,yes
+"Both fail minus the independent rate, Boltz-2 and Chai-1",165 heteromeric newer interfaces,13.51,10.059999999999999,16.61,percentage points,yes,0.00000,10000,0.00068,yes
+"Both fail minus the independent rate, Boltz-2 and Protenix-v1",165 heteromeric newer interfaces,15.959999999999999,12.520000000000001,18.990000000000002,percentage points,yes,0.00000,10000,0.00068,yes
+"Both fail minus the independent rate, Chai-1 and Protenix-v1",165 heteromeric newer interfaces,13.74,10.24,16.950000000000003,percentage points,yes,0.00000,10000,0.00069,yes
+"Two seeds of one model minus two models, both fail",434 newer interfaces,3.2259999999999995,2.0060000000000002,4.486,percentage points,yes,0.00000,10000,0.00070,yes
+"Wrong top-1s agree, two seeds of one model minus two models",434 newer interfaces,34.18,28.96,39.51,percentage points,yes,0.00000,10000,0.00071,yes
+"Adding agreement to ipTM, pooled",434 newer interfaces,0.06988,0.05069,0.08917,AUROC difference,yes,0.00000,10000,0.00072,yes
+"Adding agreement to ipTM, Boltz-2",434 newer interfaces,0.1097,0.07645,0.1453,AUROC difference,yes,0.00000,10000,0.00074,yes
+Adding agreement to ipTM,269 homomeric newer interfaces,0.04802,0.02853,0.06744,AUROC difference,yes,0.00000,10000,0.00075,yes
+Adding agreement to ipTM,165 heteromeric newer interfaces,0.09582,0.06178,0.1291,AUROC difference,yes,0.00000,10000,0.00076,yes
+"Adding agreement to ipTM, seed 2",434 newer interfaces,0.06324,0.0439,0.08288,AUROC difference,yes,0.00000,10000,0.00077,yes
+"Agreement with the two other models minus agreement with the model's own second run, AUROC",434 newer interfaces,0.09008,0.06664,0.1147,AUROC difference,yes,0.00000,10000,0.00078,yes
+"Agreement with one other model minus agreement with the model's own second run, AUROC, pooled (added after the first results on these interfaces were known)",434 newer interfaces,0.06869,0.04668,0.09171,AUROC difference,yes,0.00000,10000,0.00079,yes
+"Both fail minus the independent rate, Boltz-2 and Chai-1",330 PISA-stable newer interfaces,15.479999999999999,13.089999999999998,17.64,percentage points,yes,0.00000,10000,0.00081,yes
+"Both fail minus the independent rate, Boltz-2 and Protenix-v1",330 PISA-stable newer interfaces,14.44,11.87,16.72,percentage points,yes,0.00000,10000,0.00082,yes
+"Both fail minus the independent rate, Chai-1 and Protenix-v1",330 PISA-stable newer interfaces,13.750000000000002,11.219999999999999,16.09,percentage points,yes,0.00000,10000,0.00083,yes
+"Wrong top-1s agree, two seeds of one model minus two models",330 PISA-stable newer interfaces,34.21,27.18,41.48,percentage points,yes,0.00000,10000,0.00085,yes
+Adding agreement to ipTM,330 PISA-stable newer interfaces,0.08232,0.0588,0.1068,AUROC difference,yes,0.00000,10000,0.00086,yes
+Adding agreement to ipTM,259 newer interfaces with similarity below 0.5,0.07812,0.05363,0.1015,AUROC difference,yes,0.00000,10000,0.00088,yes
+"Adding agreement to ipTM, pooled, five models",434 newer interfaces,0.05924,0.04345,0.07498,AUROC difference,yes,0.00000,10000,0.00089,yes
+"Wrong top-1s agree, two seeds of one model minus two models, five models",434 newer interfaces,30.18,26.3,34.06,percentage points,yes,0.00000,10000,0.00091,yes
+"Adding agreement to ipTM, Boltz-2, five models",434 newer interfaces,0.1113,0.07783,0.1473,AUROC difference,yes,0.00000,10000,0.00093,yes
+"Adding agreement to ipTM, RoseTTAFold3, five models",434 newer interfaces,0.03584,0.018,0.05439,AUROC difference,yes,0.00000,10000,0.00094,yes
+"Wrong top-1s agree from DockQ 0.10, two seeds of one model minus two models",the 122,44.2498,33.8085,54.7268,percentage points,yes,0.00000,10000,0.00096,yes
+"Wrong top-1s agree from DockQ 0.49, two seeds of one model minus two models",the 122,40.3426,29.9691,50.6508,percentage points,yes,0.00000,10000,0.00098,yes
+"Wrong top-1s agree from DockQ 0.10, two seeds of one model minus two models, same interfaces, each counted once",35 of the 122 with pairs of both kinds,39.0632,28.1174,50.3956,percentage points,yes,0.00000,10000,0.00100,yes
+"Wrong top-1s agree from DockQ 0.23, two seeds of one model minus two models, same interfaces, each counted once",35 of the 122 with pairs of both kinds,40.0483,28.4134,52.1457,percentage points,yes,0.00000,10000,0.00102,yes
+"Wrong top-1s agree from DockQ 0.49, two seeds of one model minus two models, same interfaces, each counted once",35 of the 122 with pairs of both kinds,35.49,25.0221,46.9802,percentage points,yes,0.00000,10000,0.00104,yes
+"Wrong top-1s agree from DockQ 0.10, two seeds of one model minus two models",434 newer interfaces,31.9872,25.9978,37.9766,percentage points,yes,0.00000,10000,0.00106,yes
+"Wrong top-1s agree from DockQ 0.49, two seeds of one model minus two models",434 newer interfaces,31.217,26.5437,35.951,percentage points,yes,0.00000,10000,0.00109,yes
+"Wrong top-1s agree from DockQ 0.10, two seeds of one model minus two models, same interfaces, each counted once",153 newer interfaces with pairs of both kinds,30.9368,24.3929,37.5,percentage points,yes,0.00000,10000,0.00111,yes
+"Wrong top-1s agree from DockQ 0.23, two seeds of one model minus two models, same interfaces, each counted once",153 newer interfaces with pairs of both kinds,33.2244,27.7056,38.7778,percentage points,yes,0.00000,10000,0.00114,yes
+"Wrong top-1s agree from DockQ 0.49, two seeds of one model minus two models, same interfaces, each counted once",153 newer interfaces with pairs of both kinds,32.4619,27.0698,37.7551,percentage points,yes,0.00000,10000,0.00116,yes
+Adding agreement to ipTM without Boltz-2,the 122,0.057,0.023,0.094,AUROC difference,yes,0.00020,10000,0.00119,yes
+"The rule minus as many lowest ipTM, without the 5 interfaces inside Boltz-2's training window",the 122,14.2,6.4,25.0,percentage points,yes,0.00040,100000,0.00122,yes
+ipTM with agreement minus ipTM with the same-information baseline (added after the first results on these interfaces were known),434 newer interfaces,0.034184,0.016731,0.0526279,AUROC difference,yes,0.00040,10000,0.00125,yes
+"Agreement alone minus ipTM alone, pooled",the 122,0.091,0.036,0.146,AUROC difference,yes,0.00090,100000,0.00128,yes
+The rule minus as many lowest ipTM,145 newer interfaces with similarity at least 0.5,21.279999999999998,9.434,36.67,percentage points,yes,0.00114,100000,0.00132,yes
+"Adding agreement to ipTM, Chai-1, five models",434 newer interfaces,0.02402,0.009143,0.04008,AUROC difference,yes,0.00136,100000,0.00135,no
+"The rule minus as many lowest ipTM, seed 5",the 122,14.9,5.6,23.8,percentage points,yes,0.00150,100000,0.00139,no
+IpTM with agreement minus ipTM with the same-information baseline,the 122,0.064,0.015,0.125,AUROC difference,yes,0.00158,100000,0.00143,no
+"PISA-stable share, all three almost always correct minus all three almost always wrong over 40 seeds",the 122,0.393,0.1522,0.6118,difference of shares,yes,0.00166,100000,0.00147,no
+"Adding agreement to ipTM, Protenix-v1, five models",434 newer interfaces,0.03265,0.01071,0.05686,AUROC difference,yes,0.00236,100000,0.00152,no
+"Adding agreement to ipTM, the 122 minus familiar control",the 122,0.085,0.029,0.142,AUROC difference,yes,0.00238,100000,0.00156,no
+"Adding agreement to ipTM, Heteromers",the 122,0.209,0.05,0.301,AUROC difference,yes,0.00244,99973,0.00161,no
+"The rule minus as many lowest ipTM, seed 4",the 122,13.0,4.4,22.5,percentage points,yes,0.00264,100000,0.00167,no
+"The rule minus as many lowest ipTM, seed 3",the 122,11.2,3.9,19.5,percentage points,yes,0.00314,100000,0.00172,no
+"Adding agreement to ipTM, Chai-1",434 newer interfaces,0.02233,0.007382,0.03828,AUROC difference,yes,0.00316,100000,0.00179,no
+"Adding agreement to ipTM, OpenFold3, five models",434 newer interfaces,0.02191,0.006897,0.03816,AUROC difference,yes,0.00460,10000,0.00185,no
+The rule minus as many lowest ipTM,330 PISA-stable newer interfaces,8.613999999999999,2.473,13.77,percentage points,yes,0.00542,100000,0.00192,no
+"Adding agreement to ipTM minus adding within-model consensus, 25-sample variant",the 122,0.032,0.007,0.06,AUROC difference,yes,0.00702,100000,0.00200,no
+"Adding agreement to ipTM, similarity below 0.5 minus at least 0.5",434 newer interfaces,0.06356,0.01681,0.111,AUROC difference,yes,0.00800,10000,0.00208,no
+"The rule minus as many lowest ipTM, seed 2",434 newer interfaces,6.109,1.392,9.843,percentage points,yes,0.00920,10000,0.00217,no
+Agreement alone minus the same-information baseline (added after the first results on these interfaces were known),434 newer interfaces,0.0419053,0.0104378,0.0745424,AUROC difference,yes,0.00920,10000,0.00227,no
+"Agreement minus same-information baseline, AUROC",the 122,0.083,0.017,0.165,AUROC difference,yes,0.01020,10000,0.00238,no
+"Adding agreement to ipTM, the 122 minus familiar control, 73 size-matched pairs",the 122,0.086,0.018,0.153,AUROC difference,yes,0.01062,100000,0.00250,no
+"Adding agreement to ipTM, Protenix-v1",434 newer interfaces,0.02867,0.005597,0.05367,AUROC difference,yes,0.01320,10000,0.00263,no
+"The rule minus as many lowest ipTM, seed 2",the 122,10.4,1.7,20.6,percentage points,yes,0.02500,10000,0.00278,no
+"Wrong top-1s match another crystal contact, observed minus chance (97.5% interval includes 0; no stored draws, entered at p 0.025)",the 122,0.0027,-0.0133,0.0212,difference of shares,no,0.02500,0,0.00294,no
+"The rule minus as many lowest ipTM, five models",434 newer interfaces,3.5709999999999997,0.43270000000000003,6.607,percentage points,yes,0.02640,10000,0.00313,no
+The rule minus as many lowest ipTM,434 newer interfaces,5.088,0.18289999999999998,9.144,percentage points,yes,0.05000,10000,0.00333,no
+The rule minus as many lowest ipTM,269 homomeric newer interfaces,4.2860000000000005,0.0,9.225,percentage points,no,0.05160,10000,0.00357,no
+"Adding agreement to ipTM, Protenix-v1",the 122,0.047,-0.002,0.109,AUROC difference,no,0.07540,10000,0.00385,no
+"Adding agreement to ipTM, two-chain subset",the 122,0.039,-0.009,0.093,AUROC difference,no,0.10680,10000,0.00417,no
+The rule minus as many lowest ipTM ranked within each model,434 newer interfaces,2.876,-1.142,7.399,percentage points,no,0.16780,10000,0.00455,no
+The rule minus as many lowest ipTM,165 heteromeric newer interfaces,6.977,-2.1510000000000002,14.469999999999999,percentage points,no,0.17580,10000,0.00500,no
+"Agreement alone minus ipTM alone, Chai-1",the 122,0.039,-0.032,0.113,AUROC difference,no,0.26360,10000,0.00556,no
+"Agreement alone minus ipTM alone, Protenix-v1",the 122,0.036,-0.04,0.119,AUROC difference,no,0.47440,10000,0.00625,no
+Adding agreement to ipTM,145 newer interfaces with similarity at least 0.5,0.01456,-0.03003,0.05489,AUROC difference,no,0.47680,10000,0.00714,no
+The rule minus as many lowest ipTM,259 newer interfaces with similarity below 0.5,1.902,-2.7359999999999998,6.612,percentage points,no,0.48040,10000,0.00833,no
+ipTM of the scored chain pair minus complex ipTM,112 of the 122,0.008366,-0.01804,0.03094,AUROC difference,no,0.55180,10000,0.01000,no
+"Agreement alone minus ipTM alone, Chai-1 (added after the first results on these interfaces were known)",434 newer interfaces,-0.007655,-0.03571,0.02004,AUROC difference,no,0.58480,10000,0.01250,no
+Familiar control (with ligands): gain over ipTM,100 familiar interfaces,0.007,-0.035,0.047,AUROC difference,no,0.71240,10000,0.01667,no
+"Agreement alone minus ipTM alone, Protenix-v1 (added after the first results on these interfaces were known)",434 newer interfaces,0.007167,-0.03494,0.05128,AUROC difference,no,0.77220,10000,0.02500,no
+"Medoid minus highest ipTM ranked within each model, fraction correct",the 122,-0.8,-5.1,3.3,percentage points,no,0.92820,10000,0.05000,no
