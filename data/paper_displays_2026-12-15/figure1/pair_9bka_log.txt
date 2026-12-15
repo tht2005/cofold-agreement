@@ -1,0 +1,15 @@
+boltz2: chain C laid over the experimental chain A; chain A is the partner (0.7 A from the experimental partner as it lies)
+chai1: chain A laid over the experimental chain A; chain C is the partner (0.9 A from the experimental partner as it lies)
+protenix: chain C laid over the experimental chain A; chain A is the partner (1.0 A from the experimental partner as it lies)
+view: free search; the centres lie farthest from each other with a smallest distance of 22.2 A in the picture; 1243 of 3802 directions within 5% of that; used the broadest of these (spread along the line of sight 6.7 A; over all directions 6.7 to 12.6 A)
+distances between the centres in the picture (in space), A: fixed - experimental partner 23.4 (23.5); fixed - boltz2 22.2 (22.4); fixed - chai1 22.2 (22.4); fixed - protenix 22.0 (22.2)
+check, centre of the fixed chain after the move: [-0. -0. -0.] experimental partner: [-0.  23.4 -2.1]
+boltz2: tube of radius 0.40 A, moved 65.6 A towards the viewer
+chai1: tube of radius 0.85 A, moved 59.6 A towards the viewer
+protenix: tube of radius 1.30 A, moved 53.6 A towards the viewer
+canvas: 60.4 A wide, 71.1 A high, 725 by 853 pixels at 12.0 pixels per A; its centre lies 2.5 A right and 14.7 A up of the fixed chain's centre
+fixed chain A: centre -0.0 A right, -0.0 A up, -0.0 A towards the viewer; pixel (333, 602) from the top left
+experimental partner A-2: centre -0.0 A right, 23.4 A up, -2.1 A towards the viewer; pixel (333, 322) from the top left
+boltz2: partner's centre 1.1 A right, 22.2 A up, 62.6 A towards the viewer; pixel (346, 336) from the top left
+chai1: partner's centre 1.2 A right, 22.1 A up, 56.3 A towards the viewer; pixel (347, 337) from the top left
+protenix: partner's centre 1.1 A right, 21.9 A up, 50.4 A towards the viewer; pixel (346, 339) from the top left

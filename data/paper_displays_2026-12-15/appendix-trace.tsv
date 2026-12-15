@@ -1,0 +1,40 @@
+cell	printed	file	key
+25 samples	+0.11\,[0.07,\,0.15]	multiple-comparisons.csv	row 8: Adding agreement to ipTM, top-1 among 25 samples (the 122)
+correct from 0.49	+0.09\,[0.05,\,0.12]	multiple-comparisons.csv	row 9: Adding agreement to ipTM, DockQ 0.49 (the 122)
+whole assemblies	+0.08\,[0.04,\,0.11]	multiple-comparisons.csv	row 11: Adding agreement to ipTM, Whole assemblies (120) (the 122)
+seeds 2 to 5	+0.09 to +0.10	multiple-comparisons.csv	rows 15 to 18, lowest and highest estimate
+without the 5	+0.09\,[0.05,\,0.13]	multiple-comparisons.csv	row 12: Adding agreement to ipTM without the 5 interfaces inside Boltz-2's tra (the 122)
+two labels removed	+0.10\,[0.06,\,0.14]	baseline-and-flagging.json	c_doubtful_removed.delta1
+confidence ranked within each model	+0.08\,[0.05,\,0.12]	per-model-gain.json	w1.pooled_rank_iptm.delta1_r
+chain-pair confidence	+0.09\,[0.06,\,0.12]	multiple-comparisons.csv	row 29: Adding agreement to ipTM of the scored chain pair (112 of the 122)
+homomers	+0.08\,[0.04,\,0.12]	multiple-comparisons.csv	row 10: Adding agreement to ipTM, Homomers (the 122)
+heteromers	+0.21\,[0.05,\,0.30]	multiple-comparisons.csv	row 77: Adding agreement to ipTM, Heteromers (the 122)
+newer, seed 2	+0.06\,[0.04,\,0.08]	multiple-comparisons.csv	row 42: Adding agreement to ipTM, seed 2 (434 newer interfaces)
+size-matched	+0.09\,[0.02,\,0.15]	multiple-comparisons.csv	row 88: Adding agreement to ipTM, the 122 minus familiar control, 73 size-matc (the 122)
+no ligand, gain	+0.05\,[0.02,\,0.09]	control-vs-main.log	ligand_free_core all, delta1 novel
+no ligand, difference	+0.04\,[$-$0.01,\,0.10]	control-vs-main.log	ligand_free_core all, delta1 novel-familiar
+match from 0.10, main	+44\,[34,\,55]	multiple-comparisons.csv	row 55: Wrong top-1s agree from DockQ 0.10, two seeds of one model minus two m (the 122)
+match from 0.49, main	+40\,[30,\,51]	multiple-comparisons.csv	row 56: Wrong top-1s agree from DockQ 0.49, two seeds of one model minus two m (the 122)
+match from 0.10, newer	+32\,[26,\,38]	multiple-comparisons.csv	row 60: Wrong top-1s agree from DockQ 0.10, two seeds of one model minus two m (434 newer interfaces)
+match from 0.49, newer	+31\,[27,\,36]	multiple-comparisons.csv	row 61: Wrong top-1s agree from DockQ 0.49, two seeds of one model minus two m (434 newer interfaces)
+same interfaces, main	+40\,[28,\,52]	multiple-comparisons.csv	row 58: Wrong top-1s agree from DockQ 0.23, two seeds of one model minus two m (35 of the 122 with pairs of both kinds)
+same interfaces, newer	+33\,[28,\,39]	multiple-comparisons.csv	row 63: Wrong top-1s agree from DockQ 0.23, two seeds of one model minus two m (153 newer interfaces with pairs of both kinds)
+all sample pairs	13.7\%	wrong-pairs-and-chain-copies.csv	share agreeing (percent)
+all sample pairs, n	60,886	wrong-pairs-and-chain-copies.csv	between-model pairs of wrong samples
+any chain copy	16 of 93	wrong-pairs-and-chain-copies.csv	agreeing when any chain copy may match; seed-1 pairwise joint failures
+40 seeds, all wrong	26	forty-seeds-and-label-checks.csv	wrong in more than 90% of the 40 seeds
+one model fails again	88\%	forty-seeds-and-label-checks.csv	share of seeds 2 to 40 in which that one model fails again
+the others fail	8\%	forty-seeds-and-label-checks.csv	share of seeds 2 to 40 in which the two other models fail
+RoseTTAFold3 of 20	0	forty-seeds-and-label-checks.csv	of those 20, RoseTTAFold3
+OpenFold3 of 20	0	forty-seeds-and-label-checks.csv	of those 20, OpenFold3
+newer weights of 20	1	forty-seeds-and-label-checks.csv	of those 20, correct at any seed with Protenix-v1 weights
+largest contact, wrong	15	forty-seeds-and-label-checks.csv	crystal's largest, almost always wrong
+largest contact, correct	35	forty-seeds-and-label-checks.csv	crystal's largest, almost always correct
+other contacts	+0.003\,[$-$0.013,\,0.021]	multiple-comparisons.csv	row 91: Wrong top-1s match another crystal contact, observed minus chance (97. (the 122)
+alignment depth	0.52\,[0.36,\,0.68]	forty-seeds-and-label-checks.csv	chance that an all-wrong interface has a shallower alignment
+one other model against a second run, Boltz-2	+0.04\,[0.00,\,0.07]	newer-interfaces.csv	all 434 newer interfaces, seed 1 | one other model minus the model's own second run, Boltz-2
+one other model against a second run, Chai-1	+0.11\,[0.07,\,0.15]	newer-interfaces.csv	all 434 newer interfaces, seed 1 | one other model minus the model's own second run, Chai-1
+one other model against a second run, Protenix-v1	+0.06\,[0.03,\,0.10]	newer-interfaces.csv	all 434 newer interfaces, seed 1 | one other model minus the model's own second run, Protenix-v1
+the rule, main	+16\,[7,\,26]	multiple-comparisons.csv	row 4: The rule minus the 96 lowest ipTM (the 122)
+the rule, newer	+5\,[0,\,9]	multiple-comparisons.csv	row 93: The rule minus as many lowest ipTM (434 newer interfaces)
+reruns	36, 36 and 37	derived-counts.csv	rerun check: matching correct-or-wrong labels, per model

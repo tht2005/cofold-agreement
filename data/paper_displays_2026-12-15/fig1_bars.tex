@@ -1,0 +1,15 @@
+% made by displays.py; do not edit
+\begin{tikzpicture}
+\begin{axis}[width=3.45cm, height=3.45cm, ybar, bar width=6.5pt, ymin=0, ymax=75,
+  xmin=0.64, xmax=2.36, xtick={1,2}, xticklabels={{\shortstack{both fail\\on one\\interface}},{\shortstack{both\\wrong and\\matching}}},
+  ylabel={\%}, ylabel style={at={(axis description cs:-0.2,0.5)}}, tick label style={font=\tiny}, label style={font=\tiny},
+  axis lines*=left, ytick={0,25,50,75}, enlarge x limits=false,
+  legend style={font=\tiny, draw=none, at={(0.5,1.03)}, anchor=south, legend cell align=left}, legend image code/.code={\draw[#1] (0cm,-0.08cm) rectangle (0.18cm,0.1cm);},
+  error bars/y dir=both, error bars/y explicit, error bars/error bar style={black, line width=0.5pt}]
+\addplot[fill=black!25, draw=black!60] coordinates {(1,30.14) +- (0,8.18) -= (0,7.43) (2,60.47) +- (0,8.13) -= (0,8.17)};
+\addplot[fill=cbblue, draw=cbblue!70!black] coordinates {(1,25.41) +- (0,8.22) -= (0,7.25) (2,16.13) +- (0,11.03) -= (0,9.31)};
+\addlegendimage{legend image code/.code={\draw[densely dashed, line width=0.6pt] (0cm,0.01cm) -- (0.18cm,0.01cm);}}
+\legend{two runs of one model, two models, if errors were separate}
+\draw[densely dashed, line width=0.6pt] (axis cs:0.68,9.53) -- (axis cs:1.32,9.53);
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,73 @@
+display	cell	printed	file	key
+Table 1, main set	n	122	main-endpoints.json	n_interfaces
+Table 1, main set	correct	69	main-endpoints.json	success_rate, mean of the models
+Table 1, main set	both fail, two models	25	flags-seeds.json	seeds.between_joint_seed1
+Table 1, main set	both fail, if separate	10	main-endpoints.json	E1.<pair>.product_of_marginals, mean of the pairs
+Table 1, main set	both fail, two runs	30	flags-seeds.json	seeds.within_joint
+Table 1, main set	wrong and matching, two models	16\,{\scriptsize[7,\,27]}	same-wrong-answer.json	rates.between_s1
+Table 1, main set	wrong and matching, two runs	60\,{\scriptsize[52,\,69]}	same-wrong-answer.json	rates.within_s1to5
+Table 1, main set	gain	+0.09\,{\scriptsize[0.05,\,0.13]}	main-endpoints.json	E2.delta1_iptmA_minus_iptm
+Table 1, supported labels	n	72	label-support.json	f2_supported_only.n_interfaces
+Table 1, supported labels	correct	82	label-support.json	f2_supported_only.success, mean of the models
+Table 1, supported labels	both fail, two models	14	label-support.json	f2_supported_only.joint_<pair>, mean of the pairs
+Table 1, supported labels	both fail, if separate	3	label-support.json	f2_supported_only.product_<pair>, mean of the pairs
+Table 1, supported labels	wrong and matching, two models	1 of 31	label-support.json	f2_supported_only.agree_on_wrong.summed
+Table 1, supported labels	wrong and matching, two runs	213 of 371	data/a12_checks_2026-10-23/same_way_pairs.csv with label-support-per-interface.csv	within rows on supported interfaces, A at least 0.23, counted by displays.py
+Table 1, supported labels	gain	+0.07\,{\scriptsize[0.03,\,0.12]}	label-support.json	f2_supported_only.delta1
+Table 1, Newer set	n	434	newer-interfaces.csv	all 434 newer interfaces, seed 1 | interfaces
+Table 1, Newer set	correct	65	newer-interfaces.csv	all 434 newer interfaces, seed 1 | fraction correct, mean of the models
+Table 1, Newer set	both fail, two models	29	newer-interfaces.csv	all 434 newer interfaces, seed 1 | two models both fail (mean over pairs)
+Table 1, Newer set	both fail, if separate	12	newer-interfaces.csv	all 434 newer interfaces, seed 1 | both fail if errors were independent, mean of the pairs
+Table 1, Newer set	both fail, two runs	33	newer-interfaces.csv	all 434 newer interfaces, seed 1 | two seeds of one model both fail (mean over models)
+Table 1, Newer set	wrong and matching, two models	27\,{\scriptsize[21,\,33]}	newer-interfaces.csv	all 434 newer interfaces, seed 1 | two models both fail: the two wrong top-1s agree, share
+Table 1, Newer set	wrong and matching, two runs	61\,{\scriptsize[56,\,67]}	newer-interfaces.csv	all 434 newer interfaces, seed 1 | two seeds of one model both fail: the two wrong top-1s agree, share
+Table 1, Newer set	gain	+0.07\,{\scriptsize[0.05,\,0.09]}	newer-interfaces.csv	all 434 newer interfaces, seed 1 | adding agreement to ipTM, pooled
+Table 1, \quad stable by PISA	n	330	newer-interfaces.csv	330 newer interfaces that PISA calls stable, seed 1 | interfaces
+Table 1, \quad stable by PISA	correct	73	newer-interfaces.csv	330 newer interfaces that PISA calls stable, seed 1 | fraction correct, mean of the models
+Table 1, \quad stable by PISA	both fail, two models	22	newer-interfaces.csv	330 newer interfaces that PISA calls stable, seed 1 | two models both fail (mean over pairs)
+Table 1, \quad stable by PISA	both fail, if separate	7	newer-interfaces.csv	330 newer interfaces that PISA calls stable, seed 1 | both fail if errors were independent, mean of the pairs
+Table 1, \quad stable by PISA	both fail, two runs	25	newer-interfaces.csv	330 newer interfaces that PISA calls stable, seed 1 | two seeds of one model both fail (mean over models)
+Table 1, \quad stable by PISA	wrong and matching, two models	28\,{\scriptsize[20,\,37]}	newer-interfaces.csv	330 newer interfaces that PISA calls stable, seed 1 | two models both fail: the two wrong top-1s agree, share
+Table 1, \quad stable by PISA	wrong and matching, two runs	62\,{\scriptsize[55,\,70]}	newer-interfaces.csv	330 newer interfaces that PISA calls stable, seed 1 | two seeds of one model both fail: the two wrong top-1s agree, share
+Table 1, \quad stable by PISA	gain	+0.08\,{\scriptsize[0.06,\,0.11]}	newer-interfaces.csv	330 newer interfaces that PISA calls stable, seed 1 | adding agreement to ipTM, pooled
+Table 1, \quad five models	n	434	newer-interfaces.csv	all 434 newer interfaces, five models, seed 1 | interfaces
+Table 1, \quad five models	correct	65	newer-interfaces.csv	all 434 newer interfaces, five models, seed 1 | fraction correct, mean of the models
+Table 1, \quad five models	both fail, two models	29	newer-interfaces.csv	all 434 newer interfaces, five models, seed 1 | two models both fail (mean over pairs)
+Table 1, \quad five models	both fail, if separate	12	newer-interfaces.csv	all 434 newer interfaces, five models, seed 1 | two models both fail (mean over pairs) minus the mean of the 10 'both fail minus the independent rate'
+Table 1, \quad five models	both fail, two runs	33	newer-interfaces.csv	all 434 newer interfaces, five models, seed 1 | two seeds of one model both fail (mean over models)
+Table 1, \quad five models	wrong and matching, two models	26\,{\scriptsize[20,\,31]}	newer-interfaces.csv	all 434 newer interfaces, five models, seed 1 | two models both fail: the two wrong top-1s agree, share
+Table 1, \quad five models	wrong and matching, two runs	56\,{\scriptsize[51,\,61]}	newer-interfaces.csv	all 434 newer interfaces, five models, seed 1 | two seeds of one model both fail: the two wrong top-1s agree, share
+Table 1, \quad five models	gain	+0.06\,{\scriptsize[0.04,\,0.07]}	newer-interfaces.csv	all 434 newer interfaces, five models, seed 1 | adding agreement to ipTM, pooled
+Table 1, familiar set	n	100	control-endpoints.json	n_interfaces
+Table 1, familiar set	correct	80	control-endpoints.json	success_rate, mean of the models
+Table 1, familiar set	both fail, two models	16	control-endpoints.json	E1.<pair>.joint_failure, mean of the pairs
+Table 1, familiar set	both fail, if separate	4	control-endpoints.json	E1.<pair>.product_of_marginals, mean of the pairs
+Table 1, familiar set	wrong and matching, two models	20 of 47	control-endpoints.json	E1.<pair>.n_both_fail_agree and n_both_fail, summed over the pairs
+Table 1, familiar set	gain	+0.01\,{\scriptsize[$-$0.04,\,0.05]}	control-endpoints.json	E2.delta1_iptmA_minus_iptm
+Fig. 1b	both fail, two runs	30.1 [22.7, 38.3] (drawn)	flags-seeds.json	seeds.within_joint
+Fig. 1b	both fail, two models	25.4 [18.2, 33.6] (drawn)	flags-seeds.json	seeds.between_joint_seed1
+Fig. 1b	wrong and matching, two runs	60.5 [52.3, 68.6] (drawn)	same-wrong-answer.json	rates.within_s1to5
+Fig. 1b	wrong and matching, two models	16.1 [6.8, 27.2] (drawn)	same-wrong-answer.json	rates.between_s1
+Fig. 1b	if separate	9.5 (drawn)	main-endpoints.json	E1.<pair>.product_of_marginals, mean of the pairs
+Fig. 1a, the missed case (8tlf-assembly1_A_A-2)	pairs of two models	largest 0.205 of 75 pairs	data/allpairs_2026-11-11/dockq_A25x25.csv.gz	rows of the case, top predictions of seeds 1 to 5, mean of the two directions
+Fig. 1a, the missed case (8tlf-assembly1_A_A-2)	pairs of runs, B2	0 of 10 at least 0.23	data/a12_checks_2026-10-23/same_way_pairs.csv	within rows of the case
+Fig. 1a, the missed case (8tlf-assembly1_A_A-2)	pairs of runs, C1	10 of 10 at least 0.23	data/a12_checks_2026-10-23/same_way_pairs.csv	within rows of the case
+Fig. 1a, the missed case (8tlf-assembly1_A_A-2)	pairs of runs, P1	6 of 10 at least 0.23	data/a12_checks_2026-10-23/same_way_pairs.csv	within rows of the case
+Fig. 1a, the missed case (8tlf-assembly1_A_A-2)	against the experiment	0.046	data/scores/dockq_nat.csv	rows of the case, top predictions of seeds 1 to 5
+Fig. 1a, the missed case (8tlf-assembly1_A_A-2)	fit of the single chains	largest CA RMSD 1.8 A	data/scores/dockq_nat.csv	ca_rmsd_A, ca_rmsd_B of the rows of the case, top predictions of seeds 1 to 5
+Fig. 1b	the grid	15 by 15 cells (drawn)	data/allpairs_2026-11-11/dockq_A25x25.csv.gz; data/a12_checks_2026-10-23/same_way_pairs.csv	rows of 8tlf-assembly1_A_A-2, top predictions of seeds 1 to 5
+Fig. 2a	Main, confidence	0.860 [0.792, 0.920] (drawn)	main-endpoints.json	E2.auroc.iptm
+Fig. 2a	Newer, confidence	0.835 [0.804, 0.865] (drawn)	newer-interfaces.csv	all 434 newer interfaces, seed 1 | pooled AUROC
+Fig. 2a	Familiar, confidence	0.920 [0.875, 0.956] (drawn)	control-endpoints.json	E2.auroc.iptm
+Fig. 2a	Main, agreement	0.951 [0.907, 0.985] (drawn)	main-endpoints.json	E2.auroc.A
+Fig. 2a	Newer, agreement	0.899 [0.868, 0.926] (drawn)	newer-interfaces.csv	all 434 newer interfaces, seed 1 | pooled AUROC
+Fig. 2a	Familiar, agreement	0.857 [0.769, 0.937] (drawn)	control-endpoints.json	E2.auroc.A
+Fig. 2a	Main, both	0.952 [0.914, 0.980] (drawn)	main-endpoints.json	E2.auroc.iptm+A
+Fig. 2a	Newer, both	0.905 [0.878, 0.929] (drawn)	newer-interfaces.csv	all 434 newer interfaces, seed 1 | pooled AUROC
+Fig. 2a	Familiar, both	0.926 [0.874, 0.971] (drawn)	control-endpoints.json	E2.auroc.iptm+A
+Fig. 2b	main set, B2	+0.166 [+0.069, +0.261] (drawn)	direct-contrasts.json	B2_A_minus_iptm
+Fig. 2b	main set, C1	+0.039 [-0.032, +0.113] (drawn)	direct-contrasts.json	C1_A_minus_iptm
+Fig. 2b	main set, P1	+0.036 [-0.040, +0.119] (drawn)	direct-contrasts.json	P1_A_minus_iptm
+Fig. 2b	newer set, Boltz-2	+0.114 [+0.061, +0.170] (drawn)	newer-interfaces.csv	all 434 newer interfaces, seed 1 | agreement alone minus ipTM alone, Boltz-2
+Fig. 2b	newer set, Chai-1	-0.008 [-0.036, +0.020] (drawn)	newer-interfaces.csv	all 434 newer interfaces, seed 1 | agreement alone minus ipTM alone, Chai-1
+Fig. 2b	newer set, Protenix-v1	+0.007 [-0.035, +0.051] (drawn)	newer-interfaces.csv	all 434 newer interfaces, seed 1 | agreement alone minus ipTM alone, Protenix-v1

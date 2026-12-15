@@ -1,11 +1,13 @@
 # Between-model agreement as a reliability signal for co-folding models
 
-Code and per-interface results for *"Three Open Co-Folding Models Fail Together, but Mostly in Different Ways:
-Between-Model Agreement Flags Wrong Protein Interface Predictions"* (Duong Nguyen and Kien Thai), earlier titled
-*"Open Co-Folding Models Fail Together, but Rarely the Same Way: Between-Model Agreement as a Reliability Signal for
-Protein Interfaces"*. Release 1.1.0 adds the results of December 2026: the 434 newer interfaces and the later checks
-(see "Results added in December 2026"). Release 1.1.1 adds one difference, the gain without Boltz-2 on the newer
-interfaces, and Holm's adjustment over the 107 differences that the paper now counts.
+Code and per-interface results for *"Same Targets, Different Answers: How Co-folding Models Fail on
+Protein–Protein Interfaces"* (Duong Nguyen and Kien Thai). Releases up to 1.1.1 accompanied an earlier version of
+the manuscript, titled *"Three Open Co-Folding Models Fail Together, but Mostly in Different Ways: Between-Model
+Agreement Flags Wrong Protein Interface Predictions"*; the study and its data are the same. Release 1.1.0 added the
+results of December 2026: the 434 newer interfaces and the later checks (see "Results added in December 2026").
+Release 1.1.1 added one difference, the gain without Boltz-2 on the newer interfaces, and Holm's adjustment over
+107 differences. Release 1.2.0 adds the scripts that build the tables and figures of the paper as rewritten, and
+Holm's adjustment over the 67 differences that this paper states (see "The paper's tables and figures").
 
 The main analysis scores the public Thal-Kak predictions of Boltz-2, Chai-1 and Protenix-v1 on FoldBench
 (Zenodo record 21947699): 122 low-homology protein–protein interfaces in 104 entries. No model code was changed.
@@ -250,6 +252,10 @@ On three low-homology entries rerun on each rented GPU, all three models' top-1s
 
 ## Multiple comparisons
 
+This section and the next describe the adjustments of earlier versions of the manuscript (over 42, then 106 and
+107 differences). The paper as rewritten adjusts over the 67 differences it states; see "The paper's tables and
+figures".
+
 The paper's intervals are not adjusted. The paper reports Holm's adjustment at family-wise 0.05 over the 42
 differences that its Results section reports or summarises. `data/holm_2026-11-11/family.csv` lists them, each with the script
 that computes it and whether the text calls it detectable. Each p-value is two-sided and comes from the bootstrap draws
@@ -284,7 +290,7 @@ there. `reproduce_from_data.sh` itself recomputes the p-values and the adjustmen
 
 The paper also reports analyses made after the main analysis: 434 newer interfaces, ipTM of the scored chain pair on
 112 of the 122 interfaces, other thresholds for calling two top-1s agreeing, a same-information baseline on the newer
-interfaces, and Holm's adjustment over the 107 differences that the paper prints or cites (106 until 10 December,
+interfaces, and Holm's adjustment over the 107 differences that the earlier version of the paper printed or cited (106 until 10 December,
 when the gain without Boltz-2 on the newer interfaces was added). Their outputs are shipped
 as computed, with the scripts that computed them. `reproduce_from_data.sh` does not recompute them.
 
@@ -325,6 +331,51 @@ What this part of the release does and does not let you redo:
 - Three columns that held run folders were removed from `data/pair_iptm_112_2026-12-05/stageA/targets.csv`, and a
   server name from one note in `data/holm_2026-12-06/holm/holm99_final.txt` and `holm/pass2b_table.csv`. Server
   names were also removed from the usage text of five scripts. Nothing else differs from the files as computed.
+
+## The paper's tables and figures (release 1.2.0)
+
+The paper was rewritten in December 2026 from the same results. It states 67 of the 107 tested differences of
+`paper_results/multiple-comparisons.csv`, and its Holm adjustment is over these 67. Five differences that an
+unadjusted interval calls detectable are not detectable after it (rows 84, 86, 87, 88 and 93 of that file), and the
+paper marks them. The last two columns of `multiple-comparisons.csv` and `data/holm_2026-12-10/` hold the earlier
+adjustment over all 107.
+
+| File in `data/paper_displays_2026-12-15/` | Content | Script |
+|---|---|---|
+| `holm67.txt` | Holm's adjustment over the 67 differences: the row of `multiple-comparisons.csv`, the difference, its estimate, p, Holm's p, detectable before and after | `holm67.py` |
+| `table1.tex`, `fig1_grid.tex`, `fig1_bars.tex`, `fig2a.tex`, `fig2b.tex` | Table 1, the grid and the bars of Fig. 1 and both panels of Fig. 2, as the LaTeX (TikZ, pgfplots) that the paper includes | `paper_displays.py` |
+| `displays-trace.tsv` | for every value these displays print or draw: the file of this release and the key it is read from | `paper_displays.py` |
+| `table2.tex`, `appendix-trace.tsv` | the appendix table of checks (Table 3 of the paper), and its trace | `paper_appendix_table.py` |
+| `fig1_agreed_case.txt` | how the agreed case of Fig. 1a (PDB entry 9BKA) was chosen: the count of interfaces at each rule in turn | `fig1_agreed_case.py` |
+| `figure1/measure_8tlf.txt`, `measure_8z2m.txt`, `measure_9bka.txt` | where the three predicted partners lie against each other and against the experimental partner: the missed case of Fig. 1a (8TLF), the other candidate (8Z2M) and the agreed case (9BKA) | `fig1_measure_cases.py` |
+| `figure1/pair_8tlf.png`, `pair_9bka.png`, `pair_*_log.txt` | the two pictures of Fig. 1a as rendered, and the view chosen for each | `fig1_render_pair.py` |
+
+```bash
+python3 -I scripts/holm67.py > out.txt             # equals data/paper_displays_2026-12-15/holm67.txt
+python3 -I scripts/paper_displays.py               # writes table1.tex, fig1_*.tex, fig2*.tex, displays-trace.tsv again
+python3 -I scripts/paper_appendix_table.py         # writes table2.tex, appendix-trace.tsv again
+python3 -I scripts/fig1_agreed_case.py > out.txt   # equals data/paper_displays_2026-12-15/fig1_agreed_case.txt
+```
+
+These four scripts read only files that this release holds and need only the Python standard library. They were run
+again from the release's files for release 1.2.0; every output is byte-identical to the file the paper was built
+from (`git status` stays clean after the two commands that write in place).
+
+The two scripts for the pictures of Fig. 1a need structure files that this release does not hold, and open-source
+PyMOL with numpy: FoldBench's reference file of the entry's first assembly, and the top prediction of seed 1 of each
+model from the public predictions (Zenodo record 21947699,
+`<model>/<model>_results_<entry>-assembly1_foldbench/common/<entry>-assembly1_seed_1_sample_<k>.pdb` with the
+model folders `boltz2`, `chai1` and `protenix_v1_base`). The usage text of each script gives its arguments; the
+samples and chains were:
+
+| Entry | Chains of the interface | Boltz-2: sample, chains | Chai-1: sample, chains | Protenix-v1: sample, chains |
+|---|---|---|---|---|
+| 8tlf | A, A-2 | 0; A,B | 1; A,B | 0; A,C |
+| 9bka | A, A-2 | 0; A,C | 0; A,C | 0; A,C |
+| 8z2m | A, A-2 | 0; A,B | 0; A,B | 0; A,B |
+
+The pictures were rendered with the options `ppa=12 dna=1 stack=0.4,0.85,1.3 ptube=2.0 outline=0`. The headings,
+the model names and the legend of Fig. 1a are drawn by the paper's LaTeX and are not part of the two images.
 
 ## What is in `data/`
 

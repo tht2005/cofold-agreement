@@ -1,0 +1,73 @@
+# Holm's adjustment over the 67 differences the paper prints or cites
+
+| Row | Difference | Interfaces | Estimate | p | Holm p | Detectable before | after |
+|---|---|---|---|---|---|---|---|
+| 1 | Two seeds of one model minus two models, joint failure | the 122 | 4.7 | 0.00010 | 0.0067 | yes | yes |
+| 2 | Adding agreement to ipTM | the 122 | 0.092 | 0.00010 | 0.0067 | yes | yes |
+| 4 | The rule minus the 96 lowest ipTM | the 122 | 15.9 | 0.00010 | 0.0067 | yes | yes |
+| 8 | Adding agreement to ipTM, top-1 among 25 samples | the 122 | 0.111 | 0.00010 | 0.0067 | yes | yes |
+| 9 | Adding agreement to ipTM, DockQ 0.49 | the 122 | 0.085 | 0.00010 | 0.0067 | yes | yes |
+| 10 | Adding agreement to ipTM, Homomers | the 122 | 0.079 | 0.00010 | 0.0067 | yes | yes |
+| 11 | Adding agreement to ipTM, Whole assemblies (120) | the 122 | 0.077 | 0.00010 | 0.0067 | yes | yes |
+| 12 | Adding agreement to ipTM without the 5 interfaces inside Boltz-2's training window | the 122 | 0.091 | 0.00010 | 0.0067 | yes | yes |
+| 13 | Adding agreement to ipTM, 72 with label support | the 122 | 0.068 | 0.00010 | 0.0067 | yes | yes |
+| 14 | Agreement alone minus ipTM alone, Boltz-2 | the 122 | 0.166 | 0.00010 | 0.0067 | yes | yes |
+| 15 | Adding agreement to ipTM, seed 2 | the 122 | 0.095 | 0.00010 | 0.0067 | yes | yes |
+| 16 | Adding agreement to ipTM, seed 3 | the 122 | 0.093 | 0.00010 | 0.0067 | yes | yes |
+| 17 | Adding agreement to ipTM, seed 4 | the 122 | 0.1 | 0.00010 | 0.0067 | yes | yes |
+| 18 | Adding agreement to ipTM, seed 5 | the 122 | 0.099 | 0.00010 | 0.0067 | yes | yes |
+| 19 | Both fail minus the independent rate, Boltz-2 and Chai-1 | the 122 | 15.959999999999999 | 0.00010 | 0.0067 | yes | yes |
+| 20 | Both fail minus the independent rate, Boltz-2 and Protenix-v1 | the 122 | 16.53 | 0.00010 | 0.0067 | yes | yes |
+| 21 | Both fail minus the independent rate, Chai-1 and Protenix-v1 | the 122 | 15.14 | 0.00010 | 0.0067 | yes | yes |
+| 22 | Wrong top-1s agree, two models (seed 1) minus two seeds of one model (seeds 1 to 5) | the 122 | -44.34 | 0.00010 | 0.0067 | yes | yes |
+| 24 | Both fail minus the independent rate, Boltz-2 and Chai-1 | 72 with supported labels | 11.77 | 0.00010 | 0.0067 | yes | yes |
+| 25 | Both fail minus the independent rate, Boltz-2 and Protenix-v1 | 72 with supported labels | 10.879999999999999 | 0.00010 | 0.0067 | yes | yes |
+| 26 | Both fail minus the independent rate, Chai-1 and Protenix-v1 | 72 with supported labels | 10.65 | 0.00010 | 0.0067 | yes | yes |
+| 27 | Agreement alone minus ipTM alone, pooled (added after the first results on these interfaces were known) | 434 newer interfaces | 0.06381 | 0.00010 | 0.0067 | yes | yes |
+| 28 | Agreement alone minus ipTM alone, Boltz-2 (added after the first results on these interfaces were known) | 434 newer interfaces | 0.1142 | 0.00010 | 0.0067 | yes | yes |
+| 29 | Adding agreement to ipTM of the scored chain pair | 112 of the 122 | 0.0875 | 0.00010 | 0.0067 | yes | yes |
+| 30 | Both fail minus the independent rate, Boltz-2 and Chai-1 | 434 newer interfaces | 17.96 | 0.00010 | 0.0067 | yes | yes |
+| 31 | Both fail minus the independent rate, Boltz-2 and Protenix-v1 | 434 newer interfaces | 17.9 | 0.00010 | 0.0067 | yes | yes |
+| 32 | Both fail minus the independent rate, Chai-1 and Protenix-v1 | 434 newer interfaces | 16.520000000000003 | 0.00010 | 0.0067 | yes | yes |
+| 33 | Both fail minus the independent rate, Boltz-2 and Chai-1 | 165 heteromeric newer interfaces | 13.51 | 0.00010 | 0.0067 | yes | yes |
+| 34 | Both fail minus the independent rate, Boltz-2 and Protenix-v1 | 165 heteromeric newer interfaces | 15.959999999999999 | 0.00010 | 0.0067 | yes | yes |
+| 35 | Both fail minus the independent rate, Chai-1 and Protenix-v1 | 165 heteromeric newer interfaces | 13.74 | 0.00010 | 0.0067 | yes | yes |
+| 36 | Two seeds of one model minus two models, both fail | 434 newer interfaces | 3.2259999999999995 | 0.00010 | 0.0067 | yes | yes |
+| 37 | Wrong top-1s agree, two seeds of one model minus two models | 434 newer interfaces | 34.18 | 0.00010 | 0.0067 | yes | yes |
+| 38 | Adding agreement to ipTM, pooled | 434 newer interfaces | 0.06988 | 0.00010 | 0.0067 | yes | yes |
+| 42 | Adding agreement to ipTM, seed 2 | 434 newer interfaces | 0.06324 | 0.00010 | 0.0067 | yes | yes |
+| 43 | Agreement with the two other models minus agreement with the model's own second run, AUROC | 434 newer interfaces | 0.09008 | 0.00010 | 0.0067 | yes | yes |
+| 45 | Both fail minus the independent rate, Boltz-2 and Chai-1 | 330 PISA-stable newer interfaces | 15.479999999999999 | 0.00010 | 0.0067 | yes | yes |
+| 46 | Both fail minus the independent rate, Boltz-2 and Protenix-v1 | 330 PISA-stable newer interfaces | 14.44 | 0.00010 | 0.0067 | yes | yes |
+| 47 | Both fail minus the independent rate, Chai-1 and Protenix-v1 | 330 PISA-stable newer interfaces | 13.750000000000002 | 0.00010 | 0.0067 | yes | yes |
+| 48 | Wrong top-1s agree, two seeds of one model minus two models | 330 PISA-stable newer interfaces | 34.21 | 0.00010 | 0.0067 | yes | yes |
+| 49 | Adding agreement to ipTM | 330 PISA-stable newer interfaces | 0.08232 | 0.00010 | 0.0067 | yes | yes |
+| 50 | Adding agreement to ipTM | 259 newer interfaces with similarity below 0.5 | 0.07812 | 0.00010 | 0.0067 | yes | yes |
+| 51 | Adding agreement to ipTM, pooled, five models | 434 newer interfaces | 0.05924 | 0.00010 | 0.0067 | yes | yes |
+| 52 | Wrong top-1s agree, two seeds of one model minus two models, five models | 434 newer interfaces | 30.18 | 0.00010 | 0.0067 | yes | yes |
+| 55 | Wrong top-1s agree from DockQ 0.10, two seeds of one model minus two models | the 122 | 44.2498 | 0.00010 | 0.0067 | yes | yes |
+| 56 | Wrong top-1s agree from DockQ 0.49, two seeds of one model minus two models | the 122 | 40.3426 | 0.00010 | 0.0067 | yes | yes |
+| 58 | Wrong top-1s agree from DockQ 0.23, two seeds of one model minus two models, same interfaces, each counted onc | 35 of the 122 with pairs of both kinds | 40.0483 | 0.00010 | 0.0067 | yes | yes |
+| 60 | Wrong top-1s agree from DockQ 0.10, two seeds of one model minus two models | 434 newer interfaces | 31.9872 | 0.00010 | 0.0067 | yes | yes |
+| 61 | Wrong top-1s agree from DockQ 0.49, two seeds of one model minus two models | 434 newer interfaces | 31.217 | 0.00010 | 0.0067 | yes | yes |
+| 63 | Wrong top-1s agree from DockQ 0.23, two seeds of one model minus two models, same interfaces, each counted onc | 153 newer interfaces with pairs of both kinds | 33.2244 | 0.00010 | 0.0067 | yes | yes |
+| 65 | Adding agreement to ipTM without Boltz-2 | the 122 | 0.057 | 0.00020 | 0.0067 | yes | yes |
+| 68 | Adding agreement to ipTM without Boltz-2 (added on 10 December 2026, after the results on these interfaces wer | 434 newer interfaces | 0.028784 | 0.00040 | 0.0068 | yes | yes |
+| 69 | Agreement alone minus ipTM alone, pooled | the 122 | 0.091 | 0.00090 | 0.0144 | yes | yes |
+| 76 | Adding agreement to ipTM, the 122 minus familiar control | the 122 | 0.085 | 0.00238 | 0.0357 | yes | yes |
+| 77 | Adding agreement to ipTM, Heteromers | the 122 | 0.209 | 0.00244 | 0.0357 | yes | yes |
+| 84 | Adding agreement to ipTM, similarity below 0.5 minus at least 0.5 | 434 newer interfaces | 0.06356 | 0.00800 | 0.1040 | yes | no |
+| 86 | Agreement alone minus the same-information baseline (added after the first results on these interfaces were kn | 434 newer interfaces | 0.0419053 | 0.00920 | 0.1104 | yes | no |
+| 87 | Agreement minus same-information baseline, AUROC | the 122 | 0.083 | 0.01020 | 0.1122 | yes | no |
+| 88 | Adding agreement to ipTM, the 122 minus familiar control, 73 size-matched pairs | the 122 | 0.086 | 0.01062 | 0.1122 | yes | no |
+| 91 | Wrong top-1s match another crystal contact, observed minus chance (97.5% interval includes 0; no stored draws, | the 122 | 0.0027 | 0.02500 | 0.2250 | no | no |
+| 93 | The rule minus as many lowest ipTM | 434 newer interfaces | 5.088 | 0.05000 | 0.4000 | yes | no |
+| 99 | Agreement alone minus ipTM alone, Chai-1 | the 122 | 0.039 | 0.26360 | 1.0000 | no | no |
+| 100 | Agreement alone minus ipTM alone, Protenix-v1 | the 122 | 0.036 | 0.47440 | 1.0000 | no | no |
+| 101 | Adding agreement to ipTM | 145 newer interfaces with similarity at least 0.5 | 0.01456 | 0.47680 | 1.0000 | no | no |
+| 104 | Agreement alone minus ipTM alone, Chai-1 (added after the first results on these interfaces were known) | 434 newer interfaces | -0.007655 | 0.58480 | 1.0000 | no | no |
+| 105 | Familiar control (with ligands): gain over ipTM | 100 familiar interfaces | 0.007 | 0.71240 | 1.0000 | no | no |
+| 106 | Agreement alone minus ipTM alone, Protenix-v1 (added after the first results on these interfaces were known) | 434 newer interfaces | 0.007167 | 0.77220 | 1.0000 | no | no |
+| 107 | Medoid minus highest ipTM ranked within each model, fraction correct | the 122 | -0.8 | 0.92820 | 1.0000 | no | no |
+
+Detectable before the adjustment and not after it: rows 84, 86, 87, 88, 93.

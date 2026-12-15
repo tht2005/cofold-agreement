@@ -1,0 +1,32 @@
+% made by appendix.py; do not edit
+\begin{tabular}{@{}p{0.43\linewidth}p{0.54\linewidth}@{}}
+\toprule
+What was changed or asked & Result \\
+\midrule
+Top prediction among 25 samples, five runs & gain +0.11\,[0.07,\,0.15] \\
+Correct from DockQ 0.49 & gain +0.09\,[0.05,\,0.12] \\
+Whole assemblies in place of chain pairs (120 interfaces) & gain +0.08\,[0.04,\,0.11] \\
+Each of the seeds 2 to 5 in place of seed 1 & gain +0.09 to +0.10, every interval above 0 \\
+Without the 5 interfaces with a homologous complex in Boltz-2's training window & gain +0.09\,[0.05,\,0.13] \\
+Two doubtful labels removed (120 left) & gain +0.10\,[0.06,\,0.14] \\
+Confidence ranked within each model first & gain +0.08\,[0.05,\,0.12] \\
+Confidence of the scored chain pair in place of the whole complex (112 interfaces) & gain +0.09\,[0.06,\,0.12] \\
+Same-chain interfaces (86); different-chain interfaces (36) & gain +0.08\,[0.04,\,0.12]; +0.21\,[0.05,\,0.30] \\
+Second seed of the newer set & gain +0.06\,[0.04,\,0.08] \\
+Main set against a familiar set matched by size (73 pairs) & difference of gains +0.09\,[0.02,\,0.15]$^\ddagger$ \\
+The 65 main-set interfaces whose runs carry no ligand, against the familiar set & gain +0.05\,[0.02,\,0.09]; difference of gains +0.04\,[$-$0.01,\,0.10] (not detectable) \\
+A match from DockQ 0.10; from 0.49 (main set) & wrong and matching, two runs minus two models: +44\,[34,\,55]; +40\,[30,\,51] points \\
+The same on the newer set & +32\,[26,\,38]; +31\,[27,\,36] points \\
+Only interfaces with wrong pairs of both kinds, each counted once & main set (35 interfaces) +40\,[28,\,52]; newer set (153) +33\,[28,\,39] points \\
+All pairs of wrong samples of two models, in place of top predictions & 13.7\% of 60,886 pairs match \\
+A match with any copy of a chain in the other model's assembly & 16 of 93 wrong pairs of two models match \\
+40 seeds for each model (main set) & 26 interfaces are missed by all three models in more than 90\% of the seeds; where one model alone fails at seed 1 it fails again in 88\% of the later seeds, the other two in 8\% \\
+Two further models and newer Protenix-v1 weights on 20 interfaces that all three miss & correct on 0, 0 and 1 of the 20 \\
+Is the missed contact its crystal's largest? & for 15 of 25 interfaces that all models miss, against 35 of 46 that all solve \\
+Do wrong predictions match another contact of the crystal? & no more often than chance: +0.003\,[$-$0.013,\,0.021] \\
+Is the alignment shallower where all fail? & probability 0.52\,[0.36,\,0.68] (0.5 means no difference) \\
+Agreement with one other model against agreement with a second run of the same model, by model (newer set, AUROC)$^\dagger$ & +0.04\,[0.00,\,0.07]; +0.11\,[0.07,\,0.15]; +0.06\,[0.03,\,0.10] \\
+Flagging the top predictions that match neither other model, against as many with the lowest confidence: share of the failures caught & main set +16\,[7,\,26] points; newer set +5\,[0,\,9] points$^\ddagger$ \\
+Our reruns against the released predictions (37 interfaces) & same correct-or-wrong label for 36, 36 and 37 of the 37 \\
+\bottomrule
+\end{tabular}
